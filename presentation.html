@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2BallsImpact — Shadow Fight: Duel of Spheres</title>
+
+  <!-- Reveal.js Core & Theme (Slides.com compatible) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reset.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/black.css" id="theme">
+
+  <!-- Vietnamese-friendly modern typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&family=Orbitron:wght@700;800&display=swap"
+    rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-deep: #050814;
+      --bg-card: rgba(12, 18, 38, 0.82);
+      --border-soft: rgba(255, 255, 255, 0.12);
+      --cyan: #00e6ff;
+      --crimson: #ff3b5c;
+      --amber: #ffb038;
+      --violet: #9d5cff;
+      --emerald: #2ee89a;
+      --text-main: #f4f7ff;
+      --text-muted: #a6b4d0;
+    }
+
+    .reveal {
+      background: radial-gradient(circle at 20% 20%, #0d1636 0%, #050814 70%);
+      font-family: 'Be Vietnam Pro', 'Segoe UI', sans-serif;
+      color: var(--text-main);
+    }
+
+    .reveal .slides section {
+      text-align: left;
+      height: 100%;
+      box-sizing: border-box;
+      padding: 28px 36px;
+    }
+
+    .reveal h1,
+    .reveal h2,
+    .reveal h3 {
+      font-family: 'Be Vietnam Pro', 'Segoe UI', sans-serif;
+      text-transform: none;
+      letter-spacing: -0.02em;
+      margin: 0;
+    }
+
+    .brand-title {
+      font-family: 'Orbitron', 'Be Vietnam Pro', sans-serif !important;
+      font-weight: 800;
+      font-size: 3.1em !important;
+      line-height: 1.05 !important;
+      background: linear-gradient(90deg, #ffffff 0%, var(--cyan) 55%, var(--amber) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 36px rgba(0, 230, 255, 0.25);
+    }
+
+    .slide-tag {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.45em;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      background: rgba(0, 230, 255, 0.12);
+      border: 1px solid rgba(0, 230, 255, 0.35);
+      margin-bottom: 12px;
+    }
+
+    .slide-tag.amber {
+      color: var(--amber);
+      background: rgba(255, 176, 56, 0.12);
+      border-color: rgba(255, 176, 56, 0.38);
+    }
+
+    .slide-tag.crimson {
+      color: var(--crimson);
+      background: rgba(255, 59, 92, 0.14);
+      border-color: rgba(255, 59, 92, 0.4);
+    }
+
+    .slide-tag.emerald {
+      color: var(--emerald);
+      background: rgba(46, 232, 154, 0.12);
+      border-color: rgba(46, 232, 154, 0.36);
+    }
+
+    .slide-title {
+      font-size: 1.45em !important;
+      font-weight: 800 !important;
+      color: #ffffff;
+      margin-bottom: 18px !important;
+      line-height: 1.15 !important;
+    }
+
+    /* Two-column visual layout */
+    .split-grid {
+      display: grid;
+      grid-template-columns: 0.92fr 1.18fr;
+      gap: 28px;
+      align-items: center;
+      height: calc(100% - 92px);
+    }
+
+    .split-grid.reverse {
+      grid-template-columns: 1.18fr 0.92fr;
+    }
+
+    .art-frame {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(0, 230, 255, 0.28);
+      box-shadow: 0 20px 55px rgba(0, 0, 0, 0.65), 0 0 30px rgba(0, 230, 255, 0.12);
+      background: #070b18;
+    }
+
+    .art-frame.amber {
+      border-color: rgba(255, 176, 56, 0.35);
+      box-shadow: 0 20px 55px rgba(0, 0, 0, 0.65), 0 0 30px rgba(255, 176, 56, 0.12);
+    }
+
+    .art-frame.crimson {
+      border-color: rgba(255, 59, 92, 0.38);
+      box-shadow: 0 20px 55px rgba(0, 0, 0, 0.65), 0 0 30px rgba(255, 59, 92, 0.14);
+    }
+
+    .art-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin: 0 !important;
+      border: none !important;
+      box-shadow: none !important;
+      max-height: 520px;
+      object-fit: cover;
+    }
+
+    .points-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      list-style: none !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+
+    .point-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-left: 4px solid var(--cyan);
+      border-radius: 12px;
+      padding: 14px 18px;
+      backdrop-filter: blur(8px);
+    }
+
+    .point-card.amber {
+      border-left-color: var(--amber);
+    }
+
+    .point-card.crimson {
+      border-left-color: var(--crimson);
+    }
+
+    .point-card.emerald {
+      border-left-color: var(--emerald);
+    }
+
+    .point-card.violet {
+      border-left-color: var(--violet);
+    }
+
+    .point-card h3 {
+      font-size: 0.64em !important;
+      font-weight: 700 !important;
+      color: #ffffff;
+      margin-bottom: 4px !important;
+    }
+
+    .point-card p {
+      font-size: 0.48em !important;
+      line-height: 1.45 !important;
+      color: var(--text-muted);
+      margin: 0 !important;
+    }
+
+    .point-card strong {
+      color: #ffffff;
+    }
+
+    /* Cover & Closing overlays */
+    .hero-wrap {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      height: 100%;
+      max-width: 820px;
+    }
+
+    .hero-sub {
+      font-size: 0.85em !important;
+      font-weight: 600;
+      color: var(--amber);
+      margin: 8px 0 20px 0 !important;
+      letter-spacing: 0.04em;
+    }
+
+    .hero-hook {
+      font-size: 0.68em !important;
+      line-height: 1.55 !important;
+      color: #e6eeff;
+      background: rgba(6, 10, 26, 0.72);
+      border-left: 4px solid var(--cyan);
+      padding: 14px 20px;
+      border-radius: 0 12px 12px 0;
+      margin: 0 0 26px 0 !important;
+      backdrop-filter: blur(6px);
+    }
+
+    .kpi-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .kpi-pill {
+      background: rgba(8, 14, 34, 0.85);
+      border: 1px solid rgba(0, 230, 255, 0.35);
+      border-radius: 12px;
+      padding: 10px 18px;
+      font-size: 0.48em;
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    .kpi-pill span {
+      display: block;
+      font-size: 1.35em;
+      font-weight: 800;
+      color: var(--cyan);
+    }
+
+    .kpi-pill.amber {
+      border-color: rgba(255, 176, 56, 0.4);
+    }
+
+    .kpi-pill.amber span {
+      color: var(--amber);
+    }
+
+    .kpi-pill.crimson {
+      border-color: rgba(255, 59, 92, 0.4);
+    }
+
+    .kpi-pill.crimson span {
+      color: var(--crimson);
+    }
+
+    .kpi-pill.emerald {
+      border-color: rgba(46, 232, 154, 0.4);
+    }
+
+    .kpi-pill.emerald span {
+      color: var(--emerald);
+    }
+
+    /* Problem -> Solution badge */
+    .ps-label {
+      display: inline-block;
+      font-size: 0.82em;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-right: 6px;
+    }
+
+    .ps-prob {
+      background: rgba(255, 59, 92, 0.2);
+      color: #ff7a90;
+    }
+
+    .ps-sol {
+      background: rgba(46, 232, 154, 0.18);
+      color: #5ef2b3;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- SLIDE 1 — P1: GIỚI THIỆU TỔNG QUAN + DẪN DẮT -->
+      <section data-background-image="slides_assets/slide1_overview.jpg" data-background-opacity="0.34"
+        data-background-color="#050814">
+        <div class="hero-wrap">
+          <div class="slide-tag">P1 • Giới thiệu tổng quan</div>
+          <h1 class="brand-title">2BallsImpact</h1>
+          <p class="hero-sub">SHADOW FIGHT: DUEL OF SPHERES</p>
+
+          <p class="hero-hook">
+            Điều gì xảy ra khi nhịp đánh chiến thuật của <strong>Shadow Fight</strong> kết hợp với tạo hình chiến binh
+            hình cầu tối giản, đồ họa <strong>Neon Thủy Mặc</strong> và chế độ <strong>Săn Boss Co-op</strong>?
+          </p>
+
+          <div class="kpi-row">
+            <div class="kpi-pill"><span>Unity 6</span>URP 2D HDR Bloom</div>
+            <div class="kpi-pill amber"><span>9 Vũ khí</span>11 Tuyệt kỹ tự chọn</div>
+            <div class="kpi-pill crimson"><span>21 Màn</span>Cốt truyện 6 Chương</div>
+            <div class="kpi-pill emerald"><span>1–4P</span>PvP &amp; Co-op Boss Raid</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 2 — P2: LÝ DO CHỌN XÂY DỰNG TỰA GAME -->
+      <section data-background-color="#050814">
+        <div class="slide-tag">P2 • Động lực phát triển</div>
+        <h2 class="slide-title">Vì sao chọn xây dựng 2BallsImpact?</h2>
+
+        <div class="split-grid">
+          <ul class="points-stack">
+            <li class="point-card">
+              <h3>Chiến đấu tối giản, đọc chiêu chuẩn xác</h3>
+              <p>Tạo hình <strong>chiến binh hình cầu</strong> loại bỏ chi tiết thừa, làm nổi bật <strong>hitbox, đường
+                  kiếm &amp; nhịp Dash 360°</strong>.</p>
+            </li>
+            <li class="point-card amber">
+              <h3>Tự do phối ghép lối chơi</h3>
+              <p>Kết hợp <strong>9 hệ vũ khí</strong> và <strong>11 tuyệt kỹ</strong> để tạo phong cách riêng: áp sát,
+                phản đòn hay cấu rỉa tầm xa.</p>
+            </li>
+            <li class="point-card emerald">
+              <h3>Trải nghiệm trọn vẹn Solo lẫn Co-op</h3>
+              <p>Không chỉ dừng ở đối kháng 1v1, game mở rộng sang <strong>Cốt truyện minh oan</strong> và <strong>Boss
+                  Raid 4 người</strong>.</p>
+            </li>
+          </ul>
+
+          <div class="art-frame">
+            <img src="slides_assets/slide2_vision.jpg"
+              alt="Chiến binh hình cầu lướt 8 hướng, chém Katana và đâm Thương">
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 3 — P2: VẤN ĐỀ & GIẢI PHÁP -->
+      <section data-background-color="#050814">
+        <div class="slide-tag crimson">P2 • Thách thức &amp; Kiến trúc</div>
+        <h2 class="slide-title">Những vấn đề thực tế &amp; Giải pháp</h2>
+
+        <div class="split-grid reverse">
+          <div class="art-frame crimson">
+            <img src="slides_assets/slide3_solutions.jpg"
+              alt="Va chạm Perfect Parry với khiên lục giác vàng xanh giữa hai chiến binh">
+          </div>
+
+          <ul class="points-stack">
+            <li class="point-card crimson">
+              <h3><span class="ps-label ps-prob">Vấn đề</span>Spam đòn đánh thiếu chiều sâu</h3>
+              <p><span class="ps-label ps-sol">Giải pháp</span>Hệ thống <strong>Thể lực (Stamina)</strong>, Đỡ thường
+                &amp; <strong>Perfect Parry (0.18s)</strong> làm choáng + hồi Mana.</p>
+            </li>
+            <li class="point-card amber">
+              <h3><span class="ps-label ps-prob">Vấn đề</span>Hiệu ứng &amp; Sprite ban đầu thô, rối mắt</h3>
+              <p><span class="ps-label ps-sol">Giải pháp</span><strong>URP 2D HDR Bloom</strong>, bộ VFX 512px tách lớp
+                &amp; Sprite Boss/Vũ khí nguyên khối sắc nét.</p>
+            </li>
+            <li class="point-card">
+              <h3><span class="ps-label ps-prob">Vấn đề</span>Độ trễ Online &amp; loạn khung hình map 50m</h3>
+              <p><span class="ps-label ps-sol">Giải pháp</span><strong>Mirror Host-Authoritative (30Hz)</strong>, Client
+                Visual Proxy &amp; <strong>Camera Raid</strong> bám mục tiêu.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- SLIDE 4 — P3.1: CÁC TIỆN ÍCH TRONG GAME -->
+      <section data-background-color="#050814">
+        <div class="slide-tag">P3 • Chế độ &amp; Tiện ích</div>
+        <h2 class="slide-title">Tiện ích hỗ trợ: Sổ tay, Luyện tập &amp; Đấu máy</h2>
+
+        <div class="split-grid">
+          <ul class="points-stack">
+            <li class="point-card">
+              <h3>Sổ Tay Võ Học Tay Võ Học Tay Võ Học Tay Võ Học Tay Võ Học Tay Võ Học Tay Võ Học Tay Võ Học Tay Võ Học
+                Tay Võ Học [F1]</h3>
+              <p>Tra cứu trực tiếp cơ chế chiến đấu, thông số <strong>9 vũ khí, 11 kỹ năng &amp; 5 map</strong> mọi lúc
+                kể cả trong trận.</p>
+            </li>
+            <li class="point-card emerald">
+              <h3>Chế Độ Luyện Tập (Training)</h3>
+              <p>Chuyển nhanh <strong>Bot 3 trạng thái</strong> (Đứng yên / Tự đỡ / Đánh trả) và hồi đầy HP/Mana để test
+                combo.</p>
+            </li>
+            <li class="point-card amber">
+              <h3>Đấu Với Máy &amp; 2P Chung Máy</h3>
+              <p><strong>AI Bot 3 cấp độ</strong> (Dễ – Vừa – Khó), hỗ trợ 2 người chung bàn phím &amp; <strong>Vote Map
+                  50/50</strong> công bằng.</p>
+            </li>
+            <li class="point-card violet">
+              <h3>Demo Mod [F2] tách biệt</h3>
+              <p>Công cụ hỗ trợ trình diễn/QA nhanh (Mở màn, God Mode, One-Shot), tự động khóa cứng ở Online PvP.</p>
+            </li>
+          </ul>
+
+          <div class="art-frame">
+            <img src="slides_assets/slide4_utilities.jpg"
+              alt="Võ đường luyện tập với hình nộm hologram và biểu tượng vũ khí, sổ tay">
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 5 — P3.2: CHẾ ĐỘ ONLINE & PVP -->
+      <section data-background-color="#050814">
+        <div class="slide-tag">P3 • Chế độ chơi</div>
+        <h2 class="slide-title">Chế độ Online &amp; PvP 1v1</h2>
+
+        <div class="split-grid reverse">
+          <div class="art-frame">
+            <img src="slides_assets/slide5_online_pvp.jpg"
+              alt="Đấu trường Cyber City 1v1 giữa chiến binh song đao và cung thủ năng lượng">
+          </div>
+
+          <ul class="points-stack">
+            <li class="point-card">
+              <h3>Kết nối Steam P2P &amp; LAN/IP</h3>
+              <p>Tạo phòng hoặc tìm Lobby qua <strong>Mirror + FizzySteamworks / KCP</strong>, hỗ trợ cả Host-Client và
+                Dedicated Server.</p>
+            </li>
+            <li class="point-card crimson">
+              <h3>Đối kháng Best of 3 kịch tính</h3>
+              <p>Chiến đấu trên <strong>5 đấu trường 34m</strong> có sàn 1 chiều, ống phóng phản trọng lực &amp; lõi
+                năng lượng.</p>
+            </li>
+            <li class="point-card amber">
+              <h3>Tùy biến &amp; Công bằng</h3>
+              <p>Xem trước nhân vật real-time, chống trùng màu Neon và khóa toàn bộ trang bị độc quyền của Boss Cuối.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- SLIDE 6 — P3.3: CHẾ ĐỘ OFFLINE STORY MODE -->
+      <section data-background-color="#050814">
+        <div class="slide-tag amber">P3 • Chế độ chơi</div>
+        <h2 class="slide-title">Chế độ Offline: Story Mode (21 Màn)</h2>
+
+        <div class="split-grid">
+          <ul class="points-stack">
+            <li class="point-card amber">
+              <h3>Hành trình minh oan Thái Cổ Môn</h3>
+              <p>Hóa thân đệ tử bị gài bẫy sát sư, lần theo tà khí đỏ sẫm để đoạt lại bảo vật <strong>Ảnh Tâm
+                  Ngọc</strong>.</p>
+            </li>
+            <li class="point-card crimson">
+              <h3>6 Chương – 5 Elite Boss bản sắc riêng</h3>
+              <p>Vượt qua <em>Bích Thủy Thác, Huyết Đền, Lò Rèn, Thành Trì Cyber, Hành Lang Tinh Tú</em> tới <strong>Đại
+                  Điện Hoàng Kim</strong>.</p>
+            </li>
+            <li class="point-card">
+              <h3>Di sản Elite &amp; Dẫn truyện Thủy Mặc</h3>
+              <p>Mở khóa <strong>5 Vũ khí &amp; 5 Tuyệt kỹ Elite</strong>, kèm Cutscene Ken Burns và hộp thoại chân dung
+                tách biệt.</p>
+            </li>
+          </ul>
+
+          <div class="art-frame amber">
+            <img src="slides_assets/slide6_story_mode.jpg"
+              alt="Hành trình 6 chương từ Thác Bích Thủy, Huyết Đền, Lò Rèn, Thành phố Cyber tới Đại Điện Hoàng Kim">
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 7 — P3.4: CHẾ ĐỘ BOSS RAID -->
+      <section data-background-color="#050814">
+        <div class="slide-tag crimson">P3 • Chế độ chơi</div>
+        <h2 class="slide-title">Chế độ Boss Raid: Solo 1P &amp; Co-op 4P</h2>
+
+        <div class="split-grid reverse">
+          <div class="art-frame crimson">
+            <img src="slides_assets/slide7_boss_raid.jpg"
+              alt="3 chiến binh Neon hợp lực tấn công Boss Hoàng Đế khổng lồ trên đấu trường 50m">
+          </div>
+
+          <ul class="points-stack">
+            <li class="point-card crimson">
+              <h3>Phòng 4 người (1–3 Chiến binh + Khán giả)</h3>
+              <p>Hỗ trợ cả <strong>Co-op Steam/LAN</strong> lẫn <strong>Solo 1P</strong> (không dùng AI Bot đồng đội).
+              </p>
+            </li>
+            <li class="point-card amber">
+              <h3>Boss khổng lồ trên Đấu trường 50m</h3>
+              <p>Thanh máu <strong>Multi-Bar</strong>, <strong>Dynamic Aggro (2.8s)</strong> chuyển mục tiêu &amp; cơ
+                chế <strong>Gục ngã / Hồi sinh</strong> (3 lượt chung).</p>
+            </li>
+            <li class="point-card emerald">
+              <h3>Bảng Vinh Danh Đội Hình</h3>
+              <p>Tổng kết sát thương gây ra, chuỗi combo cao nhất, số lần Perfect Parry và cứu đồng đội cuối trận.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- SLIDE 8 — KẾT THÚC & LIVE DEMO -->
+      <section data-background-image="slides_assets/slide1_overview.jpg" data-background-opacity="0.25"
+        data-background-color="#050814">
+        <div class="hero-wrap" style="max-width: 960px; margin: 0 auto; text-align: center; align-items: center;">
+          <div class="slide-tag emerald">Sẵn sàng trải nghiệm</div>
+          <h1 class="brand-title" style="font-size: 2.6em !important;">Live Demo &amp; Q&amp;A</h1>
+          <p class="hero-sub" style="margin-bottom: 28px !important;">Cảm ơn thầy cô và các bạn đã lắng nghe!</p>
+
+          <div class="kpi-row" style="justify-content: center;">
+            <div class="kpi-pill"><span>Training &amp; [F1]</span>Test Parry &amp; Combo</div>
+            <div class="kpi-pill amber"><span>Story Mode</span>Cutscene &amp; Elite Boss</div>
+            <div class="kpi-pill crimson"><span>PvP / Boss Raid</span>Co-op Steam &amp; LAN</div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+  <script>
+    Reveal.initialize({
+      width: 1280,
+      height: 720,
+      margin: 0.04,
+      hash: true,
+      slideNumber: 'c/t',
+      transition: 'fade',
+      backgroundTransition: 'fade',
+      controls: true,
+      progress: true,
+      center: true
+    });
+  </script>
+</body>
+
+</html>
