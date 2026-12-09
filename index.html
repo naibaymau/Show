@@ -295,6 +295,87 @@
       background: rgba(46, 232, 154, 0.18);
       color: #5ef2b3;
     }
+
+    /* PART 4 — Stacked & Multi-Image Layouts */
+    .stack-slide {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      height: calc(100% - 20px);
+      gap: 16px;
+    }
+
+    .stack-slide .slide-title {
+      margin-bottom: 4px !important;
+    }
+
+    .media-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      width: 100%;
+      max-width: 1080px;
+    }
+
+    .media-row-2 .art-frame img {
+      max-height: 310px;
+      object-fit: contain;
+      background: #070b18;
+    }
+
+    .media-col-2 {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .media-col-2 .art-frame img {
+      max-height: 245px;
+      object-fit: contain;
+      background: #070b18;
+    }
+
+    .media-grid-3 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .media-grid-3 .art-frame:first-child {
+      grid-column: span 2;
+    }
+
+    .media-grid-3 .art-frame img {
+      max-height: 235px;
+      object-fit: contain;
+      background: #070b18;
+    }
+
+    .raid-desc {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-left: 4px solid var(--crimson);
+      border-radius: 12px;
+      padding: 16px 22px;
+      backdrop-filter: blur(8px);
+      font-size: 0.52em !important;
+      line-height: 1.55 !important;
+      color: var(--text-muted);
+      margin: 0 !important;
+    }
+
+    .raid-desc strong {
+      color: #ffffff;
+    }
+
+    .stack-slide .raid-desc {
+      max-width: 960px;
+      border-left: 1px solid var(--border-soft);
+      border-top: 3px solid var(--crimson);
+      text-align: center;
+    }
   </style>
 </head>
 
@@ -483,67 +564,160 @@
         </div>
       </section>
 
-      <!-- SLIDE 7 — P3.4: CHẾ ĐỘ BOSS RAID (1/2) — TỔNG QUAN & LOBBY 1v4 ONLINE -->
+      <!-- PART 4 — SLIDE 1: 3 SLOT PREVIEW -->
       <section data-background-color="#050814">
-        <div class="slide-tag crimson">P3 • Boss Raid (1v4 Online)</div>
-        <h2 class="slide-title">Chế độ Boss Raid: Phòng 4P &amp; Lobby Real-Time</h2>
-
+        <div class="slide-tag crimson">P3 • Boss Raid (1/7)</div>
         <div class="split-grid reverse">
           <div class="art-frame crimson">
-            <!-- TODO: Có thể thay/ghép ảnh Lobby 3 màn hình hoặc video vào trận 50m -->
-            <img src="slides_assets/slide7_boss_raid.jpg"
-              alt="3 chiến binh Neon hợp lực tấn công Boss Hoàng Đế khổng lồ trên đấu trường 50m">
+            <img src="slides_assets/4_2.png" alt="3 Slot Preview nhân vật Boss Raid real-time">
           </div>
 
-          <ul class="points-stack">
-            <li class="point-card crimson">
-              <h3>Phòng 4 Người (Không Bot AI)</h3>
-              <p>Tối đa <strong>4 người chơi thật</strong> (<strong>1–3 Chiến binh</strong> đánh chính + <strong>Khán
-                  giả</strong>), hỗ trợ <strong>Solo 1P / Steam / LAN</strong> và đổi vai trực tiếp trong Lobby.</p>
-            </li>
-            <li class="point-card amber">
-              <h3>Lobby Trang Bị Real-Time 3 Màn Hình</h3>
-              <p>3 khung preview chạy song song; đổi <strong>Skin, Màu sắc, 9 Vũ khí &amp; 11 Tuyệt kỹ</strong> cập
-                nhật tức thì lên mọi màn hình.</p>
-            </li>
-            <li class="point-card">
-              <h3>Đấu Trường 50m &amp; Camera Co-op</h3>
-              <p>Mở rộng lên <strong>RaidArena 50m</strong> (5 chủ đề Elite + 4 bệ nhảy); mỗi máy tự bám khung hình
-                <strong>(Local Player + Boss)</strong>.</p>
-            </li>
-          </ul>
+          <div>
+            <h2 class="slide-title">3 Slot Preview</h2>
+            <p class="raid-desc">
+              Ba khung preview nhân vật (<strong>_p1PreviewCam</strong>, <strong>_p2PreviewCam</strong>,
+              <strong>_p3PreviewCam</strong>) hoạt động song song trong Lobby. Mọi thay đổi về <strong>Skin, Màu sắc,
+                9 Vũ khí &amp; 11 Tuyệt kỹ</strong> (khóa trang bị Boss Cuối) được đồng bộ real-time lên toàn bộ màn
+              hình trong phòng.
+            </p>
+          </div>
         </div>
       </section>
 
-      <!-- SLIDE 8 — P3.4: CHẾ ĐỘ BOSS RAID (2/2) — CƠ CHẾ CHIẾN ĐẤU & VINH DANH -->
+      <!-- PART 4 — SLIDE 2: STEAM MODE -->
       <section data-background-color="#050814">
-        <div class="slide-tag crimson">P3 • Boss Raid (Combat &amp; Sync)</div>
-        <h2 class="slide-title">Cơ chế Chiến đấu Co-op &amp; Vinh danh Đội hình</h2>
+        <div class="stack-slide">
+          <div class="slide-tag crimson" style="margin-bottom: 0;">P3 • Boss Raid (2/7)</div>
+          <h2 class="slide-title">Steam Mode</h2>
 
-        <div class="split-grid">
-          <ul class="points-stack">
-            <li class="point-card crimson">
-              <h3>Boss Tiến Hóa Theo Số Người</h3>
-              <p>Thanh máu <strong>Multi-Bar (×1/×2/×3)</strong> kèm <strong>Enrage Burst</strong> (+8% tốc đánh Boss,
-                hồi +100 HP cả đội); bật <strong>Kháng Choáng</strong> từ 2P+.</p>
-            </li>
-            <li class="point-card amber">
-              <h3>Dynamic Aggro &amp; Cứu Đồng Đội</h3>
-              <p>Boss đổi mục tiêu mỗi <strong>2.8s</strong> (🎯), tắt <strong>Friendly Fire</strong>; về 0 HP sẽ
-                <strong>Gục Ngã</strong>, đứng trong vòng vàng <strong>3.0s</strong> để hồi sinh <strong>45%
-                  HP</strong> (3 lượt chung).</p>
-            </li>
-            <li class="point-card emerald">
-              <h3>Đồng Bộ Zero-Desync &amp; Bảng Vinh Danh</h3>
-              <p><strong>Host-Authoritative</strong> đồng bộ Telegraph, Laser, Cột Đá; cuối trận vinh danh <strong>Tổng
-                  sát thương, Combo cao nhất, Parry &amp; Cứu đồng đội</strong>.</p>
-            </li>
-          </ul>
+          <div class="media-row-2">
+            <div class="art-frame crimson">
+              <img src="slides_assets/4_1.png" alt="Lobby Boss Raid tab Steam 4P">
+            </div>
+            <div class="art-frame crimson">
+              <img src="slides_assets/4_3.png" alt="Danh sách phòng 4 người và bảng chọn Boss">
+            </div>
+          </div>
 
-          <div class="art-frame crimson">
-            <!-- TODO: Thay bằng <video src="slides_assets/slide8_boss_raid_combat.mp4" autoplay loop muted playsinline> khi có clip gameplay -->
-            <img src="slides_assets/slide7_boss_raid.jpg"
-              alt="Cơ chế Multi-Bar HP, Dynamic Aggro, vòng cứu đồng đội và bảng tổng kết Boss Raid">
+          <p class="raid-desc">
+            Vận hành trên nền <strong>Mirror + FizzySteamworks</strong>, hỗ trợ tạo phòng tối đa <strong>4 người chơi
+              thật</strong> (<strong>1–3 Chiến binh</strong> đánh chính + <strong>Khán giả</strong>, <strong>0 Bot
+              AI</strong>). Thành viên có thể đổi vai Chiến binh ↔ Khán giả và xem trước thông số Boss theo số người
+            ngay tại Lobby.
+          </p>
+        </div>
+      </section>
+
+      <!-- PART 4 — SLIDE 3: LAN MODE -->
+      <section data-background-color="#050814">
+        <div class="slide-tag crimson">P3 • Boss Raid (3/7)</div>
+        <div class="split-grid reverse">
+          <div class="media-col-2">
+            <div class="art-frame crimson">
+              <img src="slides_assets/4_4.png" alt="Lobby Boss Raid tab LAN 4P theo IP">
+            </div>
+            <div class="art-frame crimson">
+              <img src="slides_assets/4_5.png" alt="Vào trận Boss Raid trên đấu trường 50m">
+            </div>
+          </div>
+
+          <div>
+            <h2 class="slide-title">LAN Mode</h2>
+            <p class="raid-desc">
+              Kết nối nội bộ qua <strong>KcpTransport</strong> dùng chung lõi <strong>ShadowNetworkManager</strong> với
+              độ trễ thấp. Kiến trúc <strong>Host-Authoritative</strong> (<code>RaidFighterSyncMsg</code> 30Hz,
+              <code>RaidVfxEventMsg</code>) đồng bộ toàn bộ sát thương, Telegraph, Laser và thực thể sân lên Client
+              &amp; Khán giả.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PART 4 — SLIDE 4: MULTI-BAR -->
+      <section data-background-color="#050814">
+        <div class="stack-slide">
+          <div class="slide-tag crimson" style="margin-bottom: 0;">P3 • Boss Raid (4/7)</div>
+          <h2 class="slide-title">Multi-Bar</h2>
+
+          <div class="art-frame crimson" style="max-width: 820px; width: 100%;">
+            <img src="slides_assets/4_6.png" alt="Thanh máu Boss nhiều tầng và sóng chấn động Enrage Burst"
+              style="max-height: 340px; object-fit: contain; background: #070b18;">
+          </div>
+
+          <p class="raid-desc">
+            Số tầng máu Boss tự động co giãn theo số người (<strong>×1 / ×2 / ×3</strong>). Mỗi khi vỡ 1 tầng, Boss
+            kích hoạt <strong>Enrage Burst</strong> đẩy lùi, tăng <strong>+8%</strong> tốc độ đánh và hồi <strong>+100
+              HP</strong> cho cả đội, kết hợp <strong>Kháng Choáng</strong> (<code>3.0s–3.8s</code>) từ 2P+ để tránh
+            stun-lock.
+          </p>
+        </div>
+      </section>
+
+      <!-- PART 4 — SLIDE 5: AGGRO -->
+      <section data-background-color="#050814">
+        <div class="slide-tag crimson">P3 • Boss Raid (5/7)</div>
+        <div class="split-grid reverse">
+          <div class="media-grid-3">
+            <div class="art-frame crimson">
+              <img src="slides_assets/4_7.png" alt="Biểu tượng mục tiêu Aggro trên đầu chiến binh">
+            </div>
+            <div class="art-frame crimson">
+              <img src="slides_assets/4_8.png" alt="Boss chuyển hướng mục tiêu sau chu kỳ 2.8s">
+            </div>
+            <div class="art-frame crimson">
+              <img src="slides_assets/4_9.png" alt="Đội hình 3 chiến binh trên đấu trường 50m">
+            </div>
+          </div>
+
+          <div>
+            <h2 class="slide-title">Aggro</h2>
+            <p class="raid-desc">
+              Hệ thống <strong>Dynamic Aggro</strong> tính điểm đe dọa và đổi mục tiêu mỗi <strong>2.8s</strong>, đánh
+              dấu bằng vòng <strong>🎯</strong> trực quan. Cơ chế <strong>Friendly Fire = OFF</strong> cho phép cả đội
+              thoải mái tung chiêu diện rộng trên đấu trường <strong>50m</strong>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PART 4 — SLIDE 6: REVIVE -->
+      <section data-background-color="#050814">
+        <div class="stack-slide">
+          <div class="slide-tag crimson" style="margin-bottom: 0;">P3 • Boss Raid (6/7)</div>
+          <h2 class="slide-title">Revive</h2>
+
+          <div class="media-row-2">
+            <div class="art-frame crimson">
+              <img src="slides_assets/4_10.png" alt="Trạng thái Gục Ngã isDowned kèm vòng sáng vàng">
+            </div>
+            <div class="art-frame crimson">
+              <img src="slides_assets/4_11.png" alt="Đồng đội đứng trong vòng vàng 3.0s để hồi sinh 45% HP">
+            </div>
+          </div>
+
+          <p class="raid-desc">
+            Kích hoạt từ chế độ <strong>2P+</strong>: chiến binh hết máu không bị loại ngay mà vào trạng thái
+            <strong>Gục Ngã</strong>. Đồng đội đứng trong vòng cứu <strong>3.0s</strong> sẽ hồi sinh người gục với
+            <strong>45% HP</strong> từ quỹ <strong>3 lượt cứu chung/trận</strong>.
+          </p>
+        </div>
+      </section>
+
+      <!-- PART 4 — SLIDE 7: VICTORY -->
+      <section data-background-color="#050814">
+        <div class="slide-tag emerald">P3 • Boss Raid (7/7)</div>
+        <div class="split-grid reverse">
+          <div class="art-frame crimson" style="border-color: rgba(46, 232, 154, 0.38);">
+            <img src="slides_assets/4_12.png" alt="Màn hình Victory Boss Raid và bảng vinh danh 4 chỉ số">
+          </div>
+
+          <div>
+            <h2 class="slide-title">Victory</h2>
+            <p class="raid-desc" style="border-left-color: var(--emerald);">
+              Kết thúc trận đấu, hệ thống tổng hợp <strong>thời gian hạ Boss</strong> và vinh danh đóng góp của từng
+              chiến binh qua 4 chỉ số: <strong>Tổng sát thương</strong>, <strong>Combo cao nhất</strong>, <strong>Số
+                lần Perfect Parry</strong> và <strong>Số lần Cứu đồng đội</strong>.
+            </p>
           </div>
         </div>
       </section>
