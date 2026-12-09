@@ -20,3 +20,15 @@
   2. (`amber`) **9 Vũ khí** — 11 Tuyệt kỹ tự chọn
   3. (`crimson`) **21 Màn** — Cốt truyện 6 Chương
   4. (`emerald`) **1–4P** — PvP & Co-op Boss Raid
+
+---
+
+## Slide 2: Sơ lược các Part & Dàn ý nội dung
+
+- **Layout:** `.outline-grid` (Lưới 3 thẻ theo đúng 3 Part trong `CONTENT.MD`)
+- **Tag:** `P1 • Cấu trúc bài trình bày` (`cyan`)
+- **Tiêu đề (`.slide-title`):** `Sơ lược các Part & Dàn ý nội dung`
+- **Nội dung (3 thẻ tổng quan theo thứ tự `Part 1` → `Part 3`):**
+  1. (`cyan`) **Part 1 — Giới thiệu tổng quan & Dẫn dắt:** Giới thiệu **2BallsImpact**, phong cách **Neon Thủy Mặc** và các thông số cốt lõi.
+  2. (`amber`) **Part 2 — Động lực, Vấn đề & Giải pháp:** Lý do xây dựng game, giải quyết bài toán spam chiêu, đồ họa VFX và đồng bộ mạng.
+  3. (`crimson`) **Part 3 — Các chế độ chơi & Tiện ích:** **Online & PvP 1v1**, **Boss Raid (1v4 Online)**, **Offline Story Mode (21 Màn)**, **Tiện ích [F1]/[F2]** & **Live Demo**.

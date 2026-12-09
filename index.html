@@ -376,6 +376,70 @@
       border-top: 3px solid var(--crimson);
       text-align: center;
     }
+
+    /* Outline Grid (Slide 2) */
+    .outline-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 10px;
+    }
+
+    .outline-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-top: 3px solid var(--cyan);
+      border-radius: 14px;
+      padding: 18px 20px;
+      backdrop-filter: blur(8px);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .outline-card.amber {
+      border-top-color: var(--amber);
+    }
+
+    .outline-card.crimson {
+      border-top-color: var(--crimson);
+    }
+
+    .outline-card.emerald {
+      border-top-color: var(--emerald);
+    }
+
+    .outline-card.violet {
+      border-top-color: var(--violet);
+    }
+
+    .outline-num {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 0.44em;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--cyan);
+      text-transform: uppercase;
+    }
+
+    .outline-card.amber .outline-num { color: var(--amber); }
+    .outline-card.crimson .outline-num { color: var(--crimson); }
+    .outline-card.emerald .outline-num { color: var(--emerald); }
+    .outline-card.violet .outline-num { color: var(--violet); }
+
+    .outline-card h3 {
+      font-size: 0.66em !important;
+      font-weight: 700 !important;
+      color: #ffffff;
+      margin: 0 !important;
+    }
+
+    .outline-card p {
+      font-size: 0.46em !important;
+      line-height: 1.45 !important;
+      color: var(--text-muted);
+      margin: 0 !important;
+    }
   </style>
 </head>
 
@@ -401,6 +465,34 @@
             <div class="kpi-pill amber"><span>9 Vũ khí</span>11 Tuyệt kỹ tự chọn</div>
             <div class="kpi-pill crimson"><span>21 Màn</span>Cốt truyện 6 Chương</div>
             <div class="kpi-pill emerald"><span>1–4P</span>PvP &amp; Co-op Boss Raid</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 1B — P1: SƠ LƯỢC CÁC PART & DÀN Ý BÀI THUYẾT TRÌNH -->
+      <section data-background-color="#050814">
+        <div class="slide-tag">P1 • Cấu trúc bài trình bày</div>
+        <h2 class="slide-title">Sơ lược các Part &amp; Dàn ý nội dung</h2>
+
+        <div class="outline-grid">
+          <div class="outline-card">
+            <span class="outline-num">Part 1</span>
+            <h3>Giới thiệu tổng quan &amp; Dẫn dắt</h3>
+            <p>Giới thiệu <strong>2BallsImpact</strong>, phong cách <strong>Neon Thủy Mặc</strong> và các thông số cốt
+              lõi.</p>
+          </div>
+
+          <div class="outline-card amber">
+            <span class="outline-num">Part 2</span>
+            <h3>Động lực, Vấn đề &amp; Giải pháp</h3>
+            <p>Lý do xây dựng game, giải quyết bài toán spam chiêu, đồ họa VFX và đồng bộ mạng.</p>
+          </div>
+
+          <div class="outline-card crimson">
+            <span class="outline-num">Part 3</span>
+            <h3>Các chế độ chơi &amp; Tiện ích</h3>
+            <p><strong>Online &amp; PvP 1v1</strong>, <strong>Boss Raid (1v4)</strong>, <strong>Story Mode (21
+                Màn)</strong>, <strong>Tiện ích [F1]/[F2]</strong> &amp; <strong>Live Demo</strong>.</p>
           </div>
         </div>
       </section>
