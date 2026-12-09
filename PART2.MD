@@ -1,6 +1,6 @@
 # PART 2 — Động Lực Phát Triển, Vấn Đề & Giải Pháp
 
-> **Phạm vi:** Giải thích lý do xây dựng dự án và cách kiến trúc kỹ thuật giải quyết các bài toán thực tế.
+> **Phạm vi:** Lý do chọn xây dựng game đối kháng 2D Neon và chuỗi móc xích **Vấn đề → Giải pháp**.
 
 ---
 
@@ -10,24 +10,35 @@
 - **Tag:** `P2 • Động lực phát triển` (`cyan`)
 - **Tiêu đề (`.slide-title`):** `Vì sao chọn xây dựng 2BallsImpact?`
 - **Media (Cột phải — `.art-frame`):**
-  - *File hiện tại:* `slides_assets/slide2_vision.jpg` *(khuyến khích nâng cấp thành video gameplay ngắn quay cảnh Dash 8 hướng + combo Katana/Thương)*.
-  - *Mô tả:* Chiến binh hình cầu lướt 8 hướng, chém Katana và đâm Thương.
+  - *Ảnh chính:* `slides_assets/p2_neon_arena.jpg` — Đấu trường **2D Neon** với 2 trái banh phát sáng giao đấu.
+  - *Ảnh bổ sung 1:* `slides_assets/p2_sphere_character.jpg` — Tạo hình chiến binh hình cầu tối giản, bắt mắt.
+  - *Ảnh bổ sung 2:* `slides_assets/p2_fast_combo.jpg` — Nhịp đánh nhanh, hiệu ứng chém Neon kiểu **Shadow Fight 2**.
+
+![Đấu trường 2D Neon](slides_assets/p2_neon_arena.jpg)
+![Tạo hình nhân vật 2D Neon](slides_assets/p2_sphere_character.jpg)
+![Combo nhịp độ nhanh](slides_assets/p2_fast_combo.jpg)
+
 - **Nội dung (Cột trái — `.points-stack`):**
-  1. (`cyan`) **Chiến đấu tối giản, đọc chiêu chuẩn xác:** Tạo hình **chiến binh hình cầu** loại bỏ chi tiết thừa, làm nổi bật **hitbox, đường kiếm & nhịp Dash 360°**.
-  2. (`amber`) **Tự do phối ghép lối chơi:** Kết hợp **9 hệ vũ khí** và **11 tuyệt kỹ** để tạo phong cách riêng: áp sát, phản đòn hay cấu rỉa tầm xa.
-  3. (`emerald`) **Trải nghiệm trọn vẹn Solo lẫn Co-op:** Không chỉ dừng ở đối kháng 1v1, game mở rộng sang **Cốt truyện minh oan** và **Boss Raid 4 người**.
+  1. (`cyan`) **Đẹp – Nhẹ – Mượt:** Tạo hình **2 trái banh 2D Neon** tối giản — nổi bật, chạy mượt mọi máy.
+  2. (`amber`) **Nhịp nhanh kiểu Shadow Fight 2:** Thao tác gọn, **skill đơn giản** — dễ làm quen, giàu phản xạ.
+  3. (`emerald`) **Mở rộng trải nghiệm:** Liên thông từ **PvP 1v1** sang **Boss Raid** nhóm và **Cốt truyện** cày đồ.
 
 ---
 
 ## Slide 2: Những vấn đề thực tế & Giải pháp
 
 - **Layout:** `.split-grid.reverse` (Media trái — Chữ phải)
-- **Tag:** `P2 • Thách thức & Kiến trúc` (`crimson`)
+- **Tag:** `P2 • Vấn đề & Giải pháp` (`crimson`)
 - **Tiêu đề (`.slide-title`):** `Những vấn đề thực tế & Giải pháp`
 - **Media (Cột trái — `.art-frame.crimson`):**
-  - *File hiện tại:* `slides_assets/slide3_solutions.jpg` *(có thể thay bằng video clip khoảnh khắc Perfect Parry làm choáng đối thủ)*.
-  - *Mô tả:* Va chạm Perfect Parry với khiên lục giác vàng xanh giữa hai chiến binh.
+  - *Ảnh chính:* `slides_assets/p2_parry_action.jpg` — Khoảnh khắc **PARRY!** tốc độ cao, dễ nhập môn nhưng vẫn đòi hỏi phản xạ.
+  - *Ảnh bổ sung:* `slides_assets/p2_loadout_ui.jpg` — Trang bị liên thông: mở khóa **Vũ khí & Skill** từ Cốt truyện để mang vào **Boss Raid & PvP**.
+
+![Khoảnh khắc Parry phản đòn](slides_assets/p2_parry_action.jpg)
+![Giao diện trang bị Vũ khí và Chiêu thức](slides_assets/p2_loadout_ui.jpg)
+
 - **Nội dung (Cột phải — `.points-stack` với badge `Vấn đề` / `Giải pháp`):**
-  1. (`crimson`) **Vấn đề:** Spam đòn đánh thiếu chiều sâu → **Giải pháp:** Hệ thống **Thể lực (Stamina)**, Đỡ thường & **Perfect Parry (0.18s)** làm choáng + hồi Mana.
-  2. (`amber`) **Vấn đề:** Hiệu ứng & Sprite ban đầu thô, rối mắt → **Giải pháp:** **URP 2D HDR Bloom**, bộ VFX 512px tách lớp & Sprite Boss/Vũ khí nguyên khối sắc nét.
-  3. (`cyan`) **Vấn đề:** Độ trễ Online & loạn khung hình map 50m → **Giải pháp:** **Mirror Host-Authoritative (30Hz)**, Client Visual Proxy & **Camera Raid** bám mục tiêu.
+  1. (`cyan`) **Vấn đề:** Đồ họa đẹp thường nặng, dễ lag → **Giải pháp:** **2D Neon tối giản** (2 trái banh phát sáng, đẹp & mượt).
+  2. (`amber`) **Vấn đề:** Combo phức tạp, khó nhập môn → **Giải pháp:** Nhịp nhanh, **skill đơn giản** kiểu **Shadow Fight 2**.
+  3. (`crimson`) **Vấn đề:** Đấu 1v1 truyền thống dễ chán → **Giải pháp:** **Boss Raid** — tương tác nhóm & tăng chiến thuật.
+  4. (`emerald`) **Vấn đề:** Tách biệt chơi đơn – Online, thiếu động lực cày → **Giải pháp:** **Cốt truyện liên thông** — cày vũ khí & skill mang vào **Boss & PvP**.
