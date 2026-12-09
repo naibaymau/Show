@@ -16,38 +16,54 @@ Repository chứa bộ slide thuyết trình tương tác cho tựa game **2Ball
 
 ---
 
-## 2. Cấu trúc thư mục
+## 2. Cấu trúc thư mục & Master Presentation Outline
 
 ```text
 Show/
 ├── index.html          # File trình chiếu chính (Reveal.js + CSS + toàn bộ <section>)
-├── CONTENT.MD          # Nguồn chuẩn (Single Source of Truth) về cấu trúc, nội dung & vị trí ảnh/video từng slide
+├── CONTENT.MD          # Master Index & Global Slide Specifications (quy chuẩn chung + mục lục slide)
+├── PART1.MD            # Part 1: Giới thiệu tổng quan & Dẫn dắt
+├── PART2.MD            # Part 2: Động lực phát triển, Vấn đề thực tế & Giải pháp
+├── PART3.MD            # Part 3: Chế độ Online & PvP 1v1
+├── PART4.MD            # Part 3: Chế độ Boss Raid (1v4 Online / Solo 1P & Co-op 4P)
+├── PART5.MD            # Part 3: Chế độ Offline (Story Mode 21 Màn)
+├── PART6.MD            # Part 3: Tiện ích trong game (Sổ tay, Training, Đấu máy) & Live Demo
 ├── README.md           # Tài liệu hướng dẫn tech stack & quy trình AI vibe slide
 └── slides_assets/      # Ảnh và video minh họa cho từng slide
 ```
 
+### Master Presentation Outline
+- **Part 1 ([`PART1.MD`](./PART1.MD)):** Giới thiệu tổng quan dự án & Câu hỏi dẫn dắt (Hook).
+- **Part 2 ([`PART2.MD`](./PART2.MD)):** Lý do xây dựng tựa game, Các vấn đề thực tế & Giải pháp kiến trúc.
+- **Part 3 — Các chế độ chơi & Tiện ích:**
+  - **Online & PvP Mode ([`PART3.MD`](./PART3.MD)):** Đấu trường Online Steam P2P / LAN, Bo3 & Hệ thống map `34m`.
+  - **Boss Raid Mode ([`PART4.MD`](./PART4.MD)):** Phòng 4P (`1–3` Chiến binh + Khán giả), Lobby Real-Time 3 màn hình, Multi-Bar HP, Dynamic Aggro, Revive & Host-Authoritative Sync.
+  - **Offline Story Mode ([`PART5.MD`](./PART5.MD)):** Hành trình 21 Màn (6 Chương, 5 Elite Boss) & Cutscene Thủy Mặc.
+  - **In-Game Utilities & Closing ([`PART6.MD`](./PART6.MD)):** Sổ tay `[F1]`, Training Mode, AI Bot / 2P chung máy, Demo Mod `[F2]` & Slide Kết thúc.
+
 ---
 
-## 3. Cách thức thực hiện khi AI Vibe Slide
+## 3. Quy trình AI Vibe-Coding Slide (`CONTENT.MD` + `PARTX.MD`)
 
-### Nguồn dữ liệu để AI đọc
-1. **Cấu trúc & Nội dung Slide:** Đọc file [`CONTENT.MD`](./CONTENT.MD) đầu tiên. Đây là bản thiết kế chuẩn quy định thứ tự slide, layout, nội dung từng thẻ điểm và vị trí chèn ảnh/video.
-2. **Mẫu HTML/CSS chuẩn:** Đọc [`index.html`](./index.html) để tái sử dụng đúng các class CSS sẵn có (`.slide-tag`, `.slide-title`, `.split-grid`, `.point-card`, `.art-frame`, `.kpi-pill`...).
-3. **Thông số kỹ thuật / Tính năng game (khi cần kiểm chứng):** Đối chiếu trực tiếp trong codebase `../2BallsImpact/` (ví dụ `Assets/Scripts/`, các file `KE_HOACH_*.md`).
+### Bước 1: Đọc cấu trúc & quy chuẩn
+1. Đọc [`CONTENT.MD`](./CONTENT.MD) để nắm **Global Slide Specifications** (bảng màu, layout, typography) và thứ tự slide trong **Master Slide Index**.
+2. Đọc tệp **`PARTX.MD`** tương ứng với phần cần chỉnh sửa để lấy nội dung từng thẻ điểm, tag màu, layout và vị trí đặt ảnh/video.
+3. Đọc [`index.html`](./index.html) để tái sử dụng đúng cấu trúc HTML/CSS có sẵn.
+4. Khi cần kiểm chứng thông số/tính năng game mới, đối chiếu trực tiếp trong codebase `../2BallsImpact/` (ví dụ `Assets/Scripts/`, các file `KE_HOACH_*.md`).
 
-### Quy tắc hướng dẫn cho AI khi tạo / chỉnh sửa slide
-- **Ngắn gọn, dễ quét mắt:** Mỗi slide chỉ giữ tối đa **3–4 `.point-card`**, mỗi card gồm 1 tiêu đề ngắn + 1–2 dòng mô tả súc tích, làm nổi bật từ khóa bằng `<strong>`.
-- **Xen kẽ bố cục:** Luân phiên giữa `.split-grid` (chữ trái – ảnh/video phải) và `.split-grid.reverse` (ảnh/video trái – chữ phải) để tránh nhàm chán.
-- **Nhất quán màu nhấn:** Dùng đúng modifier màu (mặc định `cyan`, `.amber`, `.crimson`, `.emerald`, `.violet`) đồng bộ giữa `.slide-tag`, `.point-card` và `.art-frame`.
+### Bước 2: Quy tắc sinh/cập nhật HTML trong `index.html`
+- **Giữ thứ tự chuẩn:** Render các `<section>` trong `index.html` đúng theo thứ tự từ `PART1.MD` → `PART6.MD` trong `CONTENT.MD`.
+- **Ngắn gọn, dễ quét mắt:** Mỗi slide giữ tối đa `3–4` `.point-card`, làm nổi bật từ khóa bằng `<strong>`.
+- **Xen kẽ bố cục:** Luân phiên `.split-grid` và `.split-grid.reverse` giữa các slide liên tiếp.
 - **Chèn Ảnh & Video đúng chuẩn:**
-  - Mọi file media phải đặt trong `slides_assets/`.
-  - **Ảnh tĩnh:** Đặt trong `<div class="art-frame"><img src="slides_assets/..." alt="..."></div>` hoặc làm nền qua `data-background-image="..."`.
-  - **Video demo gameplay:** Đặt trong `.art-frame` với `<video src="slides_assets/..." autoplay loop muted playsinline style="width:100%; display:block; max-height:520px; object-fit:cover;"></video>` (hoặc `data-background-video`).
-- **Đồng bộ 2 chiều:** Khi thêm, tách hoặc sửa nội dung slide trong `index.html`, luôn cập nhật tương ứng vào `CONTENT.MD`.
+  - Mọi file media đặt trong `slides_assets/`.
+  - **Ảnh tĩnh:** `<div class="art-frame"><img src="slides_assets/..." alt="..."></div>` hoặc `data-background-image="..."`.
+  - **Video demo gameplay:** `<div class="art-frame"><video src="slides_assets/..." autoplay loop muted playsinline style="width:100%; display:block; max-height:520px; object-fit:cover;"></video></div>`.
+- **Đồng bộ 3 chiều:** Khi sửa nội dung slide, luôn giữ đồng bộ giữa `PARTX.MD` ↔ `CONTENT.MD` (Master Index) ↔ `index.html`.
 
 ---
 
 ## 4. Cách chạy xem thử (Local Preview)
 
-- Mở trực tiếp `index.html` bằng trình duyệt, hoặc dùng extension **Live Server** trong VS Code để tự reload khi AI chỉnh sửa.
+- Mở trực tiếp [`index.html`](./index.html) bằng trình duyệt, hoặc dùng extension **Live Server** trong VS Code để tự reload khi AI chỉnh sửa.
 - Phím tắt Reveal.js: `←` / `→` chuyển slide, `F` bật toàn màn hình, `Esc` / `O` xem tổng quan toàn bộ deck.
