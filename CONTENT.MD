@@ -48,8 +48,13 @@
 
 ### Part 3 — Các chế độ chơi & Tiện ích
 4. **Chế độ Online & PvP 1v1** → [`PART3.MD`](./PART3.MD#slide-1-chế-độ-online--pvp-1v1)
-5. **Chế độ Boss Raid: Phòng 4P & Lobby Real-Time** → [`PART4.MD`](./PART4.MD#slide-1-chế-độ-boss-raid--phòng-4p--lobby-real-time)
-6. **Cơ chế Chiến đấu Co-op & Vinh danh Đội hình** → [`PART4.MD`](./PART4.MD#slide-2-cơ-chế-chiến-đấu-co-op--vinh-danh-đội-hình)
-7. **Chế độ Offline: Story Mode (21 Màn)** → [`PART5.MD`](./PART5.MD#slide-1-chế-độ-offline--story-mode-21-màn)
-8. **Tiện ích hỗ trợ: Sổ tay, Luyện tập & Đấu máy** → [`PART6.MD`](./PART6.MD#slide-1-tiện-ích-hỗ-trợ--sổ-tay-luyện-tập--đấu-máy)
-9. **Live Demo & Q&A** → [`PART6.MD`](./PART6.MD#slide-2-live-demo--qa)
+5. **Boss Raid — 3 Slot Preview** → [`PART4.MD`](./PART4.MD#slide-1-3-slot-preview--tùy-biến-real-time)
+6. **Boss Raid — Steam Mode** → [`PART4.MD`](./PART4.MD#slide-2-steam-mode--kết-nối-co-op-4-người)
+7. **Boss Raid — LAN Mode** → [`PART4.MD`](./PART4.MD#slide-3-lan-mode--mạng-nội-bộ--đồng-bộ-zero-desync)
+8. **Boss Raid — Multi-Bar** → [`PART4.MD`](./PART4.MD#slide-4-multi-bar--thanh-máu-nhiều-tầng--enrage)
+9. **Boss Raid — Aggro** → [`PART4.MD`](./PART4.MD#slide-5-aggro--điều-hướng-mục-tiêu-động)
+10. **Boss Raid — Revive** → [`PART4.MD`](./PART4.MD#slide-6-revive--gục-ngã--cứu-đồng-đội)
+11. **Boss Raid — Victory** → [`PART4.MD`](./PART4.MD#slide-7-victory--tổng-kết--bảng-vinh-danh)
+12. **Chế độ Offline: Story Mode (21 Màn)** → [`PART5.MD`](./PART5.MD#slide-1-chế-độ-offline--story-mode-21-màn)
+13. **Tiện ích hỗ trợ: Sổ tay, Luyện tập & Đấu máy** → [`PART6.MD`](./PART6.MD#slide-1-tiện-ích-hỗ-trợ--sổ-tay-luyện-tập--đấu-máy)
+14. **Live Demo & Q&A** → [`PART6.MD`](./PART6.MD#slide-2-live-demo--qa)
