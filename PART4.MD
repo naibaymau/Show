@@ -1,13 +1,26 @@
 # PART 4 — Chế Độ Boss Raid (1v4 Online)
 
-> **Phạm vi:** Trình bày chi tiết chế độ Săn Boss Co-op (Solo 1P & Co-op 4P: 1–3 Chiến binh + Khán giả, 0 Bot AI) qua **7 slide** theo đúng bố cục chuẩn (1–3 ảnh + mô tả ngắn gọn).
+> **Phạm vi:** Thuộc **Part 3 — Các chế độ chơi & Tiện ích** trong `CONTENT.MD`. Trình bày chế độ Săn Boss Co-op (Solo 1P & Co-op 4P: 1–3 Chiến binh + Khán giả, 0 Bot AI) qua **8 slide** (1 slide giới thiệu 2 phần + 7 slide chi tiết).
 
 ---
 
-## Slide 1: 3 Slot Preview — Tùy Biến Real-Time
+## Slide 1: Giới thiệu Chế độ Boss Raid (1v4 Online)
+
+- **Layout:** `.split-grid` (2 thẻ cấu trúc trái — Ảnh minh họa phải)
+- **Tag:** `P3 • Chế độ Boss Raid` (`crimson`)
+- **Tiêu đề:** `Chế độ Boss Raid: Solo 1P & Co-op 4P`
+- **Media (Cột phải — `.art-frame.crimson`):**
+  - `slides_assets/slide7_boss_raid.jpg` — *Toàn cảnh 3 chiến binh Neon hợp lực đối đầu Boss khổng lồ trên đấu trường 50m.*
+- **Nội dung (Cột trái — 2 thẻ `.point-card` thể hiện 2 phần của Mode Boss Raid):**
+  1. (`crimson`) **Phần 1 — Kết nối & Phòng chờ (Lobby 4P):** Hỗ trợ **3 Slot Preview** real-time, **Steam Mode** (`FizzySteamworks`) và **LAN Mode** (`KcpTransport`) cho tối đa 4 người (1–3 Chiến binh + Khán giả, 0 Bot AI).
+  2. (`amber`) **Phần 2 — Chi tiết cơ chế trong game:** Đầy đủ hệ thống **Multi-Bar HP & Enrage**, **Dynamic Aggro (`2.8s`)**, **Revive (`3.0s` / 3 lượt)** và bảng **Victory** vinh danh 4 chỉ số.
+
+---
+
+## Slide 2: 3 Slot Preview — Tùy Biến Real-Time
 
 - **Layout:** Bố cục 2 cột (Ảnh trái — Tiêu đề & mô tả phải)
-- **Tag:** `P3 • Boss Raid (1/7)` (`crimson`)
+- **Tag:** `P3 • Boss Raid — Kết nối (1/3)` (`crimson`)
 - **Tiêu đề:** `3 Slot Preview`
 - **Media (Cột trái — 1 ảnh):**
   - `slides_assets/4_2.png` — *Cận cảnh 3 khung preview nhân vật (`Slot 1 / 2 / 3`) hiển thị song song Skin, Màu sắc, Vũ khí và trạng thái `Ready`.*
@@ -16,10 +29,10 @@
 
 ---
 
-## Slide 2: Steam Mode — Kết Nối Co-op 4 Người
+## Slide 3: Steam Mode — Kết Nối Co-op 4 Người
 
 - **Layout:** Bố cục dọc (Tiêu đề trên — 2 ảnh ở giữa — Mô tả dưới)
-- **Tag:** `P3 • Boss Raid (2/7)` (`crimson`)
+- **Tag:** `P3 • Boss Raid — Kết nối (2/3)` (`crimson`)
 - **Tiêu đề:** `Steam Mode`
 - **Media (Giữa — 2 ảnh):**
   - `slides_assets/4_1.png` — *Giao diện Lobby Boss Raid tab **Steam 4P** (Tạo phòng / Nhập Steam ID / Mời bạn bè).*
@@ -29,10 +42,10 @@
 
 ---
 
-## Slide 3: LAN Mode — Mạng Nội Bộ & Đồng Bộ Zero-Desync
+## Slide 4: LAN Mode — Mạng Nội Bộ & Đồng Bộ Zero-Desync
 
 - **Layout:** Bố cục 2 cột (2 ảnh trái — Tiêu đề & mô tả phải)
-- **Tag:** `P3 • Boss Raid (3/7)` (`crimson`)
+- **Tag:** `P3 • Boss Raid — Kết nối (3/3)` (`crimson`)
 - **Tiêu đề:** `LAN Mode`
 - **Media (Cột trái — 2 ảnh):**
   - `slides_assets/4_4.png` — *Giao diện Lobby tab **LAN 4P** với ô nhập IP và nút Host / Join.*
@@ -42,10 +55,10 @@
 
 ---
 
-## Slide 4: Multi-Bar — Thanh Máu Nhiều Tầng & Enrage
+## Slide 5: Multi-Bar — Thanh Máu Nhiều Tầng & Enrage
 
 - **Layout:** Bố cục dọc (Tiêu đề trên — 1 ảnh ở giữa — Mô tả dưới)
-- **Tag:** `P3 • Boss Raid (4/7)` (`crimson`)
+- **Tag:** `P3 • Boss Raid — Chi tiết game (1/4)` (`crimson`)
 - **Tiêu đề:** `Multi-Bar`
 - **Media (Giữa — 1 ảnh):**
   - `slides_assets/4_6.png` — *Thanh máu Boss nhiều tầng (`×1 / ×2 / ×3`) ở đỉnh màn hình cùng hiệu ứng sóng chấn động **Enrage Burst**.*
@@ -54,10 +67,10 @@
 
 ---
 
-## Slide 5: Aggro — Điều Hướng Mục Tiêu Động
+## Slide 6: Aggro — Điều Hướng Mục Tiêu Động
 
 - **Layout:** Bố cục 2 cột (3 ảnh xếp lưới trái — Tiêu đề & mô tả phải)
-- **Tag:** `P3 • Boss Raid (5/7)` (`crimson`)
+- **Tag:** `P3 • Boss Raid — Chi tiết game (2/4)` (`crimson`)
 - **Tiêu đề:** `Aggro`
 - **Media (Cột trái — 3 ảnh):**
   - `slides_assets/4_7.png` — *Biểu tượng **`🎯`** xuất hiện trên đầu chiến binh đang giữ Aggro của Boss.*
@@ -68,10 +81,10 @@
 
 ---
 
-## Slide 6: Revive — Gục Ngã & Cứu Đồng Đội
+## Slide 7: Revive — Gục Ngã & Cứu Đồng Đội
 
 - **Layout:** Bố cục dọc (Tiêu đề trên — 2 ảnh ở giữa — Mô tả dưới)
-- **Tag:** `P3 • Boss Raid (6/7)` (`crimson`)
+- **Tag:** `P3 • Boss Raid — Chi tiết game (3/4)` (`crimson`)
 - **Tiêu đề:** `Revive`
 - **Media (Giữa — 2 ảnh):**
   - `slides_assets/4_10.png` — *Chiến binh về `0 HP` chuyển sang trạng thái **Gục Ngã (`isDowned`)** kèm vòng sáng vàng cứu hộ.*
@@ -81,10 +94,10 @@
 
 ---
 
-## Slide 7: Victory — Tổng Kết & Bảng Vinh Danh
+## Slide 8: Victory — Tổng Kết & Bảng Vinh Danh
 
 - **Layout:** Bố cục 2 cột (1 ảnh trái — Tiêu đề & mô tả phải)
-- **Tag:** `P3 • Boss Raid (7/7)` (`emerald`)
+- **Tag:** `P3 • Boss Raid — Chi tiết game (4/4)` (`emerald`)
 - **Tiêu đề:** `Victory`
 - **Media (Cột trái — 1 ảnh):**
   - `slides_assets/4_12.png` — *Màn hình **Victory** hiển thị thời gian hạ Boss và bảng thống kê chỉ số đóng góp của từng người chơi.*
