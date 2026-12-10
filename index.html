@@ -57,7 +57,7 @@
     .brand-title {
       font-family: 'Orbitron', 'Be Vietnam Pro', sans-serif !important;
       font-weight: 800;
-      font-size: 3.1em !important;
+      font-size: 2.35em !important;
       line-height: 1.05 !important;
       background: linear-gradient(90deg, #ffffff 0%, var(--cyan) 55%, var(--amber) 100%);
       -webkit-background-clip: text;
@@ -409,6 +409,75 @@
       border-top-color: var(--emerald);
     }
 
+    /* Team Grid (Slide 2) */
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .team-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-top: 3px solid var(--cyan);
+      border-radius: 14px;
+      padding: 22px 20px;
+      backdrop-filter: blur(8px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 6px;
+    }
+
+    .team-card.amber {
+      border-top-color: var(--amber);
+    }
+
+    .team-card.crimson {
+      border-top-color: var(--crimson);
+    }
+
+    .team-card.emerald {
+      border-top-color: var(--emerald);
+    }
+
+    .team-card .team-num {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 0.48em;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--text-muted);
+      text-transform: uppercase;
+    }
+
+    .team-card h3 {
+      margin: 0 !important;
+      font-size: 0.95em !important;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    /* Outline Banner (Slide 3) */
+    .outline-banner {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .outline-banner img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 1px solid var(--border-soft);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+      display: block;
+    }
+
     .outline-card.violet {
       border-top-color: var(--violet);
     }
@@ -480,7 +549,40 @@
         </div>
       </section>
 
-      <!-- SLIDE 1B — P1: SƠ LƯỢC CÁC PART & DÀN Ý BÀI THUYẾT TRÌNH -->
+      <!-- SLIDE 2 — P1: THÀNH VIÊN NHÓM THỰC HIỆN -->
+      <section data-background-color="#050814">
+        <div class="slide-tag">P1 • Giới thiệu thành viên</div>
+        <h2 class="slide-title">Thành viên nhóm thực hiện</h2>
+
+        <div class="team-grid">
+          <div class="team-card">
+            <span class="team-num">01</span>
+            <h3>Long</h3>
+          </div>
+          <div class="team-card amber">
+            <span class="team-num">02</span>
+            <h3>Thái</h3>
+          </div>
+          <div class="team-card crimson">
+            <span class="team-num">03</span>
+            <h3>Vương</h3>
+          </div>
+          <div class="team-card emerald">
+            <span class="team-num">04</span>
+            <h3>Trí</h3>
+          </div>
+          <div class="team-card">
+            <span class="team-num">05</span>
+            <h3>Đạt</h3>
+          </div>
+          <div class="team-card amber">
+            <span class="team-num">06</span>
+            <h3>Phúc</h3>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 3 — P1: SƠ LƯỢC CÁC PART & DÀN Ý BÀI THUYẾT TRÌNH -->
       <section data-background-color="#050814">
         <div class="slide-tag">P1 • Cấu trúc bài trình bày</div>
         <h2 class="slide-title">Sơ lược các Part &amp; Dàn ý nội dung</h2>
@@ -505,6 +607,12 @@
             <p><strong>Online &amp; PvP 1v1</strong>, <strong>Boss Raid (1v4)</strong>, <strong>Story Mode (21
                 Màn)</strong>, <strong>Tiện ích [F1]/[F2]</strong> &amp; <strong>Live Demo</strong>.</p>
           </div>
+        </div>
+
+        <div class="outline-banner">
+          <img src="slides_assets/1_1.png" alt="2BallsImpact Banner 1">
+          <img src="slides_assets/1_2.png" alt="2BallsImpact Banner 2">
+          <img src="slides_assets/1_3.png" alt="2BallsImpact Banner 3">
         </div>
       </section>
 
