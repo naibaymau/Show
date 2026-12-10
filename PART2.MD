@@ -25,26 +25,38 @@
 
 ---
 
-## Slide 2: Những vấn đề thực tế & Giải pháp
+## Slide 2: Vấn đề & Giải pháp (1/2) — Đồ họa & Lối chơi
 
 - **Layout:** `.split-grid.reverse` (Media trái — Chữ phải)
-- **Tag:** `P2 • Vấn đề & Giải pháp` (`crimson`)
-- **Tiêu đề (`.slide-title`):** `Những vấn đề thực tế & Giải pháp`
-- **Media (Cột trái — `.art-frame.crimson`):**
-  - *Ảnh chính:* `slides_assets/p2_parry_action.jpg` — Khoảnh khắc **PARRY!** tốc độ cao, dễ nhập môn nhưng vẫn đòi hỏi phản xạ.
-  - *Ảnh bổ sung 1 (Boss Raid — Thực chiến):* `slides_assets/p2_boss_raid_combat.jpg` — Trận chiến **Boss Tổng Quản Lò Rèn** (cột laser lửa, thanh máu Boss, cơ chế Aggro & chiến thuật).
-  - *Ảnh bổ sung 2 (Boss Raid — Phòng 4P):* `slides_assets/p2_boss_raid.jpg` — Phòng **Boss Raid** (Solo 1P / Co-op Online 4P): mở rộng tương tác nhóm.
-  - *Ảnh bổ sung 3 (Cốt truyện):* `slides_assets/p2_story_mode.jpg` — Chế độ **Cốt truyện (20 Màn)**: đánh bại Elite để mở khóa **Vũ khí & Tuyệt kỹ**.
-  - *Ảnh bổ sung 4 (Liên thông trang bị):* `slides_assets/p2_loadout_ui.jpg` — Mang trực tiếp **Vũ khí & Skill** đã mở khóa vào **Boss Raid & PvP**.
+- **Tag:** `P2 • Vấn đề & Giải pháp (1/2)` (`crimson`)
+- **Tiêu đề (`.slide-title`):** `Vấn đề & Giải pháp: Đồ họa & Lối chơi`
+- **Media (Cột trái — `.media-col-2`):**
+  - *Ảnh 1 (2D Neon):* `slides_assets/p2_neon_arena.jpg` — Đồ họa **2D Neon tối giản** (2 trái banh phát sáng, đẹp & mượt).
+  - *Ảnh 2 (Phản xạ):* `slides_assets/p2_parry_action.jpg` — Khoảnh khắc **PARRY!** tốc độ cao, dễ nhập môn nhưng vẫn đòi hỏi phản xạ.
 
+![Đồ họa 2D Neon tối giản](slides_assets/p2_neon_arena.jpg)
 ![Khoảnh khắc Parry phản đòn](slides_assets/p2_parry_action.jpg)
-![Thực chiến Boss Raid Tổng Quản Lò Rèn](slides_assets/p2_boss_raid_combat.jpg)
-![Chế độ Boss Raid tương tác nhóm](slides_assets/p2_boss_raid.jpg)
-![Chế độ Cốt truyện mở khóa Vũ khí và Tuyệt kỹ](slides_assets/p2_story_mode.jpg)
-![Giao diện trang bị Vũ khí và Chiêu thức](slides_assets/p2_loadout_ui.jpg)
 
 - **Nội dung (Cột phải — `.points-stack` với badge `Vấn đề` / `Giải pháp`):**
   1. (`cyan`) **Vấn đề:** Đồ họa đẹp thường nặng, dễ lag → **Giải pháp:** **2D Neon tối giản** (2 trái banh phát sáng, đẹp & mượt).
   2. (`amber`) **Vấn đề:** Combo phức tạp, khó nhập môn → **Giải pháp:** Nhịp nhanh, **skill đơn giản** kiểu **Shadow Fight 2**.
-  3. (`crimson`) **Vấn đề:** Đấu 1v1 truyền thống dễ chán → **Giải pháp:** **Boss Raid** — tương tác nhóm & tăng chiến thuật.
-  4. (`emerald`) **Vấn đề:** Tách biệt chơi đơn – Online, thiếu động lực cày → **Giải pháp:** **Cốt truyện liên thông** — cày vũ khí & skill mang vào **Boss & PvP**.
+
+---
+
+## Slide 3: Vấn đề & Giải pháp (2/2) — Boss Raid & Cốt truyện
+
+- **Layout:** `.split-grid` (Chữ trái — Media phải)
+- **Tag:** `P2 • Vấn đề & Giải pháp (2/2)` (`crimson`)
+- **Tiêu đề (`.slide-title`):** `Vấn đề & Giải pháp: Boss Raid & Cốt truyện`
+- **Media (Cột phải — `.media-grid-3`):**
+  - *Ảnh chính (Boss Raid):* `slides_assets/p2_boss_raid_combat.jpg` — Trận chiến **Boss Tổng Quản Lò Rèn** (cột laser lửa, thanh máu Boss, cơ chế Aggro & chiến thuật).
+  - *Ảnh bổ sung 1 (Cốt truyện):* `slides_assets/p2_story_mode.jpg` — Chế độ **Cốt truyện (20 Màn)**: đánh bại Elite để mở khóa **Vũ khí & Tuyệt kỹ**.
+  - *Ảnh bổ sung 2 (Liên thông trang bị):* `slides_assets/p2_loadout_ui.jpg` — Mang trực tiếp **Vũ khí & Skill** đã mở khóa vào **Boss Raid & PvP**.
+
+![Thực chiến Boss Raid Tổng Quản Lò Rèn](slides_assets/p2_boss_raid_combat.jpg)
+![Chế độ Cốt truyện mở khóa Vũ khí và Tuyệt kỹ](slides_assets/p2_story_mode.jpg)
+![Giao diện trang bị Vũ khí và Chiêu thức](slides_assets/p2_loadout_ui.jpg)
+
+- **Nội dung (Cột trái — `.points-stack` với badge `Vấn đề` / `Giải pháp`):**
+  1. (`crimson`) **Vấn đề:** Đấu 1v1 truyền thống dễ chán → **Giải pháp:** **Boss Raid** — tương tác nhóm & tăng chiến thuật.
+  2. (`emerald`) **Vấn đề:** Tách biệt chơi đơn – Online, thiếu động lực cày → **Giải pháp:** **Cốt truyện liên thông** — cày vũ khí & skill mang vào **Boss & PvP**.
