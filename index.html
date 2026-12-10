@@ -148,6 +148,181 @@
       object-fit: cover;
     }
 
+    .art-frame video {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin: 0 !important;
+      border: none !important;
+      box-shadow: none !important;
+      max-height: 500px;
+      object-fit: contain;
+      background: #050814;
+    }
+
+    /* PART 5 — Story Mode Morph Header, 5-Elite Gallery & Cinematic Polish */
+    .story-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 10px;
+      width: 100%;
+    }
+
+    .story-topbar .slide-tag {
+      margin-bottom: 0;
+    }
+
+    .story-rail {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(10, 15, 34, 0.78);
+      border: 1px solid rgba(255, 176, 56, 0.24);
+      border-radius: 999px;
+      padding: 5px 12px;
+      backdrop-filter: blur(8px);
+    }
+
+    .story-step {
+      font-size: 0.34em;
+      font-weight: 700;
+      color: var(--text-muted);
+      padding: 3px 9px;
+      border-radius: 999px;
+      letter-spacing: 0.04em;
+      transition: all 0.35s ease;
+    }
+
+    .story-step.active {
+      color: #050814;
+      background: linear-gradient(90deg, var(--amber), #ffd26a);
+      box-shadow: 0 0 14px rgba(255, 176, 56, 0.55);
+    }
+
+    .story-step.active.cyan {
+      background: linear-gradient(90deg, var(--cyan), #7cf4ff);
+      box-shadow: 0 0 14px rgba(0, 230, 255, 0.55);
+    }
+
+    .story-step.active.crimson {
+      color: #ffffff;
+      background: linear-gradient(90deg, var(--crimson), #ff6b84);
+      box-shadow: 0 0 16px rgba(255, 59, 92, 0.65);
+    }
+
+    .story-step.done {
+      color: rgba(255, 210, 120, 0.85);
+    }
+
+    .story-media-cap {
+      padding: 7px 14px;
+      font-size: 0.36em;
+      font-weight: 600;
+      color: #d8e4ff;
+      background: rgba(7, 11, 24, 0.92);
+      border-top: 1px solid rgba(255, 176, 56, 0.22);
+      text-align: center;
+      letter-spacing: 0.02em;
+    }
+
+    .story-media-cap.crimson {
+      border-top-color: rgba(255, 59, 92, 0.28);
+      color: #ffd5dc;
+    }
+
+    @keyframes storyGlowAmber {
+      0%, 100% { box-shadow: 0 20px 55px rgba(0, 0, 0, 0.65), 0 0 24px rgba(255, 176, 56, 0.14); }
+      50% { box-shadow: 0 20px 55px rgba(0, 0, 0, 0.65), 0 0 38px rgba(255, 176, 56, 0.30); }
+    }
+
+    @keyframes storyGlowCrimson {
+      0%, 100% { box-shadow: 0 20px 55px rgba(0, 0, 0, 0.68), 0 0 26px rgba(255, 59, 92, 0.18); }
+      50% { box-shadow: 0 20px 55px rgba(0, 0, 0, 0.68), 0 0 42px rgba(255, 59, 92, 0.38); }
+    }
+
+    .story-pulse-amber {
+      animation: storyGlowAmber 3.6s ease-in-out infinite;
+    }
+
+    .story-pulse-crimson {
+      animation: storyGlowCrimson 3.2s ease-in-out infinite;
+    }
+
+    .elite-gallery-5 {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      max-width: 1120px;
+    }
+
+    .elite-tile {
+      width: 30.8%;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 176, 56, 0.36);
+      background: #070b18;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
+      transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .elite-tile:hover {
+      transform: translateY(-4px) scale(1.02);
+      border-color: rgba(255, 208, 102, 0.85);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.7), 0 0 20px rgba(255, 176, 56, 0.32);
+    }
+
+    .elite-tile img {
+      display: block;
+      width: 100%;
+      height: 136px;
+      object-fit: cover;
+      margin: 0 !important;
+      border: none !important;
+      box-shadow: none !important;
+    }
+
+    .elite-cap {
+      padding: 5px 8px;
+      font-size: 0.35em;
+      font-weight: 700;
+      color: #ffd588;
+      background: rgba(10, 15, 32, 0.94);
+      border-top: 1px solid rgba(255, 176, 56, 0.22);
+      text-align: center;
+      letter-spacing: 0.02em;
+    }
+
+    .story-bottom-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      width: 100%;
+      max-width: 1120px;
+      text-align: left;
+    }
+
+    .story-bottom-row .point-card {
+      padding: 10px 16px;
+    }
+
+    .story-stack-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      height: 100%;
+      gap: 10px;
+    }
+
+    .story-stack-wrap .slide-title {
+      margin-bottom: 0 !important;
+      text-align: center;
+    }
+
     .points-stack {
       display: flex;
       flex-direction: column;
@@ -744,33 +919,173 @@
         </div>
       </section>
 
-      <!-- SLIDE 6 — P3.3: CHẾ ĐỘ OFFLINE STORY MODE -->
-      <section data-background-color="#050814">
-        <div class="slide-tag amber">P3 • Chế độ chơi</div>
-        <h2 class="slide-title">Chế độ Offline: Story Mode (21 Màn)</h2>
+      <!-- PART 5 — SLIDE 1: TỔNG QUAN & CỐT TRUYỆN (VIDEO GIỚI THIỆU + MORPH) -->
+      <section data-auto-animate data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+        data-auto-animate-duration="0.78" data-background-color="#050814">
+        <div class="story-topbar" data-id="story-topbar">
+          <div class="slide-tag amber" data-id="story-tag">P3 • Story Mode (1/4)</div>
+          <div class="story-rail" data-id="story-rail">
+            <span class="story-step active">01 Cốt truyện</span>
+            <span class="story-step">02 5 Elite</span>
+            <span class="story-step">03 Chiến thuật</span>
+            <span class="story-step">04 Boss cuối</span>
+          </div>
+        </div>
+        <h2 class="slide-title" data-id="story-title" style="margin-bottom: 12px !important;">Tổng quan &amp; Cốt truyện</h2>
 
-        <div class="split-grid">
-          <ul class="points-stack">
-            <li class="point-card amber">
-              <h3>Hành trình minh oan Thái Cổ Môn</h3>
-              <p>Hóa thân đệ tử bị gài bẫy sát sư, lần theo tà khí đỏ sẫm để đoạt lại bảo vật <strong>Ảnh Tâm
-                  Ngọc</strong>.</p>
+        <div class="split-grid" style="height: calc(100% - 132px);">
+          <ul class="points-stack" style="gap: 12px;">
+            <li class="point-card amber" data-id="story-card-1">
+              <h3>Bối cảnh</h3>
+              <p>Hóa thân <strong>đệ tử thân truyền</strong> của môn phái cổ xưa canh giữ bảo vật quý giá.</p>
             </li>
-            <li class="point-card crimson">
-              <h3>6 Chương – 5 Elite Boss bản sắc riêng</h3>
-              <p>Vượt qua <em>Bích Thủy Thác, Huyết Đền, Lò Rèn, Thành Trì Cyber, Hành Lang Tinh Tú</em> tới <strong>Đại
-                  Điện Hoàng Kim</strong>.</p>
+            <li class="point-card crimson" data-id="story-card-2">
+              <h3>Biến cố Đêm Trăng Máu</h3>
+              <p>Mắc bẫy rời vị trí → <strong>Sư phụ bị sát hại</strong>, mất bảo vật, bị vu oan phản bội.</p>
             </li>
-            <li class="point-card">
-              <h3>Di sản Elite &amp; Dẫn truyện Thủy Mặc</h3>
-              <p>Mở khóa <strong>5 Vũ khí &amp; 5 Tuyệt kỹ Elite</strong>, kèm Cutscene Ken Burns và hộp thoại chân dung
-                tách biệt.</p>
+            <li class="point-card" data-id="story-card-3">
+              <h3>Hành trình minh oan</h3>
+              <p>Trốn chạy truy đuổi, buộc đối đầu <strong>Đại Sư Huynh</strong> và ngăn chặn <strong>âm mưu đen
+                  tối</strong>.</p>
             </li>
           </ul>
 
-          <div class="art-frame amber">
-            <img src="slides_assets/slide6_story_mode.jpg"
-              alt="Hành trình 6 chương từ Thác Bích Thủy, Huyết Đền, Lò Rèn, Thành phố Cyber tới Đại Điện Hoàng Kim">
+          <div class="art-frame amber story-pulse-amber" data-id="story-media">
+            <video src="slides_assets/5_story_intro.mp4" data-autoplay controls autoplay loop muted playsinline
+              style="max-height: 410px;">
+              Trình duyệt của bạn không hỗ trợ phát video HTML5.
+            </video>
+            <div class="story-media-cap">▶ Video giới thiệu cốt truyện — Biến cố Đêm Trăng Máu</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PART 5 — SLIDE 2: CẤU TRÚC MÀN CHƠI & 5 ELITE BOSS (MORPH GALLERY) -->
+      <section data-auto-animate data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+        data-auto-animate-duration="0.78" data-background-color="#050814">
+        <div class="story-stack-wrap">
+          <div class="story-topbar" data-id="story-topbar">
+            <div class="slide-tag amber" data-id="story-tag">P3 • Story Mode (2/4)</div>
+            <div class="story-rail" data-id="story-rail">
+              <span class="story-step done">01 Cốt truyện</span>
+              <span class="story-step active">02 5 Elite</span>
+              <span class="story-step">03 Chiến thuật</span>
+              <span class="story-step">04 Boss cuối</span>
+            </div>
+          </div>
+          <h2 class="slide-title" data-id="story-title">Cấu trúc màn chơi &amp; 5 Elite Boss</h2>
+
+          <div class="elite-gallery-5" data-id="story-media">
+            <div class="elite-tile">
+              <img src="slides_assets/5_elite1_man4.png" alt="Màn 4 — Đại Sư Huynh (Elite 1)">
+              <div class="elite-cap">Màn 4 • Elite 1 — Đại Sư Huynh</div>
+            </div>
+            <div class="elite-tile">
+              <img src="slides_assets/5_elite2_man8.png" alt="Màn 8 — Thủ Lĩnh Huyết Nguyệt (Elite 2)">
+              <div class="elite-cap">Màn 8 • Elite 2 — Thủ Lĩnh Huyết Nguyệt</div>
+            </div>
+            <div class="elite-tile">
+              <img src="slides_assets/5_elite3_man12.png" alt="Màn 12 — Tổng Quản Lò Rèn (Elite 3)">
+              <div class="elite-cap">Màn 12 • Elite 3 — Tổng Quản Lò Rèn</div>
+            </div>
+            <div class="elite-tile">
+              <img src="slides_assets/5_elite4_man16.png" alt="Màn 16 — Thống Lĩnh Cận Vệ Cyber (Elite 4)">
+              <div class="elite-cap">Màn 16 • Elite 4 — Thống Lĩnh Cận Vệ Cyber</div>
+            </div>
+            <div class="elite-tile">
+              <img src="slides_assets/5_elite5_man20.png" alt="Màn 20 — Hộ Vệ Tinh Tú (Elite 5)">
+              <div class="elite-cap">Màn 20 • Elite 5 — Hộ Vệ Tinh Tú</div>
+            </div>
+          </div>
+
+          <div class="story-bottom-row">
+            <div class="point-card amber" data-id="story-card-1">
+              <h3>5 chương chính (20 màn)</h3>
+              <p>Mỗi chương gồm <strong>3 màn lính thường</strong> và <strong>1 màn Elite lớn</strong>.</p>
+            </div>
+            <div class="point-card crimson" data-id="story-card-2">
+              <h3>Thiết kế Elite riêng biệt</h3>
+              <p>Mỗi Elite sở hữu <strong>vũ khí, kỹ năng và cơ chế chiến đấu</strong> riêng.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PART 5 — SLIDE 3: CHIẾN THUẬT, TIẾN TRÌNH & PHẦN THƯỞNG (MORPH REVERSE) -->
+      <section data-auto-animate data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+        data-auto-animate-duration="0.78" data-background-color="#050814">
+        <div class="story-topbar" data-id="story-topbar">
+          <div class="slide-tag" data-id="story-tag">P3 • Story Mode (3/4)</div>
+          <div class="story-rail" data-id="story-rail">
+            <span class="story-step done">01 Cốt truyện</span>
+            <span class="story-step done">02 5 Elite</span>
+            <span class="story-step active cyan">03 Chiến thuật</span>
+            <span class="story-step">04 Boss cuối</span>
+          </div>
+        </div>
+        <h2 class="slide-title" data-id="story-title" style="margin-bottom: 12px !important;">Chiến thuật, Tiến trình &amp; Phần thưởng</h2>
+
+        <div class="split-grid reverse" style="height: calc(100% - 132px);">
+          <div class="art-frame amber story-pulse-amber" data-id="story-media">
+            <img src="slides_assets/5_story_hub.png"
+              alt="Giao diện chọn chương cốt truyện, tóm tắt đã giải mã và danh sách màn chơi"
+              style="max-height: 405px; object-fit: contain; background: #070b18;">
+            <div class="story-media-cap">Giao diện chọn chương, manh mối &amp; danh sách 21 màn</div>
+          </div>
+
+          <ul class="points-stack" style="gap: 12px;">
+            <li class="point-card amber" data-id="story-card-1">
+              <h3>Tùy biến &amp; Thử thách</h3>
+              <p>Đổi tự do <strong>vũ khí, kỹ năng</strong> trước mỗi màn; độ khó cao buộc tối ưu trang bị.</p>
+            </li>
+            <li class="point-card crimson" data-id="story-card-2">
+              <h3>Độ khó &amp; Manh mối</h3>
+              <p><strong>Chỉ số &amp; AI</strong> tăng dần theo chương; thắng mỗi màn/chương mở thêm manh mối mới.</p>
+            </li>
+            <li class="point-card emerald" data-id="story-card-3">
+              <h3>Phần thưởng Elite → PvP</h3>
+              <p>Hạ Elite mở khóa <strong>vũ khí &amp; kỹ năng riêng</strong> (đã cân bằng), dùng tự do ở cả
+                <strong>PvP</strong>.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- PART 5 — SLIDE 4: CAO TRÀO — TRẬN CHIẾN BOSS CUỐI (MORPH CLIMAX) -->
+      <section data-auto-animate data-auto-animate-easing="cubic-bezier(0.22, 1, 0.36, 1)"
+        data-auto-animate-duration="0.78" data-background-color="#050814">
+        <div class="story-topbar" data-id="story-topbar">
+          <div class="slide-tag crimson" data-id="story-tag">P3 • Story Mode (4/4)</div>
+          <div class="story-rail" data-id="story-rail">
+            <span class="story-step done">01 Cốt truyện</span>
+            <span class="story-step done">02 5 Elite</span>
+            <span class="story-step done">03 Chiến thuật</span>
+            <span class="story-step active crimson">04 Boss cuối</span>
+          </div>
+        </div>
+        <h2 class="slide-title" data-id="story-title" style="margin-bottom: 12px !important;">Cao trào — Trận chiến Boss cuối</h2>
+
+        <div class="split-grid" style="height: calc(100% - 132px);">
+          <ul class="points-stack" style="gap: 12px;">
+            <li class="point-card crimson" data-id="story-card-1">
+              <h3>Vị Vua Hắc Hóa (Màn 21)</h3>
+              <p>Xuất hiện sau khi vượt qua trọn vẹn <strong>5 chương (20 màn chính truyện)</strong>.</p>
+            </li>
+            <li class="point-card amber" data-id="story-card-2">
+              <h3>Bộ chiêu độc quyền</h3>
+              <p>Sở hữu <strong>vũ khí và tuyệt kỹ riêng</strong> chỉ dành cho Boss cuối tại Đại Điện Hoàng Kim.</p>
+            </li>
+            <li class="point-card emerald" data-id="story-card-3">
+              <h3>Mở khóa toàn bộ cốt truyện</h3>
+              <p>Hạ Boss cuối giúp xâu chuỗi tình tiết và <strong>thấu hiểu tận gốc mọi mâu thuẫn</strong>.</p>
+            </li>
+          </ul>
+
+          <div class="art-frame crimson story-pulse-crimson" data-id="story-media">
+            <img src="slides_assets/5_final_boss_man21.png"
+              alt="Màn 21 — Hoàng Đế Phán Quyết — Boss cuối — Vị Vua Hắc Hóa"
+              style="max-height: 430px; object-fit: contain; background: #070b18;">
+            <div class="story-media-cap crimson">Màn 21 • Hoàng Đế Phán Quyết — Boss Cuối</div>
           </div>
         </div>
       </section>
