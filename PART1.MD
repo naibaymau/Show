@@ -45,3 +45,40 @@
   2. (`amber`) **Part 2 — Động lực, Vấn đề & Giải pháp:** Lý do xây dựng game, giải quyết bài toán spam chiêu, đồ họa VFX và đồng bộ mạng.
   3. (`crimson`) **Part 3 — Các chế độ chơi & Tiện ích:** **Online & PvP 1v1**, **Boss Raid (1v4 Online)**, **Offline Story Mode (21 Màn)**, **Tiện ích [F1]/[F2]** & **Live Demo**.
 - **Banner ảnh (`.outline-banner`):** `slides_assets/1_1.png`, `slides_assets/1_2.png`, `slides_assets/1_3.png` (lưới 3 cột phía dưới các thẻ Part).
+
+---
+
+## Slide 4: Gameplay
+
+- **Layout:** Bố cục 2 cột video đối xứng (`.media-row-2`, 2 khung kích thước bằng nhau, căn đối xứng, giữ nguyên tỷ lệ khung hình gốc của video, không cắt/kéo giãn).
+- **Quy tắc hiển thị:** Không thêm tiêu đề slide, không mô tả phụ hay chi tiết trang trí.
+- **Cột trái:**
+  - *Video:* `slides_assets/vid_cut.mp4`
+  - *Caption bên dưới:* `osu!mania`
+- **Cột phải:**
+  - *Video:* `slides_assets/chess_cut.mp4`
+  - *Caption bên dưới:* `Chess (GothamChess)`
+
+---
+
+## Slide 5: Guiding Question
+
+- **Layout:** Căn giữa tuyệt đối cả chiều ngang và chiều dọc trên canvas slide, nhiều khoảng trống âm, không ảnh, không icon, không phụ đề.
+- **Typography:** Font hiển thị cỡ lớn, in đậm, nổi bật.
+- **Nội dung (duy nhất):**
+  > “Điều gì tạo nên sự thú vị của từng trò chơi?”
+
+---
+
+## Slide 6: Core Fusion
+
+- **Layout:** Sơ đồ luồng hội tụ (Converging Diagram) gồm 3 nút và 2 đường nối chéo hướng xuống:
+  - **Nút trên-trái:** `Phản xạ`
+  - **Nút trên-phải:** `Khó đoán`
+  - **Nút dưới-giữa:** `Đối kháng` *(nhấn mạnh bằng cỡ chữ lớn hơn và màu nhấn riêng biệt)*
+- **Kết nối trực quan:** Hai đường thẳng / mũi tên chéo xuất phát từ `Phản xạ` (trên-trái) và `Khó đoán` (trên-phải) hội tụ xuống `Đối kháng` (dưới-giữa).
+- **Thứ tự animation xuất hiện (`fragment`):**
+  1. `Phản xạ`
+  2. `Khó đoán`
+  3. Cả hai đường nối chéo
+  4. `Đối kháng`
