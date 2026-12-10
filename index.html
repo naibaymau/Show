@@ -137,6 +137,60 @@
       box-shadow: 0 20px 55px rgba(0, 0, 0, 0.65), 0 0 30px rgba(255, 59, 92, 0.14);
     }
 
+    .art-frame.emerald {
+      border-color: rgba(46, 232, 154, 0.36);
+      box-shadow: 0 20px 55px rgba(0, 0, 0, 0.65), 0 0 30px rgba(46, 232, 154, 0.12);
+    }
+
+    /* Utility slides safe-margin layout */
+    .reveal .slides section.util-section {
+      padding: 32px 44px;
+    }
+
+    .util-section .slide-tag {
+      margin-bottom: 10px;
+    }
+
+    .util-section .slide-title {
+      font-size: 1.36em !important;
+      margin-bottom: 14px !important;
+    }
+
+    .util-grid {
+      grid-template-columns: 0.94fr 1.16fr;
+      gap: 28px;
+      height: calc(100% - 118px);
+      align-items: center;
+    }
+
+    .util-grid.reverse {
+      grid-template-columns: 1.16fr 0.94fr;
+    }
+
+    .util-grid .points-stack {
+      gap: 12px;
+    }
+
+    .util-grid .point-card {
+      padding: 13px 17px;
+    }
+
+    .util-grid .point-card h3 {
+      font-size: 0.60em !important;
+      margin-bottom: 4px !important;
+    }
+
+    .util-grid .point-card p {
+      font-size: 0.45em !important;
+      line-height: 1.44 !important;
+    }
+
+    .util-grid .art-frame img {
+      max-height: 410px;
+      object-fit: contain;
+      background: #070b18;
+    }
+
     .art-frame img {
       display: block;
       width: 100%;
@@ -230,6 +284,16 @@
     .story-media-cap.crimson {
       border-top-color: rgba(255, 59, 92, 0.28);
       color: #ffd5dc;
+    }
+
+    .story-media-cap.cyan {
+      border-top-color: rgba(0, 230, 255, 0.24);
+      color: #c8f7ff;
+    }
+
+    .story-media-cap.emerald {
+      border-top-color: rgba(46, 232, 154, 0.26);
+      color: #c6ffe8;
     }
 
     @keyframes storyGlowAmber {
@@ -706,12 +770,13 @@
       <section data-background-image="slides_assets/slide1_overview.jpg" data-background-opacity="0.34"
         data-background-color="#050814">
         <div class="hero-wrap">
+          <div class="slide-tag">P1 • Giới thiệu tổng quan</div>
           <h1 class="brand-title">2BallsImpact</h1>
           <p class="hero-sub">SHADOW FIGHT: DUEL OF SPHERES</p>
 
           <p class="hero-hook">
             Điều gì xảy ra khi nhịp đánh chiến thuật của <strong>Shadow Fight</strong> kết hợp với tạo hình chiến binh
-            hình cầu tối giản, đồ họa và chế độ <strong>Săn Boss Co-op</strong>?
+            hình cầu tối giản, đồ họa <strong>Neon Thủy Mặc</strong> và chế độ <strong>Săn Boss Co-op</strong>?
           </p>
 
           <div class="kpi-row">
@@ -725,6 +790,7 @@
 
       <!-- SLIDE 2 — P1: THÀNH VIÊN NHÓM THỰC HIỆN -->
       <section data-background-color="#050814">
+        <div class="slide-tag">P1 • Giới thiệu thành viên</div>
         <h2 class="slide-title">Thành viên nhóm thực hiện</h2>
 
         <div class="team-grid">
@@ -757,6 +823,7 @@
 
       <!-- SLIDE 3 — P1: SƠ LƯỢC CÁC PART & DÀN Ý BÀI THUYẾT TRÌNH -->
       <section data-background-color="#050814">
+        <div class="slide-tag">P1 • Cấu trúc bài trình bày</div>
         <h2 class="slide-title">Sơ lược các Part &amp; Dàn ý nội dung</h2>
 
         <div class="outline-grid">
@@ -850,37 +917,99 @@
         </div>
       </section>
 
-      <!-- SLIDE 4 — P3.1: CÁC TIỆN ÍCH TRONG GAME -->
-      <section data-background-color="#050814">
-        <div class="slide-tag">P3 • Chế độ &amp; Tiện ích</div>
-        <h2 class="slide-title">Tiện ích hỗ trợ: Sổ tay, Luyện tập &amp; Đấu máy</h2>
+      <!-- SLIDE 6 — P3.1a: SỔ TAY HƯỚNG DẪN & VÕ HỌC [F1] -->
+      <section class="util-section" data-background-color="#050814">
+        <div class="slide-tag">P3 • Tiện ích trong game (1/3)</div>
+        <h2 class="slide-title">Sổ Tay Hướng Dẫn &amp; Võ Học [F1]</h2>
 
-        <div class="split-grid">
+        <div class="split-grid util-grid">
           <ul class="points-stack">
             <li class="point-card">
-              <h3>Sổ Tay Võ Học [F1]</h3>
-              <p>Tra cứu trực tiếp cơ chế chiến đấu, thông số <strong>9 vũ khí, 11 kỹ năng &amp; 5 map</strong> mọi lúc
-                kể cả trong trận.</p>
-            </li>
-            <li class="point-card emerald">
-              <h3>Chế Độ Luyện Tập (Training)</h3>
-              <p>Chuyển nhanh <strong>Bot 3 trạng thái</strong> (Đứng yên / Tự đỡ / Đánh trả) và hồi đầy HP/Mana để test
-                combo.</p>
+              <h3>Tra cứu tức thì mọi lúc</h3>
+              <p>Nhấn <strong>[F1]</strong> (hoặc nút trên Menu/HUD) để mở cẩm nang nhanh cả ở sảnh chờ lẫn ngay
+                trong trận đấu.</p>
             </li>
             <li class="point-card amber">
-              <h3>Đấu Với Máy &amp; 2P Chung Máy</h3>
-              <p><strong>AI Bot 3 cấp độ</strong> (Dễ – Vừa – Khó), hỗ trợ 2 người chung bàn phím &amp; <strong>Vote Map
-                  50/50</strong> công bằng.</p>
+              <h3>4 chuyên mục trực quan</h3>
+              <p>Phân chia rõ ràng 4 tab: <strong>Cơ chế chiến đấu</strong>, <strong>9 Vũ khí</strong> (4 mặc định + 5
+                Di sản Elite), <strong>11 Kỹ năng</strong> &amp; <strong>5 Map đấu</strong>.</p>
             </li>
-            <li class="point-card violet">
-              <h3>Demo Mod [F2] tách biệt</h3>
-              <p>Công cụ hỗ trợ trình diễn/QA nhanh (Mở màn, God Mode, One-Shot), tự động khóa cứng ở Online PvP.</p>
+            <li class="point-card emerald">
+              <h3>Thông số chi tiết từng trang bị</h3>
+              <p>Hiển thị đầy đủ <strong>tầm đánh, tốc độ, thể lực (STA), hồi Mana (MP)</strong>, sát thương chuỗi
+                Combo <strong>[J]</strong> và đòn mạnh <strong>[K]</strong>.</p>
             </li>
           </ul>
 
           <div class="art-frame">
-            <img src="slides_assets/slide4_utilities.jpg"
-              alt="Võ đường luyện tập với hình nộm hologram và biểu tượng vũ khí, sổ tay">
+            <img src="slides_assets/Tienich_sotayhuongdan.jpg"
+              alt="Giao diện Sổ Tay Võ Học và Cẩm Nang Chiến Thuật [F1]">
+            <div class="story-media-cap cyan">Sổ Tay Võ Học [F1] — 4 tab: Cơ chế, Vũ khí, Kỹ năng &amp; Map đấu</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 7 — P3.1b: CHẾ ĐỘ LUYỆN TẬP (TRAINING) -->
+      <section class="util-section" data-background-color="#050814">
+        <div class="slide-tag emerald">P3 • Tiện ích trong game (2/3)</div>
+        <h2 class="slide-title">Chế Độ Luyện Tập (Training)</h2>
+
+        <div class="split-grid reverse util-grid">
+          <div class="art-frame emerald">
+            <img src="slides_assets/Tienich_chedoluyentap.jpg"
+              alt="Chế độ Luyện Tập không giới hạn thời gian với thanh điều khiển Bot">
+            <div class="story-media-cap emerald">Phòng tập không giới hạn thời gian — Đổi trạng thái Bot &amp; bản đồ
+              trực tiếp</div>
+          </div>
+
+          <ul class="points-stack">
+            <li class="point-card emerald">
+              <h3>Không giới hạn thời gian</h3>
+              <p>Tự do thử nghiệm nhịp di chuyển, chuỗi combo <strong>[J]/[K]</strong>, <strong>Perfect Parry
+                  [L]</strong> và hiệu ứng buff địa hình của đấu trường.</p>
+            </li>
+            <li class="point-card">
+              <h3>Điều khiển Bot 3 trạng thái</h3>
+              <p>Chuyển đổi trực tiếp trên HUD giữa <strong>Đứng yên / Tự đỡ / Đánh trả</strong> để luyện công kích
+                và tập phản đòn chuẩn xác.</p>
+            </li>
+            <li class="point-card amber">
+              <h3>Reset &amp; Đổi bản đồ tức thì</h3>
+              <p>Nút <strong>Reset vị trí</strong> đưa 2 bên về chuẩn kèm hồi phục, kết hợp <strong>Đổi bản đồ</strong>
+                giữa 5 sân và mở nhanh <strong>Sổ tay [F1]</strong>.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- SLIDE 8 — P3.1c: ĐẤU VỚI MÁY & 2P CHUNG MÁY -->
+      <section class="util-section" data-background-color="#050814">
+        <div class="slide-tag amber">P3 • Tiện ích trong game (3/3)</div>
+        <h2 class="slide-title">Đấu Với Máy &amp; 2P Chung Máy</h2>
+
+        <div class="split-grid util-grid">
+          <ul class="points-stack">
+            <li class="point-card amber">
+              <h3>4 chế độ điều khiển P2</h3>
+              <p>Chọn <strong>Bot Dễ – Bot Vừa – Bot Khó</strong> để rèn phản xạ, hoặc chọn <strong>Bàn Phím</strong>
+                để <strong>2 người đấu trực tiếp</strong> trên cùng một máy.</p>
+            </li>
+            <li class="point-card">
+              <h3>Tùy biến &amp; Xem trước real-time</h3>
+              <p>Tự phối <strong>9 Vũ khí</strong> và <strong>11 Tuyệt kỹ</strong> cho cả P1 &amp; P2, hiển thị xem
+                trước ngoại hình, màu Neon và bộ chiêu ngay lập tức.</p>
+            </li>
+            <li class="point-card crimson">
+              <h3>Chọn bản đồ công bằng 50/50</h3>
+              <p>Mỗi bên tự chọn trong <strong>5 đấu trường</strong> kèm mô tả buff địa hình; nếu hai bên chọn khác nhau,
+                hệ thống tự động <strong>ngẫu nhiên 50/50</strong>.</p>
+            </li>
+          </ul>
+
+          <div class="art-frame amber">
+            <img src="slides_assets/Tienich_dauvoimay.jpg"
+              alt="Giao diện Đấu Tự Do với Bot 3 cấp độ hoặc 2P chung bàn phím">
+            <div class="story-media-cap">Phòng Đấu Tự Do — Chọn Vũ khí, Tuyệt kỹ, Map 50/50 &amp; Bot 3 cấp độ</div>
           </div>
         </div>
       </section>
@@ -1156,8 +1285,7 @@
 
           <p class="raid-desc" style="font-size: 0.45em !important; line-height: 1.48 !important; padding: 12px 20px;">
             Vận hành trên nền <strong>Mirror + FizzySteamworks</strong>, hỗ trợ phòng tối đa <strong>4 người chơi
-              thật</strong> (<strong>1–3 Chiến binh</strong> + <strong>Khán giả</strong>, <strong>0 Bot AI</strong>),
-            đổi
+              thật</strong> (<strong>1–3 Chiến binh</strong> + <strong>Khán giả</strong>, <strong>0 Bot AI</strong>), đổi
             vai và xem trước thông số Boss ngay tại Lobby.
           </p>
         </div>
