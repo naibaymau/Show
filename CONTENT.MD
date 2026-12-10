@@ -1,7 +1,6 @@
 # CONTENT.MD — Master Index & Global Slide Specifications (`2BallsImpact`)
 
-> **Vai trò:** Tệp mục lục trung tâm (Master Index) và quy chuẩn thiết kế chung cho toàn bộ bộ slide trong [`index.html`](./index.html).  
-> Nội dung chi tiết và bố cục từng slide được tách mô-đun vào các tệp [`PART1.MD`](./PART1.MD) – [`PART6.MD`](./PART6.MD).
+> **NỘI QUY ƯU TIÊN SỐ 1:** Nội dung slide thực tế trong [`index.html`](./index.html) là **ưu tiên số 1**. Nếu có thay đổi hoặc sai khác, **`index.html` là trên hết**; `CONTENT.MD` và [`PART1.MD`](./PART1.MD)–[`PART6.MD`](./PART6.MD) chỉ đóng vai trò tài liệu tham chiếu/mục lục đồng bộ theo `index.html`.
 
 ---
 

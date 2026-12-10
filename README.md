@@ -46,10 +46,11 @@ Show/
 ## 3. Quy trình AI Vibe-Coding Slide (`CONTENT.MD` + `PARTX.MD`)
 
 ### Bước 1: Đọc cấu trúc & quy chuẩn
-1. Đọc [`CONTENT.MD`](./CONTENT.MD) để nắm **Global Slide Specifications** (bảng màu, layout, typography) và thứ tự slide trong **Master Slide Index**.
-2. Đọc tệp **`PARTX.MD`** tương ứng với phần cần chỉnh sửa để lấy nội dung từng thẻ điểm, tag màu, layout và vị trí đặt ảnh/video.
-3. Đọc [`index.html`](./index.html) để tái sử dụng đúng cấu trúc HTML/CSS có sẵn.
-4. Khi cần kiểm chứng thông số/tính năng game mới, đối chiếu trực tiếp trong codebase `../2BallsImpact/` (ví dụ `Assets/Scripts/`, các file `KE_HOACH_*.md`).
+> **NỘI QUY ƯU TIÊN SỐ 1:** Nội dung slide thực tế trong [`index.html`](./index.html) là **ưu tiên số 1 (Source of Truth)**. Nếu có bất kỳ thay đổi hoặc sai khác nào giữa các file, **`index.html` luôn là trên hết**; `CONTENT.MD` và `PARTX.MD` phải cập nhật đồng bộ theo `index.html`.
+
+1. Đọc [`index.html`](./index.html) trước để nắm chính xác nội dung, layout và media đang hiển thị.
+2. Đọc [`CONTENT.MD`](./CONTENT.MD) và tệp **`PARTX.MD`** tương ứng để tham chiếu dàn ý và quy chuẩn thiết kế.
+3. Khi cần kiểm chứng thông số/tính năng game mới, đối chiếu trực tiếp trong codebase `../2BallsImpact/` (ví dụ `Assets/Scripts/`, các file `KE_HOACH_*.md`).
 
 ### Bước 2: Quy tắc sinh/cập nhật HTML trong `index.html`
 - **Giữ thứ tự chuẩn:** Render các `<section>` trong `index.html` đúng theo thứ tự từ `PART1.MD` → `PART6.MD` trong `CONTENT.MD`.

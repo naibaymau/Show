@@ -422,10 +422,21 @@
       text-transform: uppercase;
     }
 
-    .outline-card.amber .outline-num { color: var(--amber); }
-    .outline-card.crimson .outline-num { color: var(--crimson); }
-    .outline-card.emerald .outline-num { color: var(--emerald); }
-    .outline-card.violet .outline-num { color: var(--violet); }
+    .outline-card.amber .outline-num {
+      color: var(--amber);
+    }
+
+    .outline-card.crimson .outline-num {
+      color: var(--crimson);
+    }
+
+    .outline-card.emerald .outline-num {
+      color: var(--emerald);
+    }
+
+    .outline-card.violet .outline-num {
+      color: var(--violet);
+    }
 
     .outline-card h3 {
       font-size: 0.66em !important;
@@ -661,67 +672,72 @@
         <div class="slide-tag crimson">P3 • Chế độ Boss Raid</div>
         <h2 class="slide-title">Chế độ Boss Raid: Solo 1P &amp; Co-op 4P</h2>
 
-        <div class="split-grid">
-          <ul class="points-stack">
-            <li class="point-card crimson">
-              <h3>Phần 1 — Kết nối &amp; Phòng chờ (Lobby 4P)</h3>
-              <p>Hỗ trợ <strong>3 Slot Preview</strong> real-time, <strong>Steam Mode</strong> &amp; <strong>LAN
-                  Mode</strong> cho tối đa 4 người (1–3 Chiến binh + Khán giả, 0 Bot AI).</p>
-            </li>
-            <li class="point-card amber">
-              <h3>Phần 2 — Chi tiết cơ chế trong game</h3>
-              <p>Hệ thống <strong>Multi-Bar HP &amp; Enrage</strong>, <strong>Dynamic Aggro (2.8s)</strong>,
-                <strong>Revive (3.0s / 3 lượt)</strong> và bảng <strong>Victory</strong> vinh danh 4 chỉ số.</p>
-            </li>
-          </ul>
-
-          <div class="art-frame crimson">
-            <img src="slides_assets/slide7_boss_raid.jpg"
-              alt="Toàn cảnh 3 chiến binh Neon hợp lực đối đầu Boss khổng lồ trên đấu trường 50m">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 14px;">
+          <div class="point-card crimson" style="padding: 18px 22px;">
+            <h3>Kết nối &amp; Phòng chờ (Lobby 4P)</h3>
+            <ul style="margin: 8px 0 0 18px; color: var(--text-muted); font-size: 0.48em; line-height: 1.65;">
+              <li><strong>3 Slot Preview</strong> — Tùy biến real-time</li>
+              <li><strong>Steam Mode</strong> — Kết nối Co-op 4 người</li>
+              <li><strong>LAN Mode</strong> — Mạng nội bộ </li>
+            </ul>
           </div>
+          <div class="point-card amber" style="padding: 18px 22px;">
+            <h3>Chi tiết cơ chế trong game</h3>
+            <ul style="margin: 8px 0 0 18px; color: var(--text-muted); font-size: 0.48em; line-height: 1.65;">
+              <li><strong>Multi-Bar</strong> — Thanh máu nhiều tầng</li>
+              <li><strong>Aggro</strong> — Điều hướng mục tiêu động</li>
+              <li><strong>Revive</strong> — Gục ngã &amp; Cứu đồng đội</li>
+              <li><strong>Victory</strong> — Tổng kết &amp; Bảng vinh danh</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="art-frame crimson" style="margin: 16px auto 0 auto; max-width: 960px;">
+          <img src="slides_assets/4_13.png" alt="Tổng quan chế độ Boss Raid 1v4 Online"
+            style="max-height: 270px; object-fit: contain; background: #070b18;">
         </div>
       </section>
 
       <!-- PART 4 — SLIDE 2: 3 SLOT PREVIEW -->
       <section data-background-color="#050814">
-        <div class="slide-tag crimson">P3 • Boss Raid (1/7)</div>
-        <div class="split-grid reverse">
-          <div class="art-frame crimson">
-            <img src="slides_assets/4_2.png" alt="3 Slot Preview nhân vật Boss Raid real-time">
+        <div class="stack-slide">
+          <div class="slide-tag crimson" style="margin-bottom: 0;">P3 • Boss Raid — Kết nối (1/3)</div>
+          <h2 class="slide-title">3 Slot Preview</h2>
+
+          <div class="art-frame crimson" style="max-width: 1040px; width: 100%;">
+            <img src="slides_assets/4_2.png" alt="3 Slot Preview nhân vật Boss Raid real-time"
+              style="max-height: 410px; object-fit: contain; background: #070b18;">
           </div>
 
-          <div>
-            <h2 class="slide-title">3 Slot Preview</h2>
-            <p class="raid-desc">
-              Ba khung preview nhân vật (<strong>_p1PreviewCam</strong>, <strong>_p2PreviewCam</strong>,
-              <strong>_p3PreviewCam</strong>) hoạt động song song trong Lobby. Mọi thay đổi về <strong>Skin, Màu sắc,
-                9 Vũ khí &amp; 11 Tuyệt kỹ</strong> (khóa trang bị Boss Cuối) được đồng bộ real-time lên toàn bộ màn
-              hình trong phòng.
-            </p>
-          </div>
+          <p class="raid-desc" style="font-size: 0.45em !important; line-height: 1.48 !important; padding: 12px 20px;">
+            Ba khung preview nhân vật chạy song song trong Lobby; mọi thay đổi về <strong>Skin, Màu sắc, 9 Vũ khí &amp;
+              11 Tuyệt kỹ</strong> đều đồng bộ real-time lên toàn bộ màn hình.
+          </p>
         </div>
       </section>
 
       <!-- PART 4 — SLIDE 2: STEAM MODE -->
+      <!-- PART 4 — SLIDE 3: STEAM MODE -->
       <section data-background-color="#050814">
         <div class="stack-slide">
-          <div class="slide-tag crimson" style="margin-bottom: 0;">P3 • Boss Raid (2/7)</div>
+          <div class="slide-tag crimson" style="margin-bottom: 0;">P3 • Boss Raid — Kết nối (2/3)</div>
           <h2 class="slide-title">Steam Mode</h2>
 
-          <div class="media-row-2">
+          <div class="media-row-2" style="max-width: 1140px; gap: 18px;">
             <div class="art-frame crimson">
-              <img src="slides_assets/4_1.png" alt="Lobby Boss Raid tab Steam 4P">
+              <img src="slides_assets/4_1.png" alt="Lobby Boss Raid tab Steam 4P"
+                style="max-height: 390px; object-fit: contain; background: #070b18;">
             </div>
             <div class="art-frame crimson">
-              <img src="slides_assets/4_3.png" alt="Danh sách phòng 4 người và bảng chọn Boss">
+              <img src="slides_assets/4_3.png" alt="Danh sách phòng 4 người và bảng chọn Boss"
+                style="max-height: 390px; object-fit: contain; background: #070b18;">
             </div>
           </div>
 
-          <p class="raid-desc">
-            Vận hành trên nền <strong>Mirror + FizzySteamworks</strong>, hỗ trợ tạo phòng tối đa <strong>4 người chơi
-              thật</strong> (<strong>1–3 Chiến binh</strong> đánh chính + <strong>Khán giả</strong>, <strong>0 Bot
-              AI</strong>). Thành viên có thể đổi vai Chiến binh ↔ Khán giả và xem trước thông số Boss theo số người
-            ngay tại Lobby.
+          <p class="raid-desc" style="font-size: 0.45em !important; line-height: 1.48 !important; padding: 12px 20px;">
+            Vận hành trên nền <strong>Mirror + FizzySteamworks</strong>, hỗ trợ phòng tối đa <strong>4 người chơi
+              thật</strong> (<strong>1–3 Chiến binh</strong> + <strong>Khán giả</strong>, <strong>0 Bot AI</strong>), đổi
+            vai và xem trước thông số Boss ngay tại Lobby.
           </p>
         </div>
       </section>
@@ -742,9 +758,7 @@
           <div>
             <h2 class="slide-title">LAN Mode</h2>
             <p class="raid-desc">
-              Kết nối nội bộ qua <strong>KcpTransport</strong> dùng chung lõi <strong>ShadowNetworkManager</strong> với
-              độ trễ thấp. Kiến trúc <strong>Host-Authoritative</strong> (<code>RaidFighterSyncMsg</code> 30Hz,
-              <code>RaidVfxEventMsg</code>) đồng bộ toàn bộ sát thương, Telegraph, Laser và thực thể sân lên Client
+              Kết nối nội bộ với độ trễ thấp. Đồng bộ toàn bộ sát thương, Telegraph, Laser và thực thể sân lên Client
               &amp; Khán giả.
             </p>
           </div>
@@ -791,8 +805,7 @@
             <h2 class="slide-title">Aggro</h2>
             <p class="raid-desc">
               Hệ thống <strong>Dynamic Aggro</strong> tính điểm đe dọa và đổi mục tiêu mỗi <strong>2.8s</strong>, đánh
-              dấu bằng vòng <strong>🎯</strong> trực quan. Cơ chế <strong>Friendly Fire = OFF</strong> cho phép cả đội
-              thoải mái tung chiêu diện rộng trên đấu trường <strong>50m</strong>.
+              dấu bằng vòng <strong>🎯</strong> trực quan.
             </p>
           </div>
         </div>

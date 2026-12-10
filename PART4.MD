@@ -6,26 +6,33 @@
 
 ## Slide 1: Giới thiệu Chế độ Boss Raid (1v4 Online)
 
-- **Layout:** `.split-grid` (2 thẻ cấu trúc trái — Ảnh minh họa phải)
+- **Layout:** 2 thẻ song song phía trên + 1 ảnh vừa khoảng trống phía dưới
 - **Tag:** `P3 • Chế độ Boss Raid` (`crimson`)
 - **Tiêu đề:** `Chế độ Boss Raid: Solo 1P & Co-op 4P`
-- **Media (Cột phải — `.art-frame.crimson`):**
-  - `slides_assets/slide7_boss_raid.jpg` — *Toàn cảnh 3 chiến binh Neon hợp lực đối đầu Boss khổng lồ trên đấu trường 50m.*
-- **Nội dung (Cột trái — 2 thẻ `.point-card` thể hiện 2 phần của Mode Boss Raid):**
-  1. (`crimson`) **Phần 1 — Kết nối & Phòng chờ (Lobby 4P):** Hỗ trợ **3 Slot Preview** real-time, **Steam Mode** (`FizzySteamworks`) và **LAN Mode** (`KcpTransport`) cho tối đa 4 người (1–3 Chiến binh + Khán giả, 0 Bot AI).
-  2. (`amber`) **Phần 2 — Chi tiết cơ chế trong game:** Đầy đủ hệ thống **Multi-Bar HP & Enrage**, **Dynamic Aggro (`2.8s`)**, **Revive (`3.0s` / 3 lượt)** và bảng **Victory** vinh danh 4 chỉ số.
+- **Media (Phía dưới — `.art-frame.crimson`):**
+  - `slides_assets/4_13.png` — *Ảnh tổng quan chế độ Boss Raid 1v4 Online.*
+- **Nội dung (2 thẻ `.point-card` liệt kê tiêu đề ngắn gọn các slide tương ứng):**
+  1. (`crimson`) **Phần 1 — Kết nối & Phòng chờ (Lobby 4P):**
+     - **3 Slot Preview** — Tùy biến real-time
+     - **Steam Mode** — Kết nối Co-op 4 người
+     - **LAN Mode** — Mạng nội bộ 
+  2. (`amber`) **Phần 2 — Chi tiết cơ chế trong game:**
+     - **Multi-Bar** — Thanh máu nhiều tầng 
+     - **Aggro** — Điều hướng mục tiêu động
+     - **Revive** — Gục ngã & Cứu đồng đội
+     - **Victory** — Tổng kết & Bảng vinh danh
 
 ---
 
 ## Slide 2: 3 Slot Preview — Tùy Biến Real-Time
 
-- **Layout:** Bố cục 2 cột (Ảnh trái — Tiêu đề & mô tả phải)
+- **Layout:** Bố cục dọc (Tiêu đề trên — 1 ảnh lớn ở giữa — Mô tả ngắn bên dưới)
 - **Tag:** `P3 • Boss Raid — Kết nối (1/3)` (`crimson`)
 - **Tiêu đề:** `3 Slot Preview`
-- **Media (Cột trái — 1 ảnh):**
+- **Media (Giữa — 1 ảnh lớn):**
   - `slides_assets/4_2.png` — *Cận cảnh 3 khung preview nhân vật (`Slot 1 / 2 / 3`) hiển thị song song Skin, Màu sắc, Vũ khí và trạng thái `Ready`.*
-- **Nội dung (Cột phải — Mô tả ngắn):**
-  > Ba khung preview nhân vật (`_p1PreviewCam`, `_p2PreviewCam`, `_p3PreviewCam`) hoạt động song song trong Lobby. Mọi thay đổi về **Skin, Màu sắc, 9 Vũ khí & 11 Tuyệt kỹ** (khóa trang bị Boss Cuối) được đồng bộ real-time lên toàn bộ màn hình trong phòng.
+- **Nội dung (Bên dưới — Mô tả ngắn):**
+  > Ba khung preview nhân vật chạy song song trong Lobby; mọi thay đổi về **Skin, Màu sắc, 9 Vũ khí & 11 Tuyệt kỹ** đều đồng bộ real-time lên toàn bộ màn hình.
 
 ---
 
