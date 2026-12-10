@@ -7,7 +7,6 @@
 ## Slide 1: 2BallsImpact — Shadow Fight: Duel of Spheres
 
 - **Layout:** `.hero-wrap` (căn trái) + Ảnh nền toàn màn hình
-- **Tag:** `P1 • Giới thiệu tổng quan` (mặc định `cyan`)
 - **Tiêu đề lớn (`.brand-title`):** `2BallsImpact`
 - **Phụ đề (`.hero-sub`):** `SHADOW FIGHT: DUEL OF SPHERES`
 - **Media (Ảnh nền toàn slide):**
@@ -26,7 +25,6 @@
 ## Slide 2: Thành viên nhóm thực hiện
 
 - **Layout:** Lưới 6 thẻ thành viên (3×2)
-- **Tag:** `P1 • Giới thiệu thành viên` (`cyan`)
 - **Tiêu đề (`.slide-title`):** `Thành viên nhóm thực hiện`
 - **Nội dung (6 thành viên):**
   1. **Long**
