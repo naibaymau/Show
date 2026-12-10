@@ -32,9 +32,13 @@
 - **Tiêu đề (`.slide-title`):** `Những vấn đề thực tế & Giải pháp`
 - **Media (Cột trái — `.art-frame.crimson`):**
   - *Ảnh chính:* `slides_assets/p2_parry_action.jpg` — Khoảnh khắc **PARRY!** tốc độ cao, dễ nhập môn nhưng vẫn đòi hỏi phản xạ.
-  - *Ảnh bổ sung:* `slides_assets/p2_loadout_ui.jpg` — Trang bị liên thông: mở khóa **Vũ khí & Skill** từ Cốt truyện để mang vào **Boss Raid & PvP**.
+  - *Ảnh bổ sung 1 (Boss Raid):* `slides_assets/p2_boss_raid.jpg` — Phòng **Boss Raid** (Solo 1P / Co-op Online 4P): mở rộng tương tác nhóm & tăng tính chiến thuật.
+  - *Ảnh bổ sung 2 (Cốt truyện):* `slides_assets/p2_story_mode.jpg` — Chế độ **Cốt truyện (20 Màn)**: đánh bại Elite để mở khóa **Vũ khí & Tuyệt kỹ**.
+  - *Ảnh bổ sung 3 (Liên thông trang bị):* `slides_assets/p2_loadout_ui.jpg` — Mang trực tiếp **Vũ khí & Skill** đã mở khóa vào **Boss Raid & PvP**.
 
 ![Khoảnh khắc Parry phản đòn](slides_assets/p2_parry_action.jpg)
+![Chế độ Boss Raid tương tác nhóm](slides_assets/p2_boss_raid.jpg)
+![Chế độ Cốt truyện mở khóa Vũ khí và Tuyệt kỹ](slides_assets/p2_story_mode.jpg)
 ![Giao diện trang bị Vũ khí và Chiêu thức](slides_assets/p2_loadout_ui.jpg)
 
 - **Nội dung (Cột phải — `.points-stack` với badge `Vấn đề` / `Giải pháp`):**
