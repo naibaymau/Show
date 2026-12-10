@@ -6,13 +6,15 @@
 
 ## Slide 1: Tổng quan Part 3 — Chế độ Online & PvP
 
-- **Layout:** Bố cục tổng quan 3 thẻ `.point-card` (1 cột hoặc 3 thẻ song song)
+- **Layout:** `.split-grid` (Cột trái 3 thẻ dọc — Cột phải ảnh Lobby Online lớn kèm caption)
 - **Tag:** `P3 • Online & PvP (1/3)` (`cyan`)
 - **Tiêu đề (`.slide-title`):** `Tổng quan Part 3 — Chế độ Online & PvP`
-- **Nội dung (3 điểm chính — `.points-stack`):**
-  1. (`cyan`) **Kiến trúc mạng 3 lớp (3-Layer Networking Stack):** Kết hợp **Mirror**, **Steamworks.NET** và **FizzySteamworks**.
-  2. (`amber`) **Kết nối xuyên mạng (Cross-Network Connectivity):** Cho phép kết nối **P2P** qua Internet mượt mà nhờ **Steam** mà **không cần port forwarding**.
-  3. (`emerald`) **Chế độ PvP linh hoạt (Flexible PvP Modes):** Hỗ trợ chuyển đổi linh hoạt giữa chơi **Online (Steam)** và **Nội bộ (LAN)**.
+- **Media (Cột phải — `.art-frame`):**
+  - *Ảnh:* `slides_assets/3_pvp_lobby.jpg` — *Giao diện Lobby Online & PvP 1v1 tích hợp Steam P2P (Fizzy), LAN / IP (KCP), SteamID64 và tùy biến nhân vật P1 real-time.*
+- **Nội dung (Cột trái — `.points-stack`):**
+  1. (`cyan`) **01 • Kiến trúc mạng 3 lớp:** Kết hợp **Mirror Networking**, **Steamworks.NET** và **FizzySteamworks** để đồng bộ đối kháng thời gian thực.
+  2. (`amber`) **02 • Kết nối xuyên mạng P2P:** Truyền dữ liệu **Peer-to-Peer** qua hạ tầng **Steam** mượt mà trên Internet mà **không cần port forwarding**.
+  3. (`emerald`) **03 • Chế độ PvP linh hoạt:** Chuyển đổi tức thì giữa **Steam P2P (Fizzy)** và **LAN / IP (KCP)** cùng tùy biến nhân vật P1 real-time ngay tại Lobby.
 
 ---
 
@@ -46,5 +48,6 @@
   2. (`emerald`) **LAN Mode (Local Network):**
      - Kết nối trực tiếp trong cùng mạng **Wi-Fi / Router** nội bộ.
      - **Không phụ thuộc Internet** hay tài khoản Steam, mang lại độ phản hồi gần như tức thì.
-- **Media (Cột phải — `.art-frame`):**
-  - *Visual Placeholder:* `[Chèn ảnh chụp màn hình UI trong game (in-game UI screenshot)]` — Menu chọn chế độ kết nối PvP hiển thị trực quan 2 tùy chọn: **Host/Join via Steam** vs. **Host/Join via LAN**.
+- **Media (Cột phải — `.net-visual-stack`):**
+  - *Ảnh cận cảnh thanh chuyển mạng:* `slides_assets/3_steam_lan_bar.jpg` — *Thanh chuyển trực tiếp `STEAM P2P (FIZZY)` ↔ `LAN / IP (KCP)`, tạo/tìm phòng & nhập `SteamID64`.*
+  - *Bảng so sánh nhanh (`.net-compare-row`):* So sánh trực tiếp 2 chế độ **Steam P2P (Fizzy)** và **LAN / IP (KCP)**.

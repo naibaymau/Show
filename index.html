@@ -451,6 +451,227 @@
       color: var(--emerald);
     }
 
+    /* Cinematic Cover (Slide 1) */
+    .cover-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      height: 100%;
+      max-width: 980px;
+      margin: 0 auto;
+      gap: 14px;
+    }
+
+    .cover-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 18px;
+      border-radius: 999px;
+      font-size: 0.42em;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      background: rgba(5, 10, 26, 0.78);
+      border: 1px solid rgba(0, 230, 255, 0.42);
+      box-shadow: 0 0 24px rgba(0, 230, 255, 0.18);
+      backdrop-filter: blur(8px);
+    }
+
+    .cover-title {
+      font-family: 'Orbitron', 'Be Vietnam Pro', sans-serif !important;
+      font-weight: 800;
+      font-size: 3.15em !important;
+      line-height: 1.04 !important;
+      letter-spacing: 0.02em;
+      background: linear-gradient(90deg, #ffffff 0%, var(--cyan) 52%, var(--amber) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 0 28px rgba(0, 230, 255, 0.32));
+      margin: 4px 0 0 0 !important;
+    }
+
+    .cover-sub {
+      font-family: 'Orbitron', 'Be Vietnam Pro', sans-serif;
+      font-size: 0.78em !important;
+      font-weight: 700;
+      color: var(--amber);
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      margin: 0 !important;
+      text-shadow: 0 0 20px rgba(255, 176, 56, 0.3);
+    }
+
+    .cover-divider {
+      width: 140px;
+      height: 3px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, transparent, var(--cyan), var(--amber), transparent);
+      margin: 6px 0;
+    }
+
+    .cover-tagline {
+      font-size: 0.6em !important;
+      font-weight: 500;
+      color: #dce7ff;
+      letter-spacing: 0.03em;
+      margin: 0 !important;
+      text-shadow: 0 2px 16px rgba(0, 0, 0, 0.85);
+    }
+
+    /* Project Overview Slide (End of Part 1) */
+    .overview-wrap {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 20px;
+      height: calc(100% - 122px);
+    }
+
+    .kpi-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      width: 100%;
+    }
+
+    .kpi-card {
+      background: var(--bg-card);
+      border: 1px solid rgba(0, 230, 255, 0.32);
+      border-top: 3px solid var(--cyan);
+      border-radius: 14px;
+      padding: 18px 20px;
+      backdrop-filter: blur(8px);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .kpi-card.amber {
+      border-color: rgba(255, 176, 56, 0.34);
+      border-top-color: var(--amber);
+    }
+
+    .kpi-card.crimson {
+      border-color: rgba(255, 59, 92, 0.36);
+      border-top-color: var(--crimson);
+    }
+
+    .kpi-card.emerald {
+      border-color: rgba(46, 232, 154, 0.34);
+      border-top-color: var(--emerald);
+    }
+
+    .kpi-card .kpi-val {
+      font-family: 'Orbitron', 'Be Vietnam Pro', sans-serif;
+      font-size: 0.92em;
+      font-weight: 800;
+      color: var(--cyan);
+      line-height: 1.15;
+    }
+
+    .kpi-card.amber .kpi-val {
+      color: var(--amber);
+    }
+
+    .kpi-card.crimson .kpi-val {
+      color: var(--crimson);
+    }
+
+    .kpi-card.emerald .kpi-val {
+      color: var(--emerald);
+    }
+
+    .kpi-card .kpi-label {
+      font-size: 0.46em;
+      font-weight: 600;
+      color: #ffffff;
+      line-height: 1.35;
+    }
+
+    .kpi-card .kpi-desc {
+      font-size: 0.39em;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    .overview-pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .pillar-chip {
+      background: rgba(8, 14, 34, 0.78);
+      border: 1px solid var(--border-soft);
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-size: 0.44em;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    .pillar-chip strong {
+      display: block;
+      font-size: 1.08em;
+      color: #ffffff;
+      margin-bottom: 3px;
+    }
+
+    /* Part 3 — Steam vs LAN Visual Comparison */
+    .net-visual-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .net-compare-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .net-mini-card {
+      background: var(--bg-card);
+      border: 1px solid rgba(0, 230, 255, 0.28);
+      border-top: 3px solid var(--cyan);
+      border-radius: 12px;
+      padding: 13px 16px;
+    }
+
+    .net-mini-card.emerald {
+      border-color: rgba(46, 232, 154, 0.3);
+      border-top-color: var(--emerald);
+    }
+
+    .net-mini-card h4 {
+      margin: 0 0 6px 0 !important;
+      font-size: 0.5em !important;
+      font-weight: 700;
+      color: var(--cyan);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .net-mini-card.emerald h4 {
+      color: var(--emerald);
+    }
+
+    .net-mini-card ul {
+      margin: 0 !important;
+      padding-left: 16px !important;
+      font-size: 0.41em !important;
+      line-height: 1.55 !important;
+      color: var(--text-muted);
+    }
+
+    .net-mini-card li strong {
+      color: #ffffff;
+    }
+
     /* Problem -> Solution badge */
     .ps-label {
       display: inline-block;
@@ -714,6 +935,245 @@
       color: var(--text-muted);
       margin: 0 !important;
     }
+
+    /* PART 2 — Paired 2-Row Problem/Solution Layout (Slide 3B) */
+    .p2-paired-rows {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 14px;
+      height: calc(100% - 108px);
+    }
+
+    .p2-pair-row {
+      display: grid;
+      grid-template-columns: 0.88fr 1.22fr;
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    .p2-pair-row .point-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 16px 20px;
+    }
+
+    .p2-pair-row .point-card h3 {
+      margin-bottom: 8px !important;
+      line-height: 1.3 !important;
+    }
+
+    .p2-sub-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      height: 100%;
+    }
+
+    .p2-pair-row .art-frame {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .p2-pair-row .art-frame img {
+      width: 100%;
+      flex: 1 1 auto;
+      min-height: 0;
+      object-fit: cover;
+    }
+
+    /* Global Smooth Motion, Hover Polish & Staggered Content Entrance */
+    .point-card,
+    .outline-card,
+    .team-card,
+    .kpi-card,
+    .pillar-chip,
+    .net-mini-card,
+    .art-frame {
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+        border-color 0.32s ease,
+        box-shadow 0.32s ease;
+    }
+
+    .point-card:hover,
+    .outline-card:hover,
+    .team-card:hover,
+    .kpi-card:hover,
+    .pillar-chip:hover,
+    .net-mini-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(0, 230, 255, 0.42);
+    }
+
+    .point-card.amber:hover,
+    .outline-card.amber:hover,
+    .team-card.amber:hover,
+    .kpi-card.amber:hover {
+      border-color: rgba(255, 176, 56, 0.55);
+    }
+
+    .point-card.crimson:hover,
+    .outline-card.crimson:hover,
+    .team-card.crimson:hover,
+    .kpi-card.crimson:hover {
+      border-color: rgba(255, 59, 92, 0.58);
+    }
+
+    .point-card.emerald:hover,
+    .outline-card.emerald:hover,
+    .team-card.emerald:hover,
+    .kpi-card.emerald:hover,
+    .net-mini-card.emerald:hover {
+      border-color: rgba(46, 232, 154, 0.55);
+    }
+
+    @keyframes slideFadeUp {
+      0% {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes slideScaleIn {
+      0% {
+        opacity: 0;
+        transform: scale(0.96) translateY(12px);
+      }
+
+      100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+
+    @keyframes dividerExpand {
+      0% {
+        opacity: 0;
+        transform: scaleX(0.15);
+      }
+
+      100% {
+        opacity: 1;
+        transform: scaleX(1);
+      }
+    }
+
+    /* Cover Slide Staggered Reveal */
+    .reveal .slides section.present .cover-badge {
+      animation: slideFadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.05s backwards;
+    }
+
+    .reveal .slides section.present .cover-title {
+      animation: slideScaleIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.14s backwards;
+    }
+
+    .reveal .slides section.present .cover-sub {
+      animation: slideFadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.24s backwards;
+    }
+
+    .reveal .slides section.present .cover-divider {
+      animation: dividerExpand 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.32s backwards;
+    }
+
+    .reveal .slides section.present .cover-tagline {
+      animation: slideFadeUp 0.58s cubic-bezier(0.22, 1, 0.36, 1) 0.4s backwards;
+    }
+
+    /* Staggered Content Motion (non-data-id / non-fragment items so Morph & Fragments never clash) */
+    .reveal .slides section.present .team-card,
+    .reveal .slides section.present .outline-card:not([data-id]),
+    .reveal .slides section.present .kpi-card,
+    .reveal .slides section.present .pillar-chip,
+    .reveal .slides section.present .kpi-pill,
+    .reveal .slides section.present .net-mini-card,
+    .reveal .slides section.present .outline-banner img,
+    .reveal .slides section.present .p2-pair-row,
+    .reveal .slides section.present .hero-hook,
+    .reveal .slides section.present .point-card:not([data-id]):not(.fragment),
+    .reveal .slides section.present .art-frame:not([data-id]):not(.fragment) {
+      animation: slideFadeUp 0.56s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+    }
+
+    .reveal .slides section.present .team-card:nth-child(1),
+    .reveal .slides section.present .outline-card:nth-child(1),
+    .reveal .slides section.present .kpi-card:nth-child(1),
+    .reveal .slides section.present .pillar-chip:nth-child(1),
+    .reveal .slides section.present .kpi-pill:nth-child(1),
+    .reveal .slides section.present .net-mini-card:nth-child(1),
+    .reveal .slides section.present .p2-pair-row:nth-child(1),
+    .reveal .slides section.present .point-card:not([data-id]):nth-child(1) {
+      animation-delay: 0.08s;
+    }
+
+    .reveal .slides section.present .team-card:nth-child(2),
+    .reveal .slides section.present .outline-card:nth-child(2),
+    .reveal .slides section.present .kpi-card:nth-child(2),
+    .reveal .slides section.present .pillar-chip:nth-child(2),
+    .reveal .slides section.present .kpi-pill:nth-child(2),
+    .reveal .slides section.present .net-mini-card:nth-child(2),
+    .reveal .slides section.present .p2-pair-row:nth-child(2),
+    .reveal .slides section.present .point-card:not([data-id]):nth-child(2) {
+      animation-delay: 0.16s;
+    }
+
+    .reveal .slides section.present .team-card:nth-child(3),
+    .reveal .slides section.present .outline-card:nth-child(3),
+    .reveal .slides section.present .kpi-card:nth-child(3),
+    .reveal .slides section.present .pillar-chip:nth-child(3),
+    .reveal .slides section.present .kpi-pill:nth-child(3),
+    .reveal .slides section.present .point-card:not([data-id]):nth-child(3) {
+      animation-delay: 0.24s;
+    }
+
+    .reveal .slides section.present .team-card:nth-child(4),
+    .reveal .slides section.present .kpi-card:nth-child(4),
+    .reveal .slides section.present .point-card:not([data-id]):nth-child(4) {
+      animation-delay: 0.32s;
+    }
+
+    .reveal .slides section.present .team-card:nth-child(5) {
+      animation-delay: 0.38s;
+    }
+
+    .reveal .slides section.present .team-card:nth-child(6) {
+      animation-delay: 0.44s;
+    }
+
+    .reveal .slides section.present .outline-banner img:nth-child(1) {
+      animation-delay: 0.28s;
+    }
+
+    .reveal .slides section.present .outline-banner img:nth-child(2) {
+      animation-delay: 0.36s;
+    }
+
+    .reveal .slides section.present .outline-banner img:nth-child(3) {
+      animation-delay: 0.44s;
+    }
+
+    .reveal .slides section.present .elite-tile {
+      animation: slideScaleIn 0.52s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+    }
+
+    .reveal .slides section.present .elite-tile:nth-child(1) { animation-delay: 0.08s; }
+    .reveal .slides section.present .elite-tile:nth-child(2) { animation-delay: 0.14s; }
+    .reveal .slides section.present .elite-tile:nth-child(3) { animation-delay: 0.20s; }
+    .reveal .slides section.present .elite-tile:nth-child(4) { animation-delay: 0.26s; }
+    .reveal .slides section.present .elite-tile:nth-child(5) { animation-delay: 0.32s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal .slides section.present * {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
   </style>
 </head>
 
@@ -721,30 +1181,23 @@
   <div class="reveal">
     <div class="slides">
 
-      <!-- SLIDE 1 — P1: GIỚI THIỆU TỔNG QUAN + DẪN DẮT -->
-      <section data-background-image="slides_assets/slide1_overview.jpg" data-background-opacity="0.34"
+      <!-- SLIDE 1 — P1: TRANG BÌA MỞ ĐẦU -->
+      <section data-background-image="slides_assets/slide1_overview.jpg" data-background-opacity="0.38"
         data-background-color="#050814">
-        <div class="hero-wrap">
-          <h1 class="brand-title">2BallsImpact</h1>
-          <p class="hero-sub">SHADOW FIGHT: DUEL OF SPHERES</p>
-
-          <p class="hero-hook">
-            Điều gì xảy ra khi nhịp đánh chiến thuật của <strong>Shadow Fight</strong> kết hợp với tạo hình chiến binh
-            hình cầu tối giản, đồ họa và chế độ <strong>Săn Boss Co-op</strong>?
+        <div class="cover-wrap">
+          <div class="cover-badge">Đồ án Game 2D Đối Kháng • Unity 6</div>
+          <h1 class="cover-title">2BallsImpact</h1>
+          <p class="cover-sub">SHADOW FIGHT: DUEL OF SPHERES</p>
+          <div class="cover-divider"></div>
+          <p class="cover-tagline">
+            Chiến binh hình cầu tối giản &nbsp;•&nbsp; Phản xạ tốc độ cao &nbsp;•&nbsp; Cốt truyện 21 Màn &amp; Co-op Boss Raid
           </p>
-
-          <div class="kpi-row">
-            <div class="kpi-pill"><span>Unity 6</span>URP 2D HDR Bloom</div>
-            <div class="kpi-pill amber"><span>9 Vũ khí</span>11 Tuyệt kỹ tự chọn</div>
-            <div class="kpi-pill crimson"><span>21 Màn</span>Cốt truyện 6 Chương</div>
-            <div class="kpi-pill emerald"><span>1–4P</span>PvP &amp; Co-op Boss Raid</div>
-          </div>
         </div>
       </section>
 
       <!-- SLIDE 2 — P1: THÀNH VIÊN NHÓM THỰC HIỆN -->
-      <section data-background-color="#050814">
-        <h2 class="slide-title">Thành viên nhóm thực hiện</h2>
+      <section data-auto-animate data-background-color="#050814">
+        <h2 class="slide-title" data-id="p1-title">Thành viên nhóm thực hiện</h2>
 
         <div class="team-grid">
           <div class="team-card">
@@ -775,8 +1228,8 @@
       </section>
 
       <!-- SLIDE 3 — P1: SƠ LƯỢC CÁC PART & DÀN Ý BÀI THUYẾT TRÌNH -->
-      <section data-background-color="#050814">
-        <h2 class="slide-title">Sơ lược các Part &amp; Dàn ý nội dung</h2>
+      <section data-auto-animate data-background-color="#050814">
+        <h2 class="slide-title" data-id="p1-title">Sơ lược các Part &amp; Dàn ý nội dung</h2>
 
         <div class="outline-grid">
           <div class="outline-card">
@@ -874,18 +1327,70 @@
         </div>
       </section>
 
+      <!-- PART 1 — SLIDE 7: TỔNG QUAN DỰ ÁN 2BALLSIMPACT (PRODUCT REVEAL) -->
+      <section data-background-image="slides_assets/slide1_overview.jpg" data-background-opacity="0.16"
+        data-background-color="#050814">
+        <div class="slide-tag">P1 • Giới thiệu tổng quan dự án</div>
+        <h2 class="slide-title">2BallsImpact — Tổng quan dự án</h2>
+
+        <div class="overview-wrap">
+          <p class="hero-hook" style="margin: 0 !important; font-size: 0.6em !important;">
+            Điều gì xảy ra khi nhịp đánh chiến thuật của <strong>Shadow Fight</strong> kết hợp cùng tạo hình chiến binh
+            hình cầu tối giản, đồ họa <strong>2D Neon</strong> và chế độ <strong>Săn Boss Co-op</strong>?
+          </p>
+
+          <div class="kpi-grid-4">
+            <div class="kpi-card">
+              <div class="kpi-val">Unity 6</div>
+              <div class="kpi-label">URP 2D HDR Bloom</div>
+              <div class="kpi-desc">Đồ họa 2D Neon mượt mà, nhẹ máy và nổi bật hitbox.</div>
+            </div>
+            <div class="kpi-card amber">
+              <div class="kpi-val">9 Vũ khí</div>
+              <div class="kpi-label">11 Tuyệt kỹ tự chọn</div>
+              <div class="kpi-desc">Tự do phối ghép lối đánh áp sát, phản đòn hay tầm xa.</div>
+            </div>
+            <div class="kpi-card crimson">
+              <div class="kpi-val">21 Màn</div>
+              <div class="kpi-label">Cốt truyện 5 Chương + Boss</div>
+              <div class="kpi-desc">5 Elite Boss bản sắc riêng &amp; Hoàng Đế Phán Quyết.</div>
+            </div>
+            <div class="kpi-card emerald">
+              <div class="kpi-val">1–4P</div>
+              <div class="kpi-label">PvP &amp; Co-op Boss Raid</div>
+              <div class="kpi-desc">Hỗ trợ Offline, LAN/IP và Online xuyên mạng Steam P2P.</div>
+            </div>
+          </div>
+
+          <div class="overview-pillars">
+            <div class="pillar-chip">
+              <strong>Phản xạ &amp; Chiến thuật</strong>
+              Dash 360°, Stamina và Perfect Parry tạo nhịp đấu giàu chiều sâu.
+            </div>
+            <div class="pillar-chip">
+              <strong>Tiện ích trọn vẹn</strong>
+              Sổ tay [F1], phòng Training 3 trạng thái Bot &amp; Đấu 2P chung máy.
+            </div>
+            <div class="pillar-chip">
+              <strong>Liên thông tiến trình</strong>
+              Cày Story mở khóa trang bị Elite để mang vào đấu trường PvP &amp; Raid.
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- SLIDE 2 — P2: LÝ DO CHỌN XÂY DỰNG TỰA GAME -->
-      <section data-background-color="#050814">
-        <div class="slide-tag">P2 • Động lực phát triển</div>
-        <h2 class="slide-title">Vì sao chọn xây dựng 2BallsImpact?</h2>
+      <section data-auto-animate data-background-color="#050814">
+        <div class="slide-tag" data-id="p2-tag">P2 • Động lực phát triển</div>
+        <h2 class="slide-title" data-id="p2-title">Vì sao chọn xây dựng 2BallsImpact?</h2>
 
         <div class="split-grid">
           <ul class="points-stack">
-            <li class="point-card">
+            <li class="point-card" data-id="p2-card-1">
               <h3>Đẹp – Nhẹ – Mượt</h3>
               <p>Tạo hình <strong>2 trái banh 2D Neon</strong> tối giản — nổi bật, chạy mượt mọi máy.</p>
             </li>
-            <li class="point-card amber">
+            <li class="point-card amber" data-id="p2-card-2">
               <h3>Nhịp nhanh kiểu Shadow Fight 2</h3>
               <p>Thao tác gọn, <strong>skill đơn giản</strong> — dễ làm quen, giàu phản xạ.</p>
             </li>
@@ -895,7 +1400,7 @@
             </li>
           </ul>
 
-          <div class="media-grid-3" style="gap: 10px;">
+          <div class="media-grid-3" data-id="p2-media" style="gap: 10px;">
             <div class="art-frame">
               <img src="slides_assets/p2_neon_arena.jpg"
                 alt="Đấu trường 2D Neon với 2 trái banh phát sáng giao đấu"
@@ -916,12 +1421,12 @@
       </section>
 
       <!-- SLIDE 3A — P2: VẤN ĐỀ & GIẢI PHÁP (1/2) — ĐỒ HỌA & LỐI CHƠI -->
-      <section data-background-color="#050814">
-        <div class="slide-tag crimson">P2 • Vấn đề &amp; Giải pháp (1/2)</div>
-        <h2 class="slide-title" style="font-size: 1.34em !important; margin-bottom: 14px !important;">Vấn đề &amp; Giải pháp: Đồ họa &amp; Lối chơi</h2>
+      <section data-auto-animate data-background-color="#050814">
+        <div class="slide-tag crimson" data-id="p2-tag">P2 • Vấn đề &amp; Giải pháp (1/2)</div>
+        <h2 class="slide-title" data-id="p2-title" style="font-size: 1.32em !important; margin-bottom: 14px !important;">Vấn đề &amp; Giải pháp: Đồ họa &amp; Lối chơi</h2>
 
         <div class="split-grid reverse">
-          <div class="media-col-2">
+          <div class="media-col-2" data-id="p2-media">
             <div class="art-frame">
               <img src="slides_assets/p2_neon_arena.jpg"
                 alt="Đồ họa 2D Neon tối giản với 2 trái banh phát sáng đẹp và mượt"
@@ -935,11 +1440,11 @@
           </div>
 
           <ul class="points-stack">
-            <li class="point-card">
+            <li class="point-card" data-id="p2-card-1">
               <h3><span class="ps-label ps-prob">Vấn đề</span>Đồ họa đẹp thường nặng, dễ lag</h3>
               <p><span class="ps-label ps-sol">Giải pháp</span><strong>2D Neon tối giản</strong> (2 trái banh phát sáng, đẹp &amp; mượt).</p>
             </li>
-            <li class="point-card amber">
+            <li class="point-card amber" data-id="p2-card-2">
               <h3><span class="ps-label ps-prob">Vấn đề</span>Combo phức tạp, khó nhập môn</h3>
               <p><span class="ps-label ps-sol">Giải pháp</span>Nhịp nhanh, <strong>skill đơn giản</strong> kiểu <strong>Shadow Fight 2</strong>.</p>
             </li>
@@ -948,64 +1453,71 @@
       </section>
 
       <!-- SLIDE 3B — P2: VẤN ĐỀ & GIẢI PHÁP (2/2) — BOSS RAID & CỐT TRUYỆN -->
-      <section data-background-color="#050814">
-        <div class="slide-tag crimson">P2 • Vấn đề &amp; Giải pháp (2/2)</div>
-        <h2 class="slide-title" style="font-size: 1.32em !important; margin-bottom: 14px !important;">Vấn đề &amp; Giải pháp: Boss Raid &amp; Cốt truyện</h2>
+      <section data-auto-animate data-background-color="#050814">
+        <div class="slide-tag crimson" data-id="p2-tag">P2 • Vấn đề &amp; Giải pháp (2/2)</div>
+        <h2 class="slide-title" data-id="p2-title" style="font-size: 1.24em !important; margin-bottom: 12px !important;">Vấn đề &amp; Giải pháp: Boss Raid &amp; Cốt truyện</h2>
 
-        <div class="split-grid">
-          <ul class="points-stack">
-            <li class="point-card crimson">
+        <div class="p2-paired-rows">
+          <div class="p2-pair-row">
+            <div class="point-card crimson" data-id="p2-card-1">
               <h3><span class="ps-label ps-prob">Vấn đề</span>Đấu 1v1 truyền thống dễ chán</h3>
-              <p><span class="ps-label ps-sol">Giải pháp</span><strong>Boss Raid</strong> — tương tác nhóm &amp; tăng chiến thuật.</p>
-            </li>
-            <li class="point-card emerald">
-              <h3><span class="ps-label ps-prob">Vấn đề</span>Tách biệt chơi đơn – Online, thiếu động lực cày</h3>
-              <p><span class="ps-label ps-sol">Giải pháp</span><strong>Cốt truyện liên thông</strong> — cày vũ khí &amp; skill mang vào <strong>Boss &amp; PvP</strong>.</p>
-            </li>
-          </ul>
+              <p><span class="ps-label ps-sol">Giải pháp</span><strong>Boss Raid</strong> — tương tác nhóm 1–4 người &amp; tăng chiều sâu chiến thuật.</p>
+            </div>
 
-          <div class="media-grid-3" style="gap: 10px;">
-            <div class="art-frame crimson">
+            <div class="art-frame crimson" data-id="p2-media">
               <img src="slides_assets/p2_boss_raid_combat.jpg"
                 alt="Thực chiến Boss Raid Tổng Quản Lò Rèn với cột lửa laser và cơ chế Aggro"
-                style="max-height: 225px; width: 100%; object-fit: cover;">
+                style="height: 205px; object-fit: cover; object-position: center 45%;">
+              <div class="story-media-cap crimson">Boss Raid Co-op — Đấu trường 50m, cơ chế Aggro &amp; chiêu thức diện rộng</div>
             </div>
-            <div class="art-frame amber">
-              <img src="slides_assets/p2_story_mode.jpg"
-                alt="Chế độ Cốt truyện 20 Màn mở khóa Vũ khí và Tuyệt kỹ"
-                style="max-height: 185px; width: 100%; object-fit: cover;">
+          </div>
+
+          <div class="p2-pair-row">
+            <div class="point-card emerald" data-id="p2-card-2">
+              <h3><span class="ps-label ps-prob">Vấn đề</span>Tách biệt chơi đơn – Online, thiếu động lực cày</h3>
+              <p><span class="ps-label ps-sol">Giải pháp</span><strong>Cốt truyện liên thông</strong> — cày vũ khí &amp; skill từ Elite mang vào <strong>Boss &amp; PvP</strong>.</p>
             </div>
-            <div class="art-frame">
-              <img src="slides_assets/p2_loadout_ui.jpg"
-                alt="Giao diện trang bị Vũ khí và Chiêu thức liên thông vào Boss Raid và PvP"
-                style="max-height: 185px; width: 100%; object-fit: cover;">
+
+            <div class="p2-sub-grid-2">
+              <div class="art-frame amber">
+                <img src="slides_assets/p2_story_mode.jpg"
+                  alt="Chế độ Cốt truyện 21 Màn mở khóa Vũ khí và Tuyệt kỹ"
+                  style="height: 185px; object-fit: cover; object-position: top;">
+                <div class="story-media-cap">Cốt truyện 21 Màn</div>
+              </div>
+              <div class="art-frame">
+                <img src="slides_assets/p2_loadout_ui.jpg"
+                  alt="Giao diện trang bị Vũ khí và Chiêu thức liên thông vào Boss Raid và PvP"
+                  style="height: 185px; object-fit: cover; object-position: top;">
+                <div class="story-media-cap" style="border-top-color: rgba(0, 230, 255, 0.25);">Trang bị liên thông PvP &amp; Boss</div>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
       <!-- SLIDE 4A — P3: TIỆN ÍCH TRONG GAME (1/3) — SỔ TAY HƯỚNG DẪN & VÕ HỌC [F1] -->
-      <section data-background-color="#050814">
-        <div class="slide-tag">P3 • Tiện ích trong game (1/3)</div>
-        <h2 class="slide-title">Sổ Tay Hướng Dẫn &amp; Võ Học [F1]</h2>
+      <section data-auto-animate data-auto-animate-restart data-background-color="#050814">
+        <div class="slide-tag" data-id="util-tag">P3 • Tiện ích trong game (1/3)</div>
+        <h2 class="slide-title" data-id="util-title">Sổ Tay Hướng Dẫn &amp; Võ Học [F1]</h2>
 
         <div class="split-grid">
           <ul class="points-stack">
-            <li class="point-card">
+            <li class="point-card" data-id="util-card-1">
               <h3>Tra cứu tức thì mọi lúc</h3>
               <p>Nhấn <strong>[F1]</strong> (hoặc nút trên Menu/HUD) để mở cẩm nang nhanh kể cả khi chơi lẫn ngay trong trận đấu.</p>
             </li>
-            <li class="point-card amber">
+            <li class="point-card amber" data-id="util-card-2">
               <h3>4 chuyên mục trực quan</h3>
               <p>Phân chia rõ ràng 4 tab: <strong>Cơ chế chiến đấu</strong>, <strong>9 Vũ khí</strong> (4 mặc định + 5 mở khóa), <strong>11 Kỹ năng</strong> &amp; <strong>5 Map đấu</strong>.</p>
             </li>
-            <li class="point-card emerald">
+            <li class="point-card emerald" data-id="util-card-3">
               <h3>Thông số chi tiết từng trang bị</h3>
               <p>Hiển thị đầy đủ <strong>Tầm đánh, tốc độ, Stamina (DMG), hồi Mana (MP)</strong>, sát thương chuỗi thường <strong>[J]</strong> và đòn mạnh <strong>[K]</strong>.</p>
             </li>
           </ul>
 
-          <div class="art-frame">
+          <div class="art-frame" data-id="util-media">
             <img src="slides_assets/Tienich_sotayhuongdan.jpg"
               alt="Sổ Tay Võ Học [F1] — 4 tab Cơ chế, Vũ khí, Kỹ năng & Map đấu"
               style="max-height: 430px; object-fit: contain; background: #070b18;">
@@ -1015,12 +1527,12 @@
       </section>
 
       <!-- SLIDE 4B — P3: TIỆN ÍCH TRONG GAME (2/3) — CHẾ ĐỘ LUYỆN TẬP (TRAINING) -->
-      <section data-background-color="#050814">
-        <div class="slide-tag emerald">P3 • Tiện ích trong game (2/3)</div>
-        <h2 class="slide-title">Chế Độ Luyện Tập (Training)</h2>
+      <section data-auto-animate data-background-color="#050814">
+        <div class="slide-tag emerald" data-id="util-tag">P3 • Tiện ích trong game (2/3)</div>
+        <h2 class="slide-title" data-id="util-title">Chế Độ Luyện Tập (Training)</h2>
 
         <div class="split-grid reverse">
-          <div class="art-frame" style="border-color: rgba(46, 232, 154, 0.36);">
+          <div class="art-frame" data-id="util-media" style="border-color: rgba(46, 232, 154, 0.36);">
             <img src="slides_assets/Tienich_chedoluyentap.jpg"
               alt="Chế độ Luyện tập Training — Test Combo, Parry và điều khiển Bot 3 trạng thái"
               style="max-height: 430px; object-fit: contain; background: #070b18;">
@@ -1028,15 +1540,15 @@
           </div>
 
           <ul class="points-stack">
-            <li class="point-card emerald">
+            <li class="point-card emerald" data-id="util-card-1">
               <h3>Không giới hạn thời gian</h3>
               <p>Tự do tập <strong>Combo [J]/[K]</strong>, nhịp <strong>Dash [Shift]</strong>, <strong>Perfect Parry [L]</strong> và phối hợp tuyệt kỹ <strong>[U]/[I]</strong> không lo hết giờ.</p>
             </li>
-            <li class="point-card">
+            <li class="point-card" data-id="util-card-2">
               <h3>Điều khiển Bot 3 trạng thái</h3>
               <p>Chuyển đổi tức thì chế độ Bot: <strong>Đứng Yên</strong> (test DMG), <strong>Tự Đỡ</strong> (luyện phá thủ) và <strong>Đánh Trả</strong> (luyện phản xạ Parry).</p>
             </li>
-            <li class="point-card amber">
+            <li class="point-card amber" data-id="util-card-3">
               <h3>Reset &amp; Đổi bản đồ tức thì</h3>
               <p>Hồi đầy <strong>HP / MP / Thể lực</strong> tức thời hoặc chuyển nhanh sang bất kỳ đấu trường nào để làm quen địa hình.</p>
             </li>
@@ -1045,27 +1557,27 @@
       </section>
 
       <!-- SLIDE 4C — P3: TIỆN ÍCH TRONG GAME (3/3) — ĐẤU VỚI MÁY & 2P CHUNG MÁY -->
-      <section data-background-color="#050814">
-        <div class="slide-tag amber">P3 • Tiện ích trong game (3/3)</div>
-        <h2 class="slide-title">Đấu Với Máy &amp; 2P Chung Máy</h2>
+      <section data-auto-animate data-background-color="#050814">
+        <div class="slide-tag amber" data-id="util-tag">P3 • Tiện ích trong game (3/3)</div>
+        <h2 class="slide-title" data-id="util-title">Đấu Với Máy &amp; 2P Chung Máy</h2>
 
         <div class="split-grid">
           <ul class="points-stack">
-            <li class="point-card amber">
+            <li class="point-card amber" data-id="util-card-1">
               <h3>4 chế độ điều khiển P2</h3>
               <p>Chọn <strong>Bot Dễ – Bot Vừa – Bot Khó</strong> để rèn phản xạ, hoặc chọn <strong>Bàn Phím</strong> để <strong>2 người đấu trực tiếp</strong> trên cùng một máy.</p>
             </li>
-            <li class="point-card">
+            <li class="point-card" data-id="util-card-2">
               <h3>Tùy biến &amp; Xem trước real-time</h3>
               <p>Tự phối <strong>9 Vũ khí</strong> và <strong>11 Tuyệt kỹ</strong> cho cả P1 &amp; P2, hiển thị xem trước ngoại hình, màu Neon và bộ chiêu ngay lập tức.</p>
             </li>
-            <li class="point-card crimson">
+            <li class="point-card crimson" data-id="util-card-3">
               <h3>Chọn bản đồ công bằng 50/50</h3>
               <p>Mỗi bên tự chọn trong <strong>5 đấu trường</strong> kèm mô tả buff địa hình; nếu hai bên chọn khác nhau, hệ thống tự động <strong>ngẫu nhiên 50/50</strong>.</p>
             </li>
           </ul>
 
-          <div class="art-frame amber">
+          <div class="art-frame amber" data-id="util-media">
             <img src="slides_assets/Tienich_dauvoimay.jpg"
               alt="Phòng Đấu Tự Do — Chọn Vũ khí, Tuyệt kỹ, Map 50/50 & Bot 3 cấp độ"
               style="max-height: 430px; object-fit: contain; background: #070b18;">
@@ -1075,47 +1587,47 @@
       </section>
 
       <!-- PART 3 — SLIDE 1: TỔNG QUAN ONLINE & PVP -->
-      <section data-background-color="#050814">
-        <div class="slide-tag">P3 • Online &amp; PvP (1/3)</div>
-        <h2 class="slide-title">Tổng quan Part 3 — Chế độ Online &amp; PvP</h2>
+      <section data-auto-animate data-auto-animate-restart data-background-color="#050814">
+        <div class="slide-tag" data-id="p3-tag">P3 • Online &amp; PvP (1/3)</div>
+        <h2 class="slide-title" data-id="p3-title">Tổng quan Part 3 — Chế độ Online &amp; PvP</h2>
 
-        <div class="outline-grid" style="margin-top: 32px; gap: 22px;">
-          <div class="outline-card" style="padding: 26px 24px; gap: 12px;">
-            <span class="outline-num">01 • Architecture</span>
-            <h3 style="margin: 0; font-size: 1.08em; color: var(--text-main);">Kiến trúc mạng 3 lớp</h3>
-            <p style="margin: 0; font-size: 0.8em; line-height: 1.55; color: var(--text-muted);">
-              Kết hợp <strong>Mirror Networking</strong>, <strong>Steamworks.NET</strong> và
-              <strong>FizzySteamworks</strong> để đồng bộ đối kháng thời gian thực.
-            </p>
-          </div>
+        <div class="split-grid" style="grid-template-columns: 0.86fr 1.24fr; gap: 24px;">
+          <ul class="points-stack" style="gap: 12px;">
+            <li class="point-card" data-id="p3-card-1">
+              <h3>01 • Kiến trúc mạng 3 lớp</h3>
+              <p>Kết hợp <strong>Mirror Networking</strong>, <strong>Steamworks.NET</strong> và
+                <strong>FizzySteamworks</strong> để đồng bộ đối kháng thời gian thực.</p>
+            </li>
+            <li class="point-card amber" data-id="p3-card-2">
+              <h3>02 • Kết nối xuyên mạng P2P</h3>
+              <p>Truyền dữ liệu <strong>Peer-to-Peer</strong> qua hạ tầng <strong>Steam</strong> mượt mà trên Internet
+                mà <strong>không cần port forwarding</strong>.</p>
+            </li>
+            <li class="point-card emerald" data-id="p3-card-3">
+              <h3>03 • Chế độ PvP linh hoạt</h3>
+              <p>Chuyển đổi tức thì giữa <strong>Steam P2P (Fizzy)</strong> và <strong>LAN / IP (KCP)</strong> cùng
+                tùy biến nhân vật P1 real-time ngay tại Lobby.</p>
+            </li>
+          </ul>
 
-          <div class="outline-card amber" style="padding: 26px 24px; gap: 12px;">
-            <span class="outline-num" style="color: var(--amber);">02 • Connectivity</span>
-            <h3 style="margin: 0; font-size: 1.08em; color: var(--text-main);">Kết nối xuyên mạng P2P</h3>
-            <p style="margin: 0; font-size: 0.8em; line-height: 1.55; color: var(--text-muted);">
-              Truyền dữ liệu <strong>Peer-to-Peer</strong> qua hạ tầng <strong>Steam</strong> mượt mà trên Internet mà
-              <strong>không cần port forwarding</strong>.
-            </p>
-          </div>
-
-          <div class="outline-card emerald" style="padding: 26px 24px; gap: 12px;">
-            <span class="outline-num" style="color: var(--emerald);">03 • Flexibility</span>
-            <h3 style="margin: 0; font-size: 1.08em; color: var(--text-main);">Chế độ PvP linh hoạt</h3>
-            <p style="margin: 0; font-size: 0.8em; line-height: 1.55; color: var(--text-muted);">
-              Hỗ trợ chuyển đổi linh hoạt giữa đấu <strong>Online (Steam)</strong> và mạng <strong>Nội bộ (LAN)</strong>
-              ngay trong menu PvP.
-            </p>
+          <div class="art-frame" data-id="p3-media">
+            <img src="slides_assets/3_pvp_lobby.jpg"
+              alt="Giao diện Lobby Online & PvP 1v1 tích hợp Steam P2P, LAN/IP và tùy biến nhân vật P1"
+              style="max-height: 430px; object-fit: contain; background: #070b18;">
+            <div class="story-media-cap" style="border-top-color: rgba(0, 230, 255, 0.25);">
+              Lobby Online &amp; PvP — Chọn Steam P2P / LAN, tạo phòng bằng SteamID64 &amp; tùy biến P1 real-time
+            </div>
           </div>
         </div>
       </section>
 
       <!-- PART 3 — SLIDE 2: KIẾN TRÚC MẠNG ONLINE (3-LAYER TECH STACK) -->
-      <section data-background-color="#050814">
-        <div class="slide-tag">P3 • Online &amp; PvP (2/3)</div>
-        <h2 class="slide-title" style="font-size: 1.28em !important; margin-bottom: 12px !important;">Kiến trúc mạng Online (3-Layer Tech Stack)</h2>
+      <section data-auto-animate data-background-color="#050814">
+        <div class="slide-tag" data-id="p3-tag">P3 • Online &amp; PvP (2/3)</div>
+        <h2 class="slide-title" data-id="p3-title" style="font-size: 1.28em !important; margin-bottom: 12px !important;">Kiến trúc mạng Online (3-Layer Tech Stack)</h2>
 
         <div class="outline-grid" style="margin-top: 16px; gap: 18px; align-items: stretch;">
-          <div class="outline-card" style="padding: 16px 18px; gap: 10px;">
+          <div class="outline-card" data-id="p3-card-1" style="padding: 16px 18px; gap: 10px;">
             <div class="art-frame" style="border-radius: 12px;">
               <img src="slides_assets/3_2.png" alt="Unity + Mirror Networking banner"
                 style="height: 195px; width: 100%; object-fit: cover;">
@@ -1128,7 +1640,7 @@
             </p>
           </div>
 
-          <div class="outline-card amber" style="padding: 16px 18px; gap: 10px;">
+          <div class="outline-card amber" data-id="p3-card-2" style="padding: 16px 18px; gap: 10px;">
             <div class="art-frame amber" style="border-radius: 12px;">
               <img src="slides_assets/3_1.png" alt="Steamworks banner"
                 style="height: 195px; width: 100%; object-fit: cover;">
@@ -1141,7 +1653,7 @@
             </p>
           </div>
 
-          <div class="outline-card emerald" style="padding: 16px 18px; gap: 10px;">
+          <div class="outline-card emerald" data-id="p3-card-3" style="padding: 16px 18px; gap: 10px;">
             <div class="art-frame" style="border-radius: 12px; border-color: rgba(46, 232, 154, 0.35);">
               <img src="slides_assets/3_3.png" alt="FizzySteamworks GitHub repository card"
                 style="height: 195px; width: 100%; object-fit: cover;">
@@ -1157,33 +1669,53 @@
       </section>
 
       <!-- PART 3 — SLIDE 3: CHẾ ĐỘ KẾT NỐI LINH HOẠT (STEAM VS. LAN) -->
-      <section data-background-color="#050814">
-        <div class="slide-tag">P3 • Online &amp; PvP (3/3)</div>
-        <h2 class="slide-title">Chế độ kết nối linh hoạt (Steam vs. LAN)</h2>
+      <section data-auto-animate data-background-color="#050814">
+        <div class="slide-tag" data-id="p3-tag">P3 • Online &amp; PvP (3/3)</div>
+        <h2 class="slide-title" data-id="p3-title">Chế độ kết nối linh hoạt (Steam vs. LAN)</h2>
 
-        <div class="split-grid">
+        <div class="split-grid" style="grid-template-columns: 0.92fr 1.18fr; gap: 24px;">
           <ul class="points-stack">
-            <li class="point-card">
+            <li class="point-card" data-id="p3-card-1">
               <h3>Steam Mode (Online / Cross-Network)</h3>
               <p>Kết nối người chơi mọi nơi qua <strong>Internet</strong>, không cần cấu hình IP thủ công hay
                 <strong>port forwarding</strong>. Tận dụng hạ tầng <strong>Steam P2P relay</strong> cho các trận PvP
                 ổn định, độ trễ thấp.</p>
             </li>
-            <li class="point-card emerald">
+            <li class="point-card emerald" data-id="p3-card-3">
               <h3>LAN Mode (Local Network)</h3>
               <p>Kết nối trực tiếp trong cùng mạng <strong>Wi-Fi / Router</strong> nội bộ. <strong>Không phụ thuộc
                   Internet</strong> hay tài khoản Steam, mang lại độ phản hồi gần như tức thì.</p>
             </li>
           </ul>
 
-          <div class="art-frame"
-            style="min-height: 360px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 32px; gap: 12px; border-style: dashed;">
-            <span class="outline-num" style="color: var(--cyan);">Visual Placeholder</span>
-            <h3 style="margin: 0; font-size: 0.95em; color: var(--text-main);">In-Game UI Screenshot</h3>
-            <p style="margin: 0; font-size: 0.75em; line-height: 1.5; color: var(--text-muted); max-width: 380px;">
-              Menu chọn chế độ kết nối PvP trong game:<br>
-              <strong>Host / Join via Steam</strong> vs. <strong>Host / Join via LAN</strong>
-            </p>
+          <div class="net-visual-stack" data-id="p3-media">
+            <div class="art-frame">
+              <img src="slides_assets/3_steam_lan_bar.jpg"
+                alt="Thanh chuyển đổi chế độ mạng Steam P2P (Fizzy) và LAN / IP (KCP) trong Lobby PvP"
+                style="width: 100%; height: auto; object-fit: contain; background: #070b18;">
+              <div class="story-media-cap" style="border-top-color: rgba(0, 230, 255, 0.25);">
+                Thanh chuyển chế độ mạng trực tiếp trong Lobby: Steam P2P (Fizzy) ↔ LAN / IP (KCP)
+              </div>
+            </div>
+
+            <div class="net-compare-row">
+              <div class="net-mini-card">
+                <h4>Steam P2P (Fizzy)</h4>
+                <ul>
+                  <li>Chơi xa qua <strong>Internet</strong></li>
+                  <li>Vào phòng bằng <strong>SteamID64</strong> / Tìm phòng</li>
+                  <li><strong>0 cấu hình</strong> IP hay Port Forwarding</li>
+                </ul>
+              </div>
+              <div class="net-mini-card emerald">
+                <h4>LAN / IP (KCP)</h4>
+                <ul>
+                  <li>Đấu trực tiếp trong <strong>Wi-Fi nội bộ</strong></li>
+                  <li><strong>Không cần</strong> Internet hay Steam</li>
+                  <li>Độ trễ cực thấp, lý tưởng khi <strong>Demo trực tiếp</strong></li>
+                </ul>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -1360,9 +1892,9 @@
       </section>
 
       <!-- PART 4 — SLIDE 1: GIỚI THIỆU CHẾ ĐỘ BOSS RAID -->
-      <section data-background-color="#050814">
-        <div class="slide-tag crimson">P3 • Chế độ Boss Raid</div>
-        <h2 class="slide-title">Chế độ Boss Raid: Solo 1P &amp; Co-op 4P</h2>
+      <section data-auto-animate data-auto-animate-restart data-background-color="#050814">
+        <div class="slide-tag crimson" data-id="raid-tag">P3 • Chế độ Boss Raid</div>
+        <h2 class="slide-title" data-id="raid-title">Chế độ Boss Raid: Solo 1P &amp; Co-op 4P</h2>
 
         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 14px;">
           <div class="point-card crimson" style="padding: 18px 22px;">
@@ -1384,38 +1916,37 @@
           </div>
         </div>
 
-        <div class="art-frame crimson" style="margin: 16px auto 0 auto; max-width: 960px;">
+        <div class="art-frame crimson" data-id="raid-media" style="margin: 16px auto 0 auto; max-width: 960px;">
           <img src="slides_assets/4_13.png" alt="Tổng quan chế độ Boss Raid 1v4 Online"
             style="max-height: 270px; object-fit: contain; background: #070b18;">
         </div>
       </section>
 
       <!-- PART 4 — SLIDE 2: 3 SLOT PREVIEW -->
-      <section data-background-color="#050814">
+      <section data-auto-animate data-background-color="#050814">
         <div class="stack-slide">
-          <div class="slide-tag crimson" style="margin-bottom: 0;">P3 • Boss Raid — Kết nối (1/3)</div>
-          <h2 class="slide-title">3 Slot Preview</h2>
+          <div class="slide-tag crimson" data-id="raid-tag" style="margin-bottom: 0;">P3 • Boss Raid — Kết nối (1/3)</div>
+          <h2 class="slide-title" data-id="raid-title">3 Slot Preview</h2>
 
-          <div class="art-frame crimson" style="max-width: 1040px; width: 100%;">
+          <div class="art-frame crimson" data-id="raid-media" style="max-width: 1040px; width: 100%;">
             <img src="slides_assets/4_2.png" alt="3 Slot Preview nhân vật Boss Raid real-time"
               style="max-height: 410px; object-fit: contain; background: #070b18;">
           </div>
 
-          <p class="raid-desc" style="font-size: 0.45em !important; line-height: 1.48 !important; padding: 12px 20px;">
+          <p class="raid-desc" data-id="raid-desc" style="font-size: 0.45em !important; line-height: 1.48 !important; padding: 12px 20px;">
             Ba khung preview nhân vật chạy song song trong Lobby; mọi thay đổi về <strong>Skin, Màu sắc, 9 Vũ khí &amp;
               11 Tuyệt kỹ</strong> đều đồng bộ real-time lên toàn bộ màn hình.
           </p>
         </div>
       </section>
 
-      <!-- PART 4 — SLIDE 2: STEAM MODE -->
       <!-- PART 4 — SLIDE 3: STEAM MODE -->
-      <section data-background-color="#050814">
+      <section data-auto-animate data-background-color="#050814">
         <div class="stack-slide">
-          <div class="slide-tag crimson" style="margin-bottom: 0;">P3 • Boss Raid — Kết nối (2/3)</div>
-          <h2 class="slide-title">Steam Mode</h2>
+          <div class="slide-tag crimson" data-id="raid-tag" style="margin-bottom: 0;">P3 • Boss Raid — Kết nối (2/3)</div>
+          <h2 class="slide-title" data-id="raid-title">Steam Mode</h2>
 
-          <div class="media-row-2" style="max-width: 1140px; gap: 18px;">
+          <div class="media-row-2" data-id="raid-media" style="max-width: 1140px; gap: 18px;">
             <div class="art-frame crimson">
               <img src="slides_assets/4_1.png" alt="Lobby Boss Raid tab Steam 4P"
                 style="max-height: 390px; object-fit: contain; background: #070b18;">
@@ -1426,20 +1957,19 @@
             </div>
           </div>
 
-          <p class="raid-desc" style="font-size: 0.45em !important; line-height: 1.48 !important; padding: 12px 20px;">
+          <p class="raid-desc" data-id="raid-desc" style="font-size: 0.45em !important; line-height: 1.48 !important; padding: 12px 20px;">
             Vận hành trên nền <strong>Mirror + FizzySteamworks</strong>, hỗ trợ phòng tối đa <strong>4 người chơi
               thật</strong> (<strong>1–3 Chiến binh</strong> + <strong>Khán giả</strong>, <strong>0 Bot AI</strong>),
-            đổi
-            vai và xem trước thông số Boss ngay tại Lobby.
+            đổi vai và xem trước thông số Boss ngay tại Lobby.
           </p>
         </div>
       </section>
 
-      <!-- PART 4 — SLIDE 3: LAN MODE -->
-      <section data-background-color="#050814">
-        <div class="slide-tag crimson">P3 • Boss Raid (3/7)</div>
+      <!-- PART 4 — SLIDE 4: LAN MODE -->
+      <section data-auto-animate data-background-color="#050814">
+        <div class="slide-tag crimson" data-id="raid-tag">P3 • Boss Raid (3/7)</div>
         <div class="split-grid reverse">
-          <div class="media-col-2">
+          <div class="media-col-2" data-id="raid-media">
             <div class="art-frame crimson">
               <img src="slides_assets/4_4.png" alt="Lobby Boss Raid tab LAN 4P theo IP">
             </div>
@@ -1449,8 +1979,8 @@
           </div>
 
           <div>
-            <h2 class="slide-title">LAN Mode</h2>
-            <p class="raid-desc">
+            <h2 class="slide-title" data-id="raid-title">LAN Mode</h2>
+            <p class="raid-desc" data-id="raid-desc">
               Kết nối nội bộ với độ trễ thấp. Đồng bộ toàn bộ sát thương, Telegraph, Laser và thực thể sân lên Client
               &amp; Khán giả.
             </p>
@@ -1458,18 +1988,18 @@
         </div>
       </section>
 
-      <!-- PART 4 — SLIDE 4: MULTI-BAR -->
-      <section data-background-color="#050814">
+      <!-- PART 4 — SLIDE 5: MULTI-BAR -->
+      <section data-auto-animate data-background-color="#050814">
         <div class="stack-slide">
-          <div class="slide-tag crimson" style="margin-bottom: 0;">P3 • Boss Raid (4/7)</div>
-          <h2 class="slide-title">Multi-Bar</h2>
+          <div class="slide-tag crimson" data-id="raid-tag" style="margin-bottom: 0;">P3 • Boss Raid (4/7)</div>
+          <h2 class="slide-title" data-id="raid-title">Multi-Bar</h2>
 
-          <div class="art-frame crimson" style="max-width: 820px; width: 100%;">
+          <div class="art-frame crimson" data-id="raid-media" style="max-width: 820px; width: 100%;">
             <img src="slides_assets/4_6.png" alt="Thanh máu Boss nhiều tầng và sóng chấn động Enrage Burst"
               style="max-height: 340px; object-fit: contain; background: #070b18;">
           </div>
 
-          <p class="raid-desc">
+          <p class="raid-desc" data-id="raid-desc">
             Số tầng máu Boss tự động co giãn theo số người (<strong>×1 / ×2 / ×3</strong>). Mỗi khi vỡ 1 tầng, Boss
             kích hoạt <strong>Enrage Burst</strong> đẩy lùi, tăng <strong>+8%</strong> tốc độ đánh và hồi <strong>+100
               HP</strong> cho cả đội, kết hợp <strong>Kháng Choáng</strong> (<code>3.0s–3.8s</code>) từ 2P+ để tránh
@@ -1478,11 +2008,11 @@
         </div>
       </section>
 
-      <!-- PART 4 — SLIDE 5: AGGRO -->
-      <section data-background-color="#050814">
-        <div class="slide-tag crimson">P3 • Boss Raid (5/7)</div>
+      <!-- PART 4 — SLIDE 6: AGGRO -->
+      <section data-auto-animate data-background-color="#050814">
+        <div class="slide-tag crimson" data-id="raid-tag">P3 • Boss Raid (5/7)</div>
         <div class="split-grid reverse">
-          <div class="media-grid-3">
+          <div class="media-grid-3" data-id="raid-media">
             <div class="art-frame crimson">
               <img src="slides_assets/4_7.png" alt="Biểu tượng mục tiêu Aggro trên đầu chiến binh">
             </div>
@@ -1495,8 +2025,8 @@
           </div>
 
           <div>
-            <h2 class="slide-title">Aggro</h2>
-            <p class="raid-desc">
+            <h2 class="slide-title" data-id="raid-title">Aggro</h2>
+            <p class="raid-desc" data-id="raid-desc">
               Hệ thống <strong>Dynamic Aggro</strong> tính điểm đe dọa và đổi mục tiêu mỗi <strong>2.8s</strong>, đánh
               dấu bằng vòng <strong>🎯</strong> trực quan.
             </p>
@@ -1504,13 +2034,13 @@
         </div>
       </section>
 
-      <!-- PART 4 — SLIDE 6: REVIVE -->
-      <section data-background-color="#050814">
+      <!-- PART 4 — SLIDE 7: REVIVE -->
+      <section data-auto-animate data-background-color="#050814">
         <div class="stack-slide">
-          <div class="slide-tag crimson" style="margin-bottom: 0;">P3 • Boss Raid (6/7)</div>
-          <h2 class="slide-title">Revive</h2>
+          <div class="slide-tag crimson" data-id="raid-tag" style="margin-bottom: 0;">P3 • Boss Raid (6/7)</div>
+          <h2 class="slide-title" data-id="raid-title">Revive</h2>
 
-          <div class="media-row-2">
+          <div class="media-row-2" data-id="raid-media">
             <div class="art-frame crimson">
               <img src="slides_assets/4_10.png" alt="Trạng thái Gục Ngã isDowned kèm vòng sáng vàng">
             </div>
@@ -1519,7 +2049,7 @@
             </div>
           </div>
 
-          <p class="raid-desc">
+          <p class="raid-desc" data-id="raid-desc">
             Kích hoạt từ chế độ <strong>2P+</strong>: chiến binh hết máu không bị loại ngay mà vào trạng thái
             <strong>Gục Ngã</strong>. Đồng đội đứng trong vòng cứu <strong>3.0s</strong> sẽ hồi sinh người gục với
             <strong>45% HP</strong> từ quỹ <strong>3 lượt cứu chung/trận</strong>.
@@ -1527,17 +2057,17 @@
         </div>
       </section>
 
-      <!-- PART 4 — SLIDE 7: VICTORY -->
-      <section data-background-color="#050814">
-        <div class="slide-tag emerald">P3 • Boss Raid (7/7)</div>
+      <!-- PART 4 — SLIDE 8: VICTORY -->
+      <section data-auto-animate data-background-color="#050814">
+        <div class="slide-tag emerald" data-id="raid-tag">P3 • Boss Raid (7/7)</div>
         <div class="split-grid reverse">
-          <div class="art-frame crimson" style="border-color: rgba(46, 232, 154, 0.38);">
+          <div class="art-frame crimson" data-id="raid-media" style="border-color: rgba(46, 232, 154, 0.38);">
             <img src="slides_assets/4_12.png" alt="Màn hình Victory Boss Raid và bảng vinh danh 4 chỉ số">
           </div>
 
           <div>
-            <h2 class="slide-title">Victory</h2>
-            <p class="raid-desc" style="border-left-color: var(--emerald);">
+            <h2 class="slide-title" data-id="raid-title">Victory</h2>
+            <p class="raid-desc" data-id="raid-desc" style="border-left-color: var(--emerald);">
               Kết thúc trận đấu, hệ thống tổng hợp <strong>thời gian hạ Boss</strong> và vinh danh đóng góp của từng
               chiến binh qua 4 chỉ số: <strong>Tổng sát thương</strong>, <strong>Combo cao nhất</strong>, <strong>Số
                 lần Perfect Parry</strong> và <strong>Số lần Cứu đồng đội</strong>.
@@ -1574,7 +2104,12 @@
       hash: true,
       slideNumber: 'c/t',
       transition: 'fade',
+      transitionSpeed: 'default',
       backgroundTransition: 'fade',
+      autoAnimate: true,
+      autoAnimateEasing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+      autoAnimateDuration: 0.72,
+      autoAnimateUnmatched: true,
       controls: true,
       progress: true,
       center: true

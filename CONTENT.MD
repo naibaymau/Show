@@ -39,12 +39,13 @@
 ## 2. Master Slide Index (Thứ Tự Trình Chiếu)
 
 ### Part 1 — Giới thiệu tổng quan & Dẫn dắt
-1. **2BallsImpact — Shadow Fight: Duel of Spheres** → [`PART1.MD`](./PART1.MD#slide-1-2ballsimpact--shadow-fight-duel-of-spheres)
+1. **Trang bìa — 2BallsImpact** → [`PART1.MD`](./PART1.MD#slide-1-trang-bìa--2ballsimpact)
 2. **Thành viên nhóm thực hiện** → [`PART1.MD`](./PART1.MD#slide-2-thành-viên-nhóm-thực-hiện)
 3. **Sơ lược các Part & Dàn ý nội dung** → [`PART1.MD`](./PART1.MD#slide-3-sơ-lược-các-part--dàn-ý-nội-dung)
 4. **Gameplay** → [`PART1.MD`](./PART1.MD#slide-4-gameplay)
 5. **Guiding Question** → [`PART1.MD`](./PART1.MD#slide-5-guiding-question)
 6. **Core Fusion** → [`PART1.MD`](./PART1.MD#slide-6-core-fusion)
+7. **2BallsImpact — Tổng quan dự án (Product Reveal)** → [`PART1.MD`](./PART1.MD#slide-7-2ballsimpact--tổng-quan-dự-án-product-reveal)
 
 ### Part 2 — Động lực phát triển, Vấn đề & Giải pháp
 7. **Vì sao chọn xây dựng 2BallsImpact?** → [`PART2.MD`](./PART2.MD#slide-1-vì-sao-chọn-xây-dựng-2ballsimpact)
