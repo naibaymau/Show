@@ -111,7 +111,7 @@
       grid-template-columns: 0.92fr 1.18fr;
       gap: 28px;
       align-items: center;
-      height: calc(100% - 92px);
+      height: calc(100% - 132px);
     }
 
     .split-grid.reverse {
@@ -492,6 +492,13 @@
       gap: 16px;
       width: 100%;
       max-width: 1080px;
+    }
+
+    .media-row-2 .art-frame {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #070b18;
     }
 
     .media-row-2 .art-frame img {
@@ -888,18 +895,21 @@
             </li>
           </ul>
 
-          <div class="media-grid-3">
+          <div class="media-grid-3" style="gap: 10px;">
             <div class="art-frame">
               <img src="slides_assets/p2_neon_arena.jpg"
-                alt="Đấu trường 2D Neon với 2 trái banh phát sáng giao đấu">
+                alt="Đấu trường 2D Neon với 2 trái banh phát sáng giao đấu"
+                style="max-height: 225px; width: 100%; object-fit: cover;">
             </div>
             <div class="art-frame">
               <img src="slides_assets/p2_sphere_character.jpg"
-                alt="Tạo hình chiến binh hình cầu 2D Neon tối giản">
+                alt="Tạo hình chiến binh hình cầu 2D Neon tối giản"
+                style="max-height: 185px; width: 100%; object-fit: cover;">
             </div>
             <div class="art-frame">
               <img src="slides_assets/p2_fast_combo.jpg"
-                alt="Nhịp đánh nhanh và hiệu ứng chém Neon kiểu Shadow Fight 2">
+                alt="Nhịp đánh nhanh và hiệu ứng chém Neon kiểu Shadow Fight 2"
+                style="max-height: 185px; width: 100%; object-fit: cover;">
             </div>
           </div>
         </div>
@@ -908,17 +918,19 @@
       <!-- SLIDE 3A — P2: VẤN ĐỀ & GIẢI PHÁP (1/2) — ĐỒ HỌA & LỐI CHƠI -->
       <section data-background-color="#050814">
         <div class="slide-tag crimson">P2 • Vấn đề &amp; Giải pháp (1/2)</div>
-        <h2 class="slide-title">Vấn đề &amp; Giải pháp: Đồ họa &amp; Lối chơi</h2>
+        <h2 class="slide-title" style="font-size: 1.34em !important; margin-bottom: 14px !important;">Vấn đề &amp; Giải pháp: Đồ họa &amp; Lối chơi</h2>
 
         <div class="split-grid reverse">
           <div class="media-col-2">
             <div class="art-frame">
               <img src="slides_assets/p2_neon_arena.jpg"
-                alt="Đồ họa 2D Neon tối giản với 2 trái banh phát sáng đẹp và mượt">
+                alt="Đồ họa 2D Neon tối giản với 2 trái banh phát sáng đẹp và mượt"
+                style="max-height: 215px; width: 100%; object-fit: cover;">
             </div>
             <div class="art-frame crimson">
               <img src="slides_assets/p2_parry_action.jpg"
-                alt="Khoảnh khắc PARRY phản đòn tốc độ cao kiểu Shadow Fight 2">
+                alt="Khoảnh khắc PARRY phản đòn tốc độ cao kiểu Shadow Fight 2"
+                style="max-height: 215px; width: 100%; object-fit: cover;">
             </div>
           </div>
 
@@ -938,7 +950,7 @@
       <!-- SLIDE 3B — P2: VẤN ĐỀ & GIẢI PHÁP (2/2) — BOSS RAID & CỐT TRUYỆN -->
       <section data-background-color="#050814">
         <div class="slide-tag crimson">P2 • Vấn đề &amp; Giải pháp (2/2)</div>
-        <h2 class="slide-title">Vấn đề &amp; Giải pháp: Boss Raid &amp; Cốt truyện</h2>
+        <h2 class="slide-title" style="font-size: 1.32em !important; margin-bottom: 14px !important;">Vấn đề &amp; Giải pháp: Boss Raid &amp; Cốt truyện</h2>
 
         <div class="split-grid">
           <ul class="points-stack">
@@ -952,18 +964,21 @@
             </li>
           </ul>
 
-          <div class="media-grid-3">
+          <div class="media-grid-3" style="gap: 10px;">
             <div class="art-frame crimson">
               <img src="slides_assets/p2_boss_raid_combat.jpg"
-                alt="Thực chiến Boss Raid Tổng Quản Lò Rèn với cột lửa laser và cơ chế Aggro">
+                alt="Thực chiến Boss Raid Tổng Quản Lò Rèn với cột lửa laser và cơ chế Aggro"
+                style="max-height: 225px; width: 100%; object-fit: cover;">
             </div>
             <div class="art-frame amber">
               <img src="slides_assets/p2_story_mode.jpg"
-                alt="Chế độ Cốt truyện 20 Màn mở khóa Vũ khí và Tuyệt kỹ">
+                alt="Chế độ Cốt truyện 20 Màn mở khóa Vũ khí và Tuyệt kỹ"
+                style="max-height: 185px; width: 100%; object-fit: cover;">
             </div>
             <div class="art-frame">
               <img src="slides_assets/p2_loadout_ui.jpg"
-                alt="Giao diện trang bị Vũ khí và Chiêu thức liên thông vào Boss Raid và PvP">
+                alt="Giao diện trang bị Vũ khí và Chiêu thức liên thông vào Boss Raid và PvP"
+                style="max-height: 185px; width: 100%; object-fit: cover;">
             </div>
           </div>
         </div>
@@ -1097,7 +1112,7 @@
       <!-- PART 3 — SLIDE 2: KIẾN TRÚC MẠNG ONLINE (3-LAYER TECH STACK) -->
       <section data-background-color="#050814">
         <div class="slide-tag">P3 • Online &amp; PvP (2/3)</div>
-        <h2 class="slide-title">Kiến trúc mạng Online (3-Layer Tech Stack)</h2>
+        <h2 class="slide-title" style="font-size: 1.28em !important; margin-bottom: 12px !important;">Kiến trúc mạng Online (3-Layer Tech Stack)</h2>
 
         <div class="outline-grid" style="margin-top: 16px; gap: 18px; align-items: stretch;">
           <div class="outline-card" style="padding: 16px 18px; gap: 10px;">
