@@ -885,34 +885,117 @@
         </div>
       </section>
 
-      <!-- SLIDE 5 — P3.2: CHẾ ĐỘ ONLINE & PVP -->
+      <!-- PART 3 — SLIDE 1: TỔNG QUAN ONLINE & PVP -->
       <section data-background-color="#050814">
-        <div class="slide-tag">P3 • Chế độ chơi</div>
-        <h2 class="slide-title">Chế độ Online &amp; PvP 1v1</h2>
+        <div class="slide-tag">P3 • Online &amp; PvP (1/3)</div>
+        <h2 class="slide-title">Tổng quan Part 3 — Chế độ Online &amp; PvP</h2>
 
-        <div class="split-grid reverse">
-          <div class="art-frame">
-            <img src="slides_assets/slide5_online_pvp.jpg"
-              alt="Đấu trường Cyber City 1v1 giữa chiến binh song đao và cung thủ năng lượng">
+        <div class="outline-grid" style="margin-top: 32px; gap: 22px;">
+          <div class="outline-card" style="padding: 26px 24px; gap: 12px;">
+            <span class="outline-num">01 • Architecture</span>
+            <h3 style="margin: 0; font-size: 1.08em; color: var(--text-main);">Kiến trúc mạng 3 lớp</h3>
+            <p style="margin: 0; font-size: 0.8em; line-height: 1.55; color: var(--text-muted);">
+              Kết hợp <strong>Mirror Networking</strong>, <strong>Steamworks.NET</strong> và
+              <strong>FizzySteamworks</strong> để đồng bộ đối kháng thời gian thực.
+            </p>
           </div>
 
+          <div class="outline-card amber" style="padding: 26px 24px; gap: 12px;">
+            <span class="outline-num" style="color: var(--amber);">02 • Connectivity</span>
+            <h3 style="margin: 0; font-size: 1.08em; color: var(--text-main);">Kết nối xuyên mạng P2P</h3>
+            <p style="margin: 0; font-size: 0.8em; line-height: 1.55; color: var(--text-muted);">
+              Truyền dữ liệu <strong>Peer-to-Peer</strong> qua hạ tầng <strong>Steam</strong> mượt mà trên Internet mà
+              <strong>không cần port forwarding</strong>.
+            </p>
+          </div>
+
+          <div class="outline-card emerald" style="padding: 26px 24px; gap: 12px;">
+            <span class="outline-num" style="color: var(--emerald);">03 • Flexibility</span>
+            <h3 style="margin: 0; font-size: 1.08em; color: var(--text-main);">Chế độ PvP linh hoạt</h3>
+            <p style="margin: 0; font-size: 0.8em; line-height: 1.55; color: var(--text-muted);">
+              Hỗ trợ chuyển đổi linh hoạt giữa đấu <strong>Online (Steam)</strong> và mạng <strong>Nội bộ (LAN)</strong>
+              ngay trong menu PvP.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PART 3 — SLIDE 2: KIẾN TRÚC MẠNG ONLINE (3-LAYER TECH STACK) -->
+      <section data-background-color="#050814">
+        <div class="slide-tag">P3 • Online &amp; PvP (2/3)</div>
+        <h2 class="slide-title">Kiến trúc mạng Online (3-Layer Tech Stack)</h2>
+
+        <div class="outline-grid" style="margin-top: 16px; gap: 18px; align-items: stretch;">
+          <div class="outline-card" style="padding: 16px 18px; gap: 10px;">
+            <div class="art-frame" style="border-radius: 12px;">
+              <img src="slides_assets/3_2.png" alt="Unity + Mirror Networking banner"
+                style="height: 195px; width: 100%; object-fit: cover;">
+            </div>
+            <span class="outline-num">Layer 1 • Multiplayer Core</span>
+            <h3 style="margin: 0; font-size: 0.98em; color: var(--text-main);">Mirror Networking</h3>
+            <p style="margin: 0; font-size: 0.72em; line-height: 1.48; color: var(--text-muted);">
+              Quản lý phiên <strong>Host/Client</strong>, spawn network object và đồng bộ trạng thái. Khắc phục giới hạn
+              chỉ chạy <strong>LAN</strong> mặc định khi kết hợp cùng Steam.
+            </p>
+          </div>
+
+          <div class="outline-card amber" style="padding: 16px 18px; gap: 10px;">
+            <div class="art-frame amber" style="border-radius: 12px;">
+              <img src="slides_assets/3_1.png" alt="Steamworks banner"
+                style="height: 195px; width: 100%; object-fit: cover;">
+            </div>
+            <span class="outline-num" style="color: var(--amber);">Layer 2 • Steam API Integration</span>
+            <h3 style="margin: 0; font-size: 0.98em; color: var(--text-main);">Steamworks.NET</h3>
+            <p style="margin: 0; font-size: 0.72em; line-height: 1.48; color: var(--text-muted);">
+              Kết nối <strong>Unity</strong> với dịch vụ <strong>Steam</strong> để lấy <code>SteamID</code>, hồ sơ
+              người chơi và các tiện ích mạng của Steam.
+            </p>
+          </div>
+
+          <div class="outline-card emerald" style="padding: 16px 18px; gap: 10px;">
+            <div class="art-frame" style="border-radius: 12px; border-color: rgba(46, 232, 154, 0.35);">
+              <img src="slides_assets/3_3.png" alt="FizzySteamworks GitHub repository card"
+                style="height: 195px; width: 100%; object-fit: cover;">
+            </div>
+            <span class="outline-num" style="color: var(--emerald);">Layer 3 • P2P Transport Bridge</span>
+            <h3 style="margin: 0; font-size: 0.98em; color: var(--text-main);">FizzySteamworks</h3>
+            <p style="margin: 0; font-size: 0.72em; line-height: 1.48; color: var(--text-muted);">
+              Cầu nối truyền tải giữa <strong>Mirror</strong> và <strong>Steamworks.NET</strong>, cho phép truyền dữ
+              liệu <strong>P2P</strong> qua Internet không cần port forwarding.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PART 3 — SLIDE 3: CHẾ ĐỘ KẾT NỐI LINH HOẠT (STEAM VS. LAN) -->
+      <section data-background-color="#050814">
+        <div class="slide-tag">P3 • Online &amp; PvP (3/3)</div>
+        <h2 class="slide-title">Chế độ kết nối linh hoạt (Steam vs. LAN)</h2>
+
+        <div class="split-grid">
           <ul class="points-stack">
             <li class="point-card">
-              <h3>Kết nối Steam P2P &amp; LAN/IP</h3>
-              <p>Tạo phòng hoặc tìm Lobby qua <strong>Mirror + FizzySteamworks / KCP</strong>, hỗ trợ cả Host-Client và
-                Dedicated Server.</p>
+              <h3>Steam Mode (Online / Cross-Network)</h3>
+              <p>Kết nối người chơi mọi nơi qua <strong>Internet</strong>, không cần cấu hình IP thủ công hay
+                <strong>port forwarding</strong>. Tận dụng hạ tầng <strong>Steam P2P relay</strong> cho các trận PvP
+                ổn định, độ trễ thấp.</p>
             </li>
-            <li class="point-card crimson">
-              <h3>Đối kháng Best of 3 kịch tính</h3>
-              <p>Chiến đấu trên <strong>5 đấu trường 34m</strong> có sàn 1 chiều, ống phóng phản trọng lực &amp; lõi
-                năng lượng.</p>
-            </li>
-            <li class="point-card amber">
-              <h3>Tùy biến &amp; Công bằng</h3>
-              <p>Xem trước nhân vật real-time, chống trùng màu Neon và khóa toàn bộ trang bị độc quyền của Boss Cuối.
-              </p>
+            <li class="point-card emerald">
+              <h3>LAN Mode (Local Network)</h3>
+              <p>Kết nối trực tiếp trong cùng mạng <strong>Wi-Fi / Router</strong> nội bộ. <strong>Không phụ thuộc
+                  Internet</strong> hay tài khoản Steam, mang lại độ phản hồi gần như tức thì.</p>
             </li>
           </ul>
+
+          <div class="art-frame"
+            style="min-height: 360px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 32px; gap: 12px; border-style: dashed;">
+            <span class="outline-num" style="color: var(--cyan);">Visual Placeholder</span>
+            <h3 style="margin: 0; font-size: 0.95em; color: var(--text-main);">In-Game UI Screenshot</h3>
+            <p style="margin: 0; font-size: 0.75em; line-height: 1.5; color: var(--text-muted); max-width: 380px;">
+              Menu chọn chế độ kết nối PvP trong game:<br>
+              <strong>Host / Join via Steam</strong> vs. <strong>Host / Join via LAN</strong>
+            </p>
+          </div>
         </div>
       </section>
 
