@@ -528,6 +528,18 @@
       background: #070b18;
     }
 
+    .media-grid-4 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .media-grid-4 .art-frame img {
+      max-height: 215px;
+      object-fit: contain;
+      background: #070b18;
+    }
+
     .raid-desc {
       background: var(--bg-card);
       border: 1px solid var(--border-soft);
@@ -770,7 +782,7 @@
           <div class="outline-card amber">
             <span class="outline-num">Part 2</span>
             <h3>Động lực, Vấn đề &amp; Giải pháp</h3>
-            <p>Lý do xây dựng game, giải quyết bài toán spam chiêu, đồ họa VFX và đồng bộ mạng.</p>
+            <p>Lý do chọn game <strong>2D Neon</strong>, chuỗi 4 vấn đề &amp; giải pháp từ đồ họa, lối chơi đến <strong>Boss Raid</strong> &amp; <strong>Cốt truyện liên thông</strong>.</p>
           </div>
 
           <div class="outline-card crimson">
@@ -863,55 +875,77 @@
         <div class="split-grid">
           <ul class="points-stack">
             <li class="point-card">
-              <h3>Chiến đấu tối giản, đọc chiêu chuẩn xác</h3>
-              <p>Tạo hình <strong>chiến binh hình cầu</strong> loại bỏ chi tiết thừa, làm nổi bật <strong>hitbox, đường
-                  kiếm &amp; nhịp Dash 360°</strong>.</p>
+              <h3>Đẹp – Nhẹ – Mượt</h3>
+              <p>Tạo hình <strong>2 trái banh 2D Neon</strong> tối giản — nổi bật, chạy mượt mọi máy.</p>
             </li>
             <li class="point-card amber">
-              <h3>Tự do phối ghép lối chơi</h3>
-              <p>Kết hợp <strong>9 hệ vũ khí</strong> và <strong>11 tuyệt kỹ</strong> để tạo phong cách riêng: áp sát,
-                phản đòn hay cấu rỉa tầm xa.</p>
+              <h3>Nhịp nhanh kiểu Shadow Fight 2</h3>
+              <p>Thao tác gọn, <strong>skill đơn giản</strong> — dễ làm quen, giàu phản xạ.</p>
             </li>
             <li class="point-card emerald">
-              <h3>Trải nghiệm trọn vẹn Solo lẫn Co-op</h3>
-              <p>Không chỉ dừng ở đối kháng 1v1, game mở rộng sang <strong>Cốt truyện minh oan</strong> và <strong>Boss
-                  Raid 4 người</strong>.</p>
+              <h3>Mở rộng trải nghiệm</h3>
+              <p>Liên thông từ <strong>PvP 1v1</strong> sang <strong>Boss Raid</strong> nhóm và <strong>Cốt truyện</strong> cày đồ.</p>
             </li>
           </ul>
 
-          <div class="art-frame">
-            <img src="slides_assets/slide2_vision.jpg"
-              alt="Chiến binh hình cầu lướt 8 hướng, chém Katana và đâm Thương">
+          <div class="media-grid-3">
+            <div class="art-frame">
+              <img src="slides_assets/p2_neon_arena.jpg"
+                alt="Đấu trường 2D Neon với 2 trái banh phát sáng giao đấu">
+            </div>
+            <div class="art-frame">
+              <img src="slides_assets/p2_sphere_character.jpg"
+                alt="Tạo hình chiến binh hình cầu 2D Neon tối giản">
+            </div>
+            <div class="art-frame">
+              <img src="slides_assets/p2_fast_combo.jpg"
+                alt="Nhịp đánh nhanh và hiệu ứng chém Neon kiểu Shadow Fight 2">
+            </div>
           </div>
         </div>
       </section>
 
       <!-- SLIDE 3 — P2: VẤN ĐỀ & GIẢI PHÁP -->
       <section data-background-color="#050814">
-        <div class="slide-tag crimson">P2 • Thách thức &amp; Kiến trúc</div>
+        <div class="slide-tag crimson">P2 • Vấn đề &amp; Giải pháp</div>
         <h2 class="slide-title">Những vấn đề thực tế &amp; Giải pháp</h2>
 
         <div class="split-grid reverse">
-          <div class="art-frame crimson">
-            <img src="slides_assets/slide3_solutions.jpg"
-              alt="Va chạm Perfect Parry với khiên lục giác vàng xanh giữa hai chiến binh">
+          <div class="media-grid-4">
+            <div class="art-frame crimson">
+              <img src="slides_assets/p2_parry_action.jpg"
+                alt="Khoảnh khắc PARRY phản đòn tốc độ cao">
+            </div>
+            <div class="art-frame crimson">
+              <img src="slides_assets/p2_boss_raid_combat.jpg"
+                alt="Thực chiến Boss Raid Tổng Quản Lò Rèn với cột lửa laser và cơ chế Aggro">
+            </div>
+            <div class="art-frame crimson">
+              <img src="slides_assets/p2_story_mode.jpg"
+                alt="Chế độ Cốt truyện 20 Màn mở khóa Vũ khí và Tuyệt kỹ">
+            </div>
+            <div class="art-frame crimson">
+              <img src="slides_assets/p2_loadout_ui.jpg"
+                alt="Giao diện trang bị Vũ khí và Chiêu thức liên thông vào Boss Raid và PvP">
+            </div>
           </div>
 
           <ul class="points-stack">
-            <li class="point-card crimson">
-              <h3><span class="ps-label ps-prob">Vấn đề</span>Spam đòn đánh thiếu chiều sâu</h3>
-              <p><span class="ps-label ps-sol">Giải pháp</span>Hệ thống <strong>Thể lực (Stamina)</strong>, Đỡ thường
-                &amp; <strong>Perfect Parry (0.18s)</strong> làm choáng + hồi Mana.</p>
+            <li class="point-card">
+              <h3><span class="ps-label ps-prob">Vấn đề</span>Đồ họa đẹp thường nặng, dễ lag</h3>
+              <p><span class="ps-label ps-sol">Giải pháp</span><strong>2D Neon tối giản</strong> (2 trái banh phát sáng, đẹp &amp; mượt).</p>
             </li>
             <li class="point-card amber">
-              <h3><span class="ps-label ps-prob">Vấn đề</span>Hiệu ứng &amp; Sprite ban đầu thô, rối mắt</h3>
-              <p><span class="ps-label ps-sol">Giải pháp</span><strong>URP 2D HDR Bloom</strong>, bộ VFX 512px tách lớp
-                &amp; Sprite Boss/Vũ khí nguyên khối sắc nét.</p>
+              <h3><span class="ps-label ps-prob">Vấn đề</span>Combo phức tạp, khó nhập môn</h3>
+              <p><span class="ps-label ps-sol">Giải pháp</span>Nhịp nhanh, <strong>skill đơn giản</strong> kiểu <strong>Shadow Fight 2</strong>.</p>
             </li>
-            <li class="point-card">
-              <h3><span class="ps-label ps-prob">Vấn đề</span>Độ trễ Online &amp; loạn khung hình map 50m</h3>
-              <p><span class="ps-label ps-sol">Giải pháp</span><strong>Mirror Host-Authoritative (30Hz)</strong>, Client
-                Visual Proxy &amp; <strong>Camera Raid</strong> bám mục tiêu.</p>
+            <li class="point-card crimson">
+              <h3><span class="ps-label ps-prob">Vấn đề</span>Đấu 1v1 truyền thống dễ chán</h3>
+              <p><span class="ps-label ps-sol">Giải pháp</span><strong>Boss Raid</strong> — tương tác nhóm &amp; tăng chiến thuật.</p>
+            </li>
+            <li class="point-card emerald">
+              <h3><span class="ps-label ps-prob">Vấn đề</span>Tách biệt chơi đơn – Online, thiếu động lực cày</h3>
+              <p><span class="ps-label ps-sol">Giải pháp</span><strong>Cốt truyện liên thông</strong> — cày vũ khí &amp; skill mang vào <strong>Boss &amp; PvP</strong>.</p>
             </li>
           </ul>
         </div>
@@ -945,9 +979,19 @@
             </li>
           </ul>
 
-          <div class="art-frame">
-            <img src="slides_assets/slide4_utilities.jpg"
-              alt="Võ đường luyện tập với hình nộm hologram và biểu tượng vũ khí, sổ tay">
+          <div class="media-grid-3">
+            <div class="art-frame">
+              <img src="slides_assets/Tienich_sotayhuongdan.jpg"
+                alt="Sổ tay võ học [F1] tra cứu vũ khí, kỹ năng và bản đồ">
+            </div>
+            <div class="art-frame">
+              <img src="slides_assets/Tienich_chedoluyentap.jpg"
+                alt="Chế độ luyện tập Training với Bot 3 trạng thái">
+            </div>
+            <div class="art-frame">
+              <img src="slides_assets/Tienich_dauvoimay.jpg"
+                alt="Chế độ Đấu với máy AI Bot 3 cấp độ và 2P chung máy">
+            </div>
           </div>
         </div>
       </section>
